@@ -16,7 +16,7 @@ const [page,id]=route.pathname.slice(1).split('/');
 """ + app[app.index("const q ="):]
 app = app.replace("location.search","route.search")
 app = app.replace("assets/logo.svg",uri("assets/logo.svg","image/svg+xml"))
-css = read("style.css").replace("assets/san-co.png",uri("assets/san-co.png","image/png"))
+css = read("style.css").replace("assets/FB_IMG_1797479790224.jpg",uri("assets/FB_IMG_1797479790224.jpg","image/jpeg"))
 code = read("stats.js").replace("export ","") + "\nconst db=" + read("data.json").replace("<",r"\u003c") + ";\n" + app
 code += """
 window.onhashchange=()=>location.reload()

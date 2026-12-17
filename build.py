@@ -196,7 +196,7 @@ def build(d=None, out=Path("docs")):
             "Tìm kiếm",
         ],
     ):
-        page(p + "/" if p else "", t)
+        page(p + "/" if p else "", t, image="" if p else "assets/FB_IMG_1797479790224.jpg")
     for k, path in [
         ("players", "game-thu"),
         ("events", "giai-dau"),
