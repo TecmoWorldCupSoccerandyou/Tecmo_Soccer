@@ -1,0 +1,9 @@
+__pycache__/
+*.xlsx
+*.csv
+*.bak
+.venv/
+preview/
+*.local.json
+*.xls
+*.tsv

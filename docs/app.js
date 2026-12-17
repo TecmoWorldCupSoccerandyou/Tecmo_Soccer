@@ -1,0 +1,881 @@
+import { rows, goals, margin, has, sum, rate, pct } from "./stats.js";
+const db = await fetch("data.json").then((r) => r.json());
+const { players: P, events: E, posts: A, videos: V, matches: M } = db;
+const byDate = (a, b) => a.date.localeCompare(b.date);
+M.sort(byDate);
+for (const a of [A, V, db.history]) a.sort((x, y) => byDate(y, x));
+const done = M.filter((m) => m.x != null),
+  upcoming = M.filter((m) => m.x == null);
+const all = rows(db, done),
+  elo = [...all].sort((a, b) => b.elo - a.elo);
+const [page, id] = location.pathname
+  .slice(new URL(document.baseURI).pathname.length)
+  .split("/");
+const q = new URLSearchParams(location.search),
+  $ = (s) => document.querySelector(s);
+const esc = (v) =>
+  String(v ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+const norm = (s) =>
+  String(s)
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .replaceAll("đ", "d");
+const find = (a, i) => a.find((o) => o.id === i) || {};
+const name = (i) => esc(find(P, i).name);
+const date = (s) => s?.split("-").reverse().join("/") || "";
+const event = (i) =>
+  [find(E, i).name, find(E, i).season].filter(Boolean).join(" ");
+const link = (i) => `<a href="game-thu/${i}/">${name(i)}</a>`;
+const eventLink = (i) =>
+  i ? `<a href="giai-dau/${i}/">${esc(event(i))}</a>` : "";
+const ext = (u, t, c = "") =>
+  u
+    ? `<a class="${c}" target="_blank" rel="noopener noreferrer" href="${esc(u)}">${t}</a>`
+    : "";
+const img = (o) =>
+  o.image
+    ? `<img class="poster" loading="lazy" src="${esc(o.image)}" alt="">`
+    : "";
+const paths = {
+  search: "M17 17l5 5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0",
+  chart: "M4 20V11h3v9zM11 20V4h3v16zM18 20V8h3v12z",
+  cup: "M6 3h12v5q0 7-6 7T6 8zM6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 15v5M7 21h10",
+  users:
+    "M14 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M2 21q0-7 8-7t8 7M17 5q6 3 0 6M19 15q4 1 4 6",
+  ball: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 7l5 4-2 5H9l-2-5zM12 7V2M7 11L3 9M17 11l4-2M9 16l-3 4M15 16l3 4",
+  field:
+    "M2 5h20v14H2zM12 5v14M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M2 9h3v6H2M22 9h-3v6h3",
+  news: "M4 3h16v18H4zM8 7h8M8 11h8M8 15h5",
+  vs: "M3 7h17l-4-4M21 17H4l4 4",
+  menu: "M2 5h20M2 12h20M2 19h20",
+};
+const icon = (k) =>
+  `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[k]}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+const nav = {
+  "": "Trang chủ",
+  "tin-tuc": "Tin tức",
+  "giai-dau": "Giải đấu",
+  "game-thu": "Game thủ",
+  "doi-dau": "Đối đầu",
+  "thong-ke": "Thống kê",
+  "nghien-cuu": "Bình luận & Nghiên cứu",
+  video: "Video",
+  "lich-su": "Biên niên sử",
+  "gioi-thieu": "Giới thiệu",
+};
+const brand = `<a class="brand" href="./"><img width="48" src="assets/logo.svg" alt=""><span>TECMO <b>VIETNAM</b><small>${esc(db.name)}</small></span></a>`;
+$("header").innerHTML =
+  `<div class="wrap top">${brand}<form action="tim-kiem/" class="search"><input aria-label="Tìm kiếm" name="q" placeholder="Tìm game thủ, giải đấu, bài viết..." value="${esc(q.get("q"))}"><button aria-label="Tìm">${icon("search")}</button></form>${ext(db.facebook, "<b>f</b><span>Nhóm Facebook</span>", "fb")}${ext(db.youtube, "YouTube")}<button id="menu" aria-expanded="false" aria-label="Menu">${icon("menu")}</button></div><nav><div class="wrap">${Object.entries(
+    nav,
+  )
+    .map(
+      ([p, t]) =>
+        `<a href="${p ? p + "/" : "./"}" class="${page === p ? "active" : ""}">${t}</a>`,
+    )
+    .join("")}</div></nav>`;
+$("#menu").onclick = (e) =>
+  e.currentTarget.setAttribute(
+    "aria-expanded",
+    $("nav").classList.toggle("open"),
+  );
+$("footer").innerHTML =
+  `<div class="wrap top">${brand} Đam mê – Chiến thuật – Lịch sử <a href="gioi-thieu/">Liên hệ & chính sách</a></div>`;
+const empty = (s = "dữ liệu") => `<p class="empty">Chưa có ${s}.</p>`;
+const section = (title, body, more = "", label = "Xem tất cả") =>
+  `<section><div class="heading"><h2>${title}</h2>${more ? `<a href="${more}">${label} →</a>` : ""}</div>${body || empty()}</section>`;
+const options = (values, selected) =>
+  values
+    .map((v) => {
+      const [i, t] = Array.isArray(v) ? v : [v, v];
+      return `<option value="${esc(i)}" ${i === selected ? "selected" : ""}>${esc(t)}</option>`;
+    })
+    .join("");
+const choices = P.map((o) => [o.id, o.name]);
+const selector = (key, label, values, selected = "", optional = true) =>
+  `<label>${label}<select name="${key}">${optional ? '<option value="">Tất cả</option>' : ""}${options(values, selected)}</select></label>`;
+const versus = () =>
+  `<div class="pair">${selector("a", "Game thủ 1", choices, q.get("a") || P[0]?.id, false)}<i>VS</i>${selector("b", "Game thủ 2", choices, q.get("b") || P[1]?.id, false)}</div>`;
+const metrics = (items) =>
+  `<div class="metrics">${items.map(([v, t, k]) => `<div>${k ? icon(k) : ""}<span><strong>${v}</strong>${t}</span></div>`).join("")}</div>`;
+const overview = (ms) =>
+  metrics([
+    [ms.length, "Trận đấu", "field"],
+    [sum(ms, goals), "Bàn thắng", "ball"],
+    [P.length, "Game thủ", "users"],
+    [E.length, "Giải đấu", "cup"],
+    [ms.length ? rate(sum(ms, goals), ms.length) : "—", "Bàn / trận", "chart"],
+    [A.length, "Bài viết", "news"],
+  ]);
+const colors = [
+  "#e62a39",
+  "#2369ed",
+  "#099f74",
+  "#823dd4",
+  "#f29019",
+  "#139bbf",
+  "#e53988",
+  "#384461",
+  "#008590",
+];
+function avatar(i) {
+  const p = find(P, i);
+  return p.image
+    ? `<img class="avatar" src="${esc(p.image)}" alt="">`
+    : `<svg class="avatar" viewBox="0 0 44 44" style="color:${colors[P.indexOf(p) % 9]}"><path fill="currentColor" d="M14 4h5v3h6V4h6v3h6v4h4v11h-8v18H11V22H3V11h4V7h7Z"/><path fill="#0002" d="M11 16h4v21h14V16h4v24H11Z"/><path fill="white" d="M3 17h8v3H3zM33 17h8v3h-8zM15 4h4v4h6V4h4v5h-4v3h-6V9h-4zM20 18h4v3h3v3h-3v3h-4v-3h-3v-3h3z"/></svg>`;
+}
+const roster = (ps) =>
+  ps.length
+    ? `<div class="grid">${ps.map((p) => `<a class="player" href="game-thu/${p.id}/">${avatar(p.id)}${esc(p.name)}</a>`).join("")}</div>`
+    : empty("game thủ");
+function table(head, data) {
+  return data.length
+    ? `<div class="scroll"><table><thead><tr>${head.map((h) => `<th><button>${h} ↕</button></th>`).join("")}</tr></thead><tbody>${data.map((row) => `<tr>${row.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
+    : empty();
+}
+document.addEventListener("click", (e) => {
+  const th = e.target.closest("th");
+  if (th) {
+    const body = th.closest("table").tBodies[0],
+      value = (r) => r.cells[th.cellIndex].textContent;
+    th.dirSort = -(th.dirSort || 1);
+    body.append(
+      ...[...body.rows].sort(
+        (a, b) =>
+          th.dirSort *
+          ([value(a), value(b)].every((v) => !isNaN(v))
+            ? value(a) - value(b)
+            : value(a).localeCompare(value(b), "vi", { numeric: true })),
+      ),
+    );
+  }
+  if (e.target.id === "more") {
+    limit += 12;
+    render();
+  }
+});
+const standings = (ps) =>
+  table(
+    [
+      "#",
+      "Game thủ",
+      "Trận",
+      "Thắng",
+      "Hòa",
+      "Thua",
+      "BT",
+      "BB",
+      "HS",
+      "Điểm",
+      "5 trận cuối",
+    ],
+    ps.map((p, i) => [
+      i + 1,
+      link(p.id),
+      p.n,
+      p.w,
+      p.d,
+      p.l,
+      p.g,
+      p.c,
+      p.gd,
+      p.pts,
+      p.form.slice(-5).join(" "),
+    ]),
+  );
+const eloTable = (ps) =>
+  ps.length
+    ? table(
+        ["#", "Game thủ", "Elo", "Đỉnh Elo"],
+        ps.map((p, i) => [
+          i + 1,
+          link(p.id),
+          p.elo.toFixed(1),
+          p.peak.toFixed(1),
+        ]),
+      )
+    : empty("trận đấu để tính Elo");
+const score = (m) =>
+  `${link(m.a)} <b>${m.x == null ? "–" : m.x + " : " + m.y}</b> ${link(m.b)}`;
+const matches = (ms) =>
+  ms.length
+    ? table(
+        ["Ngày", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
+        ms.map((m) => [
+          date(m.date),
+          eventLink(m.event),
+          esc(m.round),
+          score(m),
+          [m.teamA, m.teamB]
+            .filter(Boolean)
+            .map((t) => esc(find(db.teams, t).name))
+            .join(" – "),
+          ext(m.youtube || V.find((v) => v.match === m.id)?.youtube, "▶ Xem"),
+        ]),
+      )
+    : empty("trận đấu");
+function cards(posts) {
+  return (
+    posts
+      .map(
+        (p) =>
+          `<article>${img(p)}<small>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</small><h3><a href="tin-tuc/${p.id}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")}</article>`,
+      )
+      .join("") || empty("bài viết")
+  );
+}
+function video(v) {
+  const u = new URL(v.youtube),
+    key = u.searchParams.get("v") || u.pathname.split("/").pop();
+  const time = u.searchParams.get("t") || u.searchParams.get("start") || "0";
+  const seconds =
+    Number(time) ||
+    [...time.matchAll(/(\d+)([hms])/g)].reduce(
+      (s, m) => s + Number(m[1]) * { h: 3600, m: 60, s: 1 }[m[2]],
+      0,
+    );
+  return `<article><h3>${ext(v.youtube, esc(v.title))}</h3>${v.match ? score(find(M, v.match)) : ""} ${date(v.date)} ${v.post ? ext(find(A, v.post).facebook, "Bình luận") : ""}${/^[\w-]{11}$/.test(key) ? `<iframe loading="lazy" title="Video trận đấu" allowfullscreen src="https://www.youtube-nocookie.com/embed/${key}?start=${seconds}"></iframe>` : ""}</article>`;
+}
+const videos = (vs) => vs.map(video).join("") || empty("video");
+const related = (o, i) =>
+  o.players?.includes(i) || (o.match && has(find(M, o.match), i));
+const tournament = (o) => o.event || find(M, o.match).event;
+const champions = (es) =>
+  es
+    .filter((e) => e.champion)
+    .map((e) => `<p>🏆 ${eventLink(e.id)} · ${link(e.champion)}</p>`)
+    .join("");
+function home() {
+  const live = E.find((e) => !e.champion && done.some((m) => m.event === e.id));
+  return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P.slice(0, 9)), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "tin-tuc/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${section("Bảng xếp hạng Elo", eloTable(elo.slice(0, 10)), "thong-ke/")}${
+   live
+     ? section(
+         eventLink(live.id),
+         standings(
+           rows(
+             db,
+             done.filter((m) => m.event === live.id),
+             live,
+           ),
+         ),
+       )
+     : ""
+ }${section("Nhà vô địch", champions([...E].sort(byDateSafe).reverse()).slice(0) || empty("nhà vô địch"))}${section("Kỷ lục Tecmo", records(done))}</div></div>`;
+}
+const byDateSafe = (a, b) => (a.date || "").localeCompare(b.date || "");
+function records(ms) {
+  if (!ms.length) return empty("kỷ lục");
+  const ps = rows(db, ms);
+  function best(a, f, title, format) {
+    const max = Math.max(...a.map(f));
+    return max
+      ? `<p>${title} · <b>${max}</b><br>${a
+          .filter((x) => f(x) === max)
+          .slice(0, 3)
+          .map(format)
+          .join(", ")}</p>`
+      : "";
+  }
+  return (
+    best(ms, goals, "Nhiều bàn nhất", score) +
+    best(ms, margin, "Cách biệt lớn nhất", score) +
+    Object.entries({
+      g: "Ghi bàn",
+      w: "Chiến thắng",
+      best: "Chuỗi thắng",
+      unbeaten: "Bất bại",
+      shut: "Giữ sạch lưới",
+    })
+      .map(([k, t]) =>
+        best(
+          ps,
+          (p) => p[k],
+          t,
+          (p) => link(p.id),
+        ),
+      )
+      .join("")
+  );
+}
+function group(ms, f) {
+  const g = new Map();
+  for (const m of ms) {
+    const k = f(m);
+    if (!g.has(k)) g.set(k, []);
+    g.get(k).push(m);
+  }
+  return [...g].sort(([a], [b]) =>
+    String(a).localeCompare(String(b), "vi", { numeric: true }),
+  );
+}
+function bars(data) {
+  const max = Math.max(1, ...data.map((a) => a[1]));
+  return data
+    .map(
+      ([label, n]) =>
+        `<div class="bar" tabindex="0" title="${pct(
+          n,
+          sum(data, (x) => x[1]),
+        )}"><span>${esc(label)}</span><div><b style="width:${(100 * n) / max}%"></b></div>${n}</div>`,
+    )
+    .join("");
+}
+function chart(ps, radar = false) {
+  if (!ps.length) return empty("dữ liệu biểu đồ");
+  const values = ps.flatMap((p) => p.line.map((a) => a[1])),
+    low = Math.min(db.elo, ...values) - 5,
+    high = Math.max(db.elo, ...values) + 5;
+  const axes = [
+    "Thắng",
+    "Bất bại",
+    "Ghi bàn",
+    "Giữ sạch lưới",
+    "Hiệu số dương",
+  ];
+  const idx = new Map(done.map((m, i) => [m.id, i + 1]));
+  const xy = (j, v) => [
+    300 + 175 * v * Math.sin(j * Math.PI * 0.4),
+    200 - 140 * v * Math.cos(j * Math.PI * 0.4),
+  ];
+  const legend = ps
+    .map((p, i) => `<b style="color:${colors[i % 9]}">● ${esc(p.name)}</b>`)
+    .join(" &nbsp; ");
+  const grid = radar
+    ? [0.25, 0.5, 0.75, 1]
+        .map(
+          (v) =>
+            `<polygon fill="none" stroke="#cdd9e7" points="${axes.map((_, i) => xy(i, v)).join(" ")}"/>`,
+        )
+        .join("") +
+      axes
+        .map(
+          (t, i) =>
+            `<text x="${xy(i, 1.31)[0]}" y="${xy(i, 1.31)[1] + 5}" text-anchor="middle">${t}</text>`,
+        )
+        .join("")
+    : [0, 0.5, 1]
+        .map(
+          (t) =>
+            `<text x="0" y="${355 - 320 * t}">${Math.round(low + t * (high - low))}</text><path d="M52 ${350 - 320 * t}h535" stroke="#ccd7e6"/>`,
+        )
+        .join("");
+  return (
+    legend +
+    `<svg class="plot" viewBox="0 0 600 380">${grid}${ps
+      .map((p, i) => {
+        const color = colors[i % 9];
+        const points = radar
+          ? [p.w, p.w + p.d, p.g, p.shut, Math.max(0, p.gd)].map((v, j) => [
+              ...xy(
+                j,
+                v /
+                  Math.max(
+                    1,
+                    j === 2
+                      ? Math.max(...ps.map((o) => o.g))
+                      : j === 4
+                        ? Math.max(...ps.map((o) => o.gd))
+                        : p.n,
+                  ),
+              ),
+              axes[j] + " " + v,
+            ])
+          : [["Ban đầu", db.elo], ...p.line].map(([d, e, m]) => [
+              52 + (530 * (idx.get(m) || 0)) / Math.max(1, done.length),
+              350 - (320 * (e - low)) / (high - low),
+              d + " · " + e.toFixed(1),
+            ]);
+        const tag = radar ? "polygon" : "polyline";
+        return `<${tag} stroke="${color}" stroke-width="2" fill="${radar ? color + "22" : "none"}" points="${points.map(([x, y]) => [x, y]).join(" ")}"/>${points.map(([x, y, t]) => `<circle tabindex="0" cx="${x}" cy="${y}" r="4" fill="${color}" data-tip="${esc(p.name + " · " + t)}"><title>${esc(p.name + " · " + t)}</title></circle>`).join("")}`;
+      })
+      .join("")}</svg><output>Chọn một điểm để xem chi tiết.</output>`
+  );
+}
+for (const type of ["focusin", "pointerover", "click"])
+  document.addEventListener(type, (e) => {
+    if (e.target.dataset.tip)
+      e.target.closest("svg").nextElementSibling.textContent =
+        e.target.dataset.tip;
+  });
+const summary = (ms) =>
+  metrics([
+    [ms.length, "Trận"],
+    [sum(ms, goals), "Bàn"],
+    [rate(sum(ms, goals), ms.length), "Bàn / trận"],
+  ]);
+function breakdown(ms) {
+  if (!ms.length) return empty("kết quả");
+  const n = (f) => ms.filter(f).length;
+  const ratios = [
+    ["Có thắng thua", (m) => margin(m) > 0],
+    ["Hòa", (m) => !margin(m)],
+    ["Hòa 0–0", (m) => !goals(m)],
+    ["Từ 3 bàn", (m) => goals(m) >= 3],
+    ...[1, 2, 3].map((i) => [
+      "Cách biệt " + i + (i === 3 ? "+" : ""),
+      (m) => Math.min(3, margin(m)) === i,
+    ]),
+  ];
+  const scores = group(ms, (m) =>
+    [Math.max(m.x, m.y), Math.min(m.x, m.y)].join("–"),
+  ).sort((a, b) => b[1].length - a[1].length);
+  return (
+    summary(ms) +
+    table(
+      ["Kết quả", "Trận", "Tỷ lệ"],
+      ratios.map(([k, f]) => [k, n(f), pct(n(f), ms.length)]),
+    ) +
+    "<h3>Phân bố bàn thắng</h3>" +
+    bars(group(ms, goals).map(([k, v]) => [k + " bàn", v.length])) +
+    "<h3>Tần suất tỷ số · đội nhiều bàn trước</h3>" +
+    scores
+      .map(
+        ([k, v]) =>
+          `<button class="heat" title="${pct(v.length, ms.length)}" style="background:rgba(28,122,245,${0.06 + (0.42 * v.length) / scores[0][1].length})">${k} · ${v.length} trận</button>`,
+      )
+      .join("")
+  );
+}
+function statistics(ms, f) {
+  const ps = rows(db, ms).filter((p) => p.n >= Number(f.min || 1));
+  const selected = elo.filter((p) =>
+    f.player
+      ? p.id === f.player
+      : !f.compare?.length || f.compare.includes(p.id),
+  );
+  const periods = [
+    ["Năm", (m) => m.date.slice(0, 4)],
+    ["Tháng", (m) => m.date.slice(0, 7)],
+    ["Mùa", (m) => event(m.event)],
+    ["Loại giải", (m) => find(E, m.event).type],
+  ];
+  const refs = group(
+    db.references.filter(
+      (m) => +m.date.slice(0, 4) >= new Date().getFullYear() - 20,
+    ),
+    (m) => m.type,
+  );
+  return (
+    section("Tổng quan", breakdown(ms)) +
+    section(
+      "Thành tích game thủ",
+      table(
+        [
+          "Game thủ",
+          "Trận",
+          "Thắng",
+          "% thắng",
+          "BT",
+          "BT/trận",
+          "BB/trận",
+          "HS",
+          "Cúp",
+        ],
+        ps.map((p) => [
+          link(p.id),
+          p.n,
+          p.w,
+          p.percent,
+          p.g,
+          p.avg,
+          p.def,
+          p.gd,
+          p.cups,
+        ]),
+      ),
+    ) +
+    section("Kỷ lục", records(ms)) +
+    section(
+      "Elo toàn lịch sử",
+      `<p>Điểm đầu ${db.elo} · K = ${db.k}. Điểm mới = điểm cũ + K × (S − E). E = 1 / (1 + 10^((Elo đối thủ − Elo của bạn) / 400)). S bằng 1 khi thắng, 0,5 khi hòa và 0 khi thua. Trục ngang theo thứ tự trận toàn hệ thống.</p>` +
+        eloTable(elo) +
+        chart(selected),
+    ) +
+    section(
+      "Biến động theo thời gian",
+      periods
+        .map(([t, key]) =>
+          table(
+            [t, "Trận", "Bàn", "Bàn/trận", f.player ? "Thắng" : "Hòa"],
+            group(ms, key).map(([k, a]) => [
+              esc(k || "Khác"),
+              a.length,
+              sum(a, goals),
+              rate(sum(a, goals), a.length),
+              f.player
+                ? rows(db, a).find((p) => p.id === f.player).w
+                : a.filter((m) => !margin(m)).length,
+            ]),
+          ),
+        )
+        .join(""),
+    ) +
+    section(
+      "World Cup & EURO · 20 năm gần đây",
+      refs
+        .map(([k, a]) => {
+          const similarity = (fn) =>
+            1 -
+            [...new Set([...a, ...ms].map(fn))].reduce(
+              (s, v) =>
+                s +
+                Math.abs(
+                  a.filter((m) => fn(m) === v).length / a.length -
+                    ms.filter((m) => fn(m) === v).length / ms.length,
+                ),
+              0,
+            ) /
+              2;
+          return (
+            "<h3>" +
+            k +
+            "</h3>" +
+            [...new Set(a.map((m) => m.source))]
+              .map((u) => ext(u, "Nguồn ↗"))
+              .join(" ") +
+            (ms.length
+              ? " · Tương đồng phân bố bàn thắng " + pct(similarity(goals), 1)
+              : "") +
+            breakdown(a)
+          );
+        })
+        .join("") || empty("dữ liệu có nguồn kiểm chứng"),
+    )
+  );
+}
+function duel(ms, f) {
+  if (f.a === f.b)
+    return empty("đối đầu với chính mình. Hãy chọn hai game thủ khác nhau");
+  const ps = rows(db, ms, {}, [f.a, f.b]),
+    [a, b] = [f.a, f.b].map((i) => find(ps, i));
+  const n = ms.length;
+  return (
+    section(
+      name(f.a) + " vs " + name(f.b),
+      n
+        ? summary(ms) +
+            bars([
+              [a.name, a.w],
+              ["Hòa", a.d],
+              [b.name, b.w],
+            ]) +
+            table(
+              ["Chỉ số", name(f.a), name(f.b)],
+              Object.entries({
+                w: "Thắng",
+                d: "Hòa",
+                l: "Thua",
+                g: "Bàn thắng",
+                gd: "Hiệu số",
+                avg: "Bàn/trận",
+                best: "Chuỗi thắng",
+              }).map(([k, t]) => [
+                t,
+                ...[a, b].map(
+                  (p) => p[k] + ("wdl".includes(k) ? " · " + pct(p[k], n) : ""),
+                ),
+              ]),
+            ) +
+            chart([a, b], true) +
+            records(ms)
+        : empty("trận đối đầu trong phạm vi đã chọn"),
+    ) +
+    (n
+      ? section("5 trận gần nhất", matches(ms.slice(-5).reverse())) +
+        section("Toàn bộ đối đầu", matches([...ms].reverse()))
+      : "")
+  );
+}
+function profile() {
+  const o = find(P, id),
+    ms = done.filter((m) => has(m, id)),
+    p = find(all, id);
+  return (
+    section(
+      avatar(id) + name(id),
+      `<p>${[o.aliases?.join(", "), o.bio, o.style].filter(Boolean).map(esc).join(" · ")}</p>` +
+        metrics([
+          [
+            E.filter(
+              (e) =>
+                e.players?.includes(id) ||
+                M.some((m) => m.event === e.id && has(m, id)),
+            ).length,
+            "Giải đấu",
+          ],
+          [ms.length, "Trận"],
+          [E.filter((e) => e.champion === id).length, "Vô địch"],
+          [p.n ? "#" + (elo.indexOf(p) + 1) : "—", "Hạng Elo"],
+        ]) +
+        (p.n
+          ? standings([p]) +
+            `<p>Thắng ${p.percent}% · ${p.avg} bàn/trận · Chuỗi thắng ${p.best} · Bất bại ${p.unbeaten}</p>`
+          : "") +
+        `<a class="btn" href="doi-dau/?a=${id}&b=${P.find((a) => a.id !== id)?.id}">Tra cứu đối đầu</a>`,
+    ) +
+    section("Diễn biến Elo", p.n ? chart([p]) : empty()) +
+    section(
+      "Thành tích từng mùa",
+      group(ms, (m) => m.event)
+        .map(
+          ([i, a]) =>
+            eventLink(i) + standings(rows(db, a).filter((p) => p.id === id)),
+        )
+        .join(""),
+    ) +
+    section("Lịch sử thi đấu", matches(ms.reverse())) +
+    section("Bài viết", cards(A.filter((a) => related(a, id)))) +
+    section("Video", videos(V.filter((a) => related(a, id))))
+  );
+}
+function league() {
+  const o = find(E, id),
+    ms = M.filter((m) => m.event === id),
+    results = ms.filter((m) => m.x != null);
+  return (
+    section(
+      esc(event(id)),
+      img(o) +
+        `<p>${esc([o.type, o.date, o.end, o.format].filter(Boolean).join(" · "))}</p>${champions([o])}${(o.teams || []).map((i) => esc(find(db.teams, i).name)).join(", ")}` +
+        summary(results),
+    ) +
+    section(
+      "Bảng xếp hạng",
+      standings(
+        rows(db, results, o, [
+          ...new Set([...(o.players || []), ...ms.flatMap((m) => [m.a, m.b])]),
+        ]),
+      ),
+    ) +
+    section("Lịch và kết quả theo vòng", matches(ms)) +
+    (o.cup
+      ? section(
+          "Vòng loại trực tiếp",
+          '<div class="bracket">' +
+            group(ms, (m) => m.round)
+              .map(
+                ([r, a]) =>
+                  `<div><h3>${esc(r)}</h3>${a.map((m) => "<p>" + score(m) + "</p>").join("")}</div>`,
+              )
+              .join("") +
+            "</div>",
+        )
+      : "") +
+    section("Kỷ lục", records(results)) +
+    section("Bài viết", cards(A.filter((a) => tournament(a) === id))) +
+    section("Video", videos(V.filter((a) => tournament(a) === id)))
+  );
+}
+const news = ["tin-tuc", "nghien-cuu"].includes(page),
+  stats = page === "thong-ke",
+  h2h = page === "doi-dau",
+  vid = page === "video";
+const list = (a, key) => [...new Set(a.map(key).filter(Boolean))].sort();
+function filters() {
+  const source = news ? A : vid ? V : M;
+  return `<form id="filters">${h2h ? versus() : stats ? "" : '<label>Từ khóa<input type="search" name="text" placeholder="Nhập để tìm…"></label>'}
+ ${!h2h ? selector("player", "Game thủ", choices) : ""}
+ ${selector(
+   "event",
+   "Giải đấu",
+   E.map((e) => [e.id, event(e.id)]),
+ )}
+ ${selector("year", "Năm", list(source, (o) => o.date.slice(0, 4)).reverse())}
+ ${
+   news
+     ? selector(
+         "month",
+         "Tháng",
+         list(A, (o) => o.date.slice(5, 7)),
+       ) +
+       selector(
+         "author",
+         "Tác giả",
+         list(A, (o) => o.author),
+       ) +
+       selector(
+         "category",
+         "Chuyên mục",
+         list(A, (o) => o.category),
+       ) +
+       selector(
+         "sort",
+         "Sắp xếp",
+         [
+           ["new", "Mới nhất"],
+           ["old", "Cũ nhất"],
+         ],
+         "new",
+         false,
+       )
+     : ""
+ }
+ ${
+   vid
+     ? selector(
+         "round",
+         "Vòng",
+         list(V, (v) => v.round || find(M, v.match).round),
+       )
+     : ""
+ }
+ ${
+   stats || h2h
+     ? selector(
+         "season",
+         "Mùa",
+         list(E, (e) => e.season),
+       ) +
+       selector(
+         "type",
+         "Loại giải",
+         list(E, (e) => e.type),
+       ) +
+       '<label>Từ ngày<input type="date" name="from"></label><label>Đến ngày<input type="date" name="to"></label>'
+     : ""
+ }
+ ${stats ? '<label>Số trận tối thiểu<input type="number" name="min" min="1" value="1"></label><details><summary>So sánh Elo</summary>' + P.map((p) => `<label><input type="checkbox" name="compare" value="${p.id}">${esc(p.name)}</label>`).join("") + "</details>" : ""}
+ <button type="reset">Đặt lại</button></form>`;
+}
+let limit = 12;
+function render() {
+  const form = $("#filters"),
+    data = new FormData(form),
+    f = Object.fromEntries(data);
+  f.compare = data.getAll("compare");
+  let source = (news ? A : vid ? V : done).filter((o) => {
+    const i = tournament(o),
+      e = find(E, i);
+    return (
+      (!f.text ||
+        norm([o.title, o.summary, o.body, o.tags, o.author]).includes(
+          norm(f.text),
+        )) &&
+      (!f.event || i === f.event) &&
+      (!f.player || (stats ? has(o, f.player) : related(o, f.player))) &&
+      (!h2h || (has(o, f.a) && has(o, f.b))) &&
+      (!f.year || o.date.startsWith(f.year)) &&
+      (!f.month || o.date.slice(5, 7) === f.month) &&
+      (!f.from || o.date >= f.from) &&
+      (!f.to || o.date <= f.to) &&
+      (!f.type || e.type === f.type) &&
+      (!f.season || String(e.season) === f.season) &&
+      (!f.author || o.author === f.author) &&
+      (!f.category || o.category === f.category) &&
+      (!f.round || String(o.round || find(M, o.match).round) === f.round) &&
+      (page !== "nghien-cuu" || o.research)
+    );
+  });
+  if (f.sort === "old") source.reverse();
+  $("#result").innerHTML = stats
+    ? statistics(source, f)
+    : h2h
+      ? duel(source, f)
+      : section(
+          source.length + " " + (vid ? "video" : "bài viết"),
+          (vid ? videos : cards)(source.slice(0, limit)) +
+            (source.length > limit
+              ? '<button id="more" class="btn">Tải thêm</button>'
+              : ""),
+        );
+}
+function content() {
+  if (!page) return home();
+  if (id && news) {
+    const p = find(A, id);
+    return (
+      section(
+        esc(p.title),
+        `${img(p)}<p>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</p><p class="body">${esc(p.body || p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")} ${ext(p.youtube, "Xem video")}<p>${(p.players || []).map(link).join(", ")} ${eventLink(tournament(p))} ${p.match ? score(find(M, p.match)) : ""}</p>`,
+      ) +
+      section(
+        "Bài liên quan",
+        cards(
+          A.filter(
+            (a) =>
+              a !== p &&
+              (a.category === p.category ||
+                (p.event && p.event === a.event) ||
+                p.players?.some((i) => related(a, i))),
+          ).slice(0, 4),
+        ),
+      )
+    );
+  }
+  if (news || vid || stats || h2h)
+    return `<h1>${nav[page]}</h1>${filters()}<div id="result"></div>`;
+  const term = norm(q.get("q") || "");
+  const filtered = (a) =>
+    a.filter((o) =>
+      norm([
+        o.title,
+        o.name,
+        o.season,
+        o.summary,
+        o.tags,
+        o.aliases,
+        o.body,
+      ]).includes(term),
+    );
+  const people = section("Game thủ", roster(filtered(P)));
+  const events = section(
+    "Giải đấu",
+    group(filtered(E), (e) => e.type)
+      .map(
+        ([t, a]) =>
+          `<h3>${esc(t || "Khác")}</h3>${a.map((e) => "<p>" + eventLink(e.id) + "</p>").join("")}`,
+      )
+      .join("") || empty("giải đấu"),
+  );
+  if (page === "game-thu")
+    return id
+      ? profile()
+      : people + section("Bảng xếp hạng Elo", eloTable(elo));
+  if (page === "giai-dau")
+    return id
+      ? league()
+      : events +
+          section("Kết quả", matches([...done].reverse())) +
+          section("Lịch thi đấu", matches(upcoming));
+  if (page === "tim-kiem")
+    return (
+      "<h1>Kết quả tìm kiếm</h1>" +
+      people +
+      events +
+      section("Tin tức", cards(filtered(A))) +
+      section("Video", videos(filtered(V)))
+    );
+  if (page === "lich-su")
+    return (
+      section(
+        "Biên niên sử Tecmo",
+        db.history
+          .map(
+            (o) =>
+              `<article class="timeline"><b>${date(o.date)}</b><h3>${esc(o.title)}</h3>${img(o)}${esc(o.body)} ${eventLink(o.event)} ${(o.players || []).map(link).join(", ")} ${o.match ? score(find(M, o.match)) : ""}</article>`,
+          )
+          .join("") || empty("cột mốc"),
+      ) + section("Nhà vô địch qua các mùa", champions([...E].sort(byDateSafe)))
+    );
+  return section(
+    "Tecmo World Cup Soccer & You",
+    `<p>Tecmo Vietnam lưu giữ những trận đấu, câu chuyện và phân tích chiến thuật của cộng đồng người chơi Tecmo World Cup Soccer. Bạn có thể tìm lại một mùa giải, xem hành trình của từng game thủ hoặc so sánh hai đối thủ.</p><h3>Giao lưu và liên hệ</h3><p>Để thảo luận, gửi tư liệu hoặc đề nghị sửa hay gỡ thông tin, hãy liên hệ quản trị viên trong nhóm Facebook.</p>${ext(db.facebook, "Tham gia nhóm Facebook ↗", "btn")} ${ext(db.youtube, "Kênh YouTube")}<h3>Chính sách dữ liệu</h3><p>Thống kê chỉ bao gồm kết quả đã nhập. Tác giả giữ quyền đối với bài viết và hình ảnh. Vui lòng xin phép trước khi đăng lại. Bài gốc có thể yêu cầu tư cách thành viên. Video nhúng từ YouTube chịu chính sách của nền tảng này.</p>`,
+  );
+}
+$("main").innerHTML = content();
+if ($("#filters")) {
+  const form = $("#filters");
+  form.oninput = () => {
+    limit = 12;
+    render();
+  };
+  form.onreset = () => setTimeout(form.oninput, 0);
+  form.onsubmit = (e) => e.preventDefault();
+  render();
+}
