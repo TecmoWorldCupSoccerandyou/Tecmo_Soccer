@@ -76,7 +76,7 @@ def validate(d):
             if k in ["matches", "posts", "videos", "history", "references"] or o.get(
                 "date"
             ):
-                check(date.fromisoformat(o["date"]).isoformat() == o["date"])
+                check((k=="matches" and re.fullmatch(r"[12][0-9]{3}",o["date"])) or date.fromisoformat(o["date"]).isoformat() == o["date"])
             if k in ["players", "events", "teams"]:
                 check(o["name"].strip())
             if k in ["posts", "videos", "history"]:
@@ -88,7 +88,7 @@ def validate(d):
             for f, t in [
                 ("a", "players"),
                 ("b", "players"),
-                ("champion", "players"),
+                ("champion", "players"), ("otherChampion","players"),
                 ("event", "events"),
                 ("match", "matches"),
                 ("teamA", "teams"),

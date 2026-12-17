@@ -66,7 +66,7 @@ export function rows(db, ms, rules = {}, participants = []) {
     p.def = rate(p.c, p.n);
     p.percent = rate(100 * p.w, p.n);
     p.cups = db.events.filter(
-      (e) => e.champion === p.id && ms.some((m) => m.event === e.id),
+      (e) => [e.champion,e.otherChampion].includes(p.id) && ms.some((m) => m.event === e.id),
     ).length;
   }
   const keys = rules.order || ["pts", "gd", "h2h"];

@@ -29,7 +29,7 @@ const find = (a, i) => a.find((o) => o.id === i) || {};
 const name = (i) => esc(find(P, i).name);
 const date = (s) => s?.split("-").reverse().join("/") || "";
 const event = (i) =>
-  [find(E, i).name, find(E, i).season].filter(Boolean).join(" ");
+  [find(E, i).name, find(E,i).name?.includes(find(E,i).season) ? "" : find(E,i).season].filter(Boolean).join(" ");
 const link = (i) => `<a href="game-thu/${i}/">${name(i)}</a>`;
 const eventLink = (i) =>
   i ? `<a href="giai-dau/${i}/">${esc(event(i))}</a>` : "";
@@ -204,7 +204,7 @@ const score = (m) =>
 const matches = (ms) =>
   ms.length
     ? table(
-        ["Ngày", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
+        ["Ngày / năm", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
         ms.map((m) => [
           date(m.date),
           eventLink(m.event),
@@ -247,12 +247,12 @@ const tournament = (o) => o.event || find(M, o.match).event;
 const champions = (es) =>
   es
     .filter((e) => e.champion)
-    .map((e) => `<p>🏆 ${eventLink(e.id)} · ${link(e.champion)}</p>`)
+    .map((e) => `<p>🏆 ${eventLink(e.id)} · ${e.otherChampion ? "Núi rừng · "+link(e.champion)+" / Đồng bằng · "+link(e.otherChampion) : link(e.champion)}</p>`)
     .join("");
 function home() {
-  const live = E.find((e) => !e.champion && done.some((m) => m.event === e.id));
+  const live = [...E].reverse().find((e) => e.type==="Tecmo League" && !e.champion && done.some((m) => m.event === e.id));
   return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
- <div class="columns"><div>${section("Game thủ Tecmo", roster(P.slice(0, 9)), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "tin-tuc/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "tin-tuc/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
  <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${section("Bảng xếp hạng Elo", eloTable(elo.slice(0, 10)), "thong-ke/")}${
    live
      ? section(
@@ -266,7 +266,7 @@ function home() {
          ),
        )
      : ""
- }${section("Nhà vô địch", champions([...E].sort(byDateSafe).reverse()).slice(0) || empty("nhà vô địch"))}${section("Kỷ lục Tecmo", records(done))}</div></div>`;
+ }${section("Nhà vô địch", champions([...E].sort(byDateSafe).reverse().filter(e=>e.champion).slice(0,5)) || empty("nhà vô địch"))}${section("Kỷ lục Tecmo", records(done))}</div></div>`;
 }
 const byDateSafe = (a, b) => (a.date || "").localeCompare(b.date || "");
 function records(ms) {
@@ -451,7 +451,7 @@ function statistics(ms, f) {
   );
   const periods = [
     ["Năm", (m) => m.date.slice(0, 4)],
-    ["Tháng", (m) => m.date.slice(0, 7)],
+    ["Tháng", (m) => m.date.length===4?m.date+" · chưa rõ tháng":m.date.slice(0,7)],
     ["Mùa", (m) => event(m.event)],
     ["Loại giải", (m) => find(E, m.event).type],
   ];
@@ -610,7 +610,7 @@ function profile() {
             "Giải đấu",
           ],
           [ms.length, "Trận"],
-          [E.filter((e) => e.champion === id).length, "Vô địch"],
+          [E.filter((e) => [e.champion,e.otherChampion].includes(id)).length, "Vô địch"],
           [p.n ? "#" + (elo.indexOf(p) + 1) : "—", "Hạng Elo"],
         ]) +
         (p.n
@@ -646,7 +646,7 @@ function league() {
         summary(results),
     ) +
     section(
-      "Bảng xếp hạng",
+      o.cup || o.otherChampion ? "Thống kê chung · tham khảo" : "Bảng xếp hạng",
       standings(
         rows(db, results, o, [
           ...new Set([...(o.players || []), ...ms.flatMap((m) => [m.a, m.b])]),
@@ -658,7 +658,7 @@ function league() {
       ? section(
           "Vòng loại trực tiếp",
           '<div class="bracket">' +
-            group(ms, (m) => m.round)
+            group(ms.filter(m=>!/^((vòng )?bảng)/i.test(m.round)), (m) => m.round).sort((a,b)=>ms.indexOf(a[1][0])-ms.indexOf(b[1][0]))
               .map(
                 ([r, a]) =>
                   `<div><h3>${esc(r)}</h3>${a.map((m) => "<p>" + score(m) + "</p>").join("")}</div>`,
@@ -762,8 +762,8 @@ function render() {
       (!h2h || (has(o, f.a) && has(o, f.b))) &&
       (!f.year || o.date.startsWith(f.year)) &&
       (!f.month || o.date.slice(5, 7) === f.month) &&
-      (!f.from || o.date >= f.from) &&
-      (!f.to || o.date <= f.to) &&
+      (!f.from || o.date.length===10 && o.date >= f.from) &&
+      (!f.to || o.date.length===10 && o.date <= f.to) &&
       (!f.type || e.type === f.type) &&
       (!f.season || String(e.season) === f.season) &&
       (!f.author || o.author === f.author) &&
@@ -869,6 +869,8 @@ function content() {
   );
 }
 $("main").innerHTML = content();
+if (["doi-dau","thong-ke","game-thu","giai-dau"].includes(page) && done.some(m=>m.date.length===4))
+ $("main").insertAdjacentHTML("afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Elo, phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
 if ($("#filters")) {
   const form = $("#filters");
   form.oninput = () => {
