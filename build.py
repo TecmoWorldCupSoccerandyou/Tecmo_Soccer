@@ -139,12 +139,12 @@ def build(d=None, out=Path("docs")):
     validate(d)
     if out.exists():
         shutil.rmtree(out)
-    out.mkdir()
+    out.mkdir(parents=True)
     (out / ".nojekyll").touch()
     shutil.copytree("assets", out / "assets")
     for f in ["app.js", "stats.js", "style.css"]:
         shutil.copy(f, out)
-    (out / "data.json").write_text(json.dumps(d, ensure_ascii=False, allow_nan=False))
+    (out / "data.json").write_text(json.dumps(d, ensure_ascii=False, allow_nan=False), encoding="utf8")
     urls = []
 
     def page(path, title, desc="", image=""):
@@ -165,7 +165,7 @@ def build(d=None, out=Path("docs")):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{esc(image if image.startswith('https:') else root+(image or 'assets/san-co.png'))}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
-<body><header></header><main><h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="app.js"></script></body></html>"""
+<body><header></header><main><h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="app.js"></script></body></html>""", encoding="utf8"
         )
 
     for p, t in zip(
