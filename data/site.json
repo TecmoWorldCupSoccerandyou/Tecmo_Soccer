@@ -8448,7 +8448,1573 @@
       "y": 1
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "id": "fb-1929961364646228",
+      "date": "2026-11-25",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Hai trận cuối và chín kịch bản vô địch miền núi",
+      "summary": "Bốn ứng viên còn cơ hội giành cúp miền núi. Hai trận đá bù sẽ quyết định thứ hạng cuối cùng.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1929961364646228/",
+      "players": [
+        "quoc",
+        "gau",
+        "mido"
+      ],
+      "category": "Thống kê và nghiên cứu",
+      "research": true,
+      "featured": true,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1928856078090090",
+      "date": "2026-11-24",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt về · Sân khấu của Si, phần 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mr Dahi, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1928856078090090/",
+      "players": [
+        "mr-dahi",
+        "si"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1928861044756260",
+      "date": "2026-11-24",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt về · Sân khấu của Si, phần 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1928861044756260/",
+      "players": [
+        "son",
+        "si"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1928987828076915",
+      "date": "2026-11-24",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt về · Thanh gặp Son sau trận hòa 2–2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1928987828076915/",
+      "players": [
+        "son",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1919475129028185",
+      "date": "2026-11-23",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt đi · Son gặp Si",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1919475129028185/",
+      "players": [
+        "son",
+        "si"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1926692278306470",
+      "date": "2026-11-22",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 14, trận 4 · Cúp đồng bằng có chủ",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1926692278306470/",
+      "players": [
+        "gau",
+        "si"
+      ],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1912555583053473",
+      "date": "2026-11-21",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 14, trận 3 · Son và Quốc trong cuộc đua hai cúp",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Si, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1912555583053473/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "si",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1912553373053694",
+      "date": "2026-11-20",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 14, trận 2 · Thanh đối đầu Mr Dahi",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Mr Dahi, Si, Bomit, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1912553373053694/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "mr-dahi",
+        "si",
+        "bomit",
+        "thanh",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1912551713053860",
+      "date": "2026-11-20",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 14, trận 1 · Mido gặp Bomit",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mr Dahi, Si, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1912551713053860/",
+      "players": [
+        "mr-dahi",
+        "si",
+        "bomit",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1919470935695271",
+      "date": "2026-11-20",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt đi · Thanh gặp Son",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1919470935695271/",
+      "players": [
+        "son",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1914660086176356",
+      "date": "2026-11-19",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 16 đội lượt đi · Si gặp Mr Dahi",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mr Dahi.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1914660086176356/",
+      "players": [
+        "mr-dahi"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1911357189839979",
+      "date": "2026-11-18",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 13 · Si và Mido",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1911357189839979/",
+      "players": [
+        "si",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1918733085769056",
+      "date": "2026-11-15",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Đọc lại bảng xếp hạng sau 12 vòng và cuộc đua Cúp Quốc gia",
+      "summary": "Tác giả đặt câu hỏi về tương quan sức mạnh giữa bảng League và các cặp đấu cúp.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1918733085769056/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "mr-dahi",
+        "si",
+        "bomit",
+        "thanh",
+        "mido"
+      ],
+      "category": "Thống kê và nghiên cứu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1910980209877677",
+      "date": "2026-11-14",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 12 · Thanh và Gấu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Si, Bomit, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1910980209877677/",
+      "players": [
+        "gau",
+        "si",
+        "bomit",
+        "thanh"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1909712976671067",
+      "date": "2026-11-11",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 11 · Mido và Son",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1909712976671067/",
+      "players": [
+        "son",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1904305527211812",
+      "date": "2026-11-09",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 24 lượt về · Si và Palun",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1904305527211812/",
+      "players": [
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1900058947636470",
+      "date": "2026-11-07",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 10 · Mido và Thanh",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1900058947636470/",
+      "players": [
+        "thanh",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1902922837350081",
+      "date": "2026-11-05",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 24 lượt về · Thanh và Palun",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1902922837350081/",
+      "players": [
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1900034490972249",
+      "date": "2026-11-04",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 9 · Gấu và Son",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1900034490972249/",
+      "players": [
+        "son",
+        "gau"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1898919101083788",
+      "date": "2026-10-31",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 8 · Hai nhóm núi rừng và đồng bằng",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Bomit.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1898919101083788/",
+      "players": [
+        "son",
+        "bomit"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1888050605503971",
+      "date": "2026-10-28",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 7 · Quốc và Mido tranh ngôi đầu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1888050605503971/",
+      "players": [
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1888025838839781",
+      "date": "2026-10-24",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 6 · Son và Gấu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1888025838839781/",
+      "players": [
+        "son",
+        "gau"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1887866002189098",
+      "date": "2026-10-21",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 5 · Si và Mido",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1887866002189098/",
+      "players": [
+        "si",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1890692718573093",
+      "date": "2026-10-21",
+      "author": "Midori Kobayashi",
+      "title": "Cúp Quốc gia 2.2026 · Vòng 24 lượt đi · Bomit gặp Thanh",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1890692718573093/",
+      "players": [
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "cup-quoc-gia-2-2026"
+    },
+    {
+      "id": "fb-1887848908857474",
+      "date": "2026-10-18",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 4 · Thanh và Mido",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1887848908857474/",
+      "players": [
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1887218302253868",
+      "date": "2026-10-17",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Vòng 3 và Cúp Quốc gia song hành",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Bomit.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1887218302253868/",
+      "players": [
+        "son",
+        "bomit"
+      ],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1881332466175785",
+      "date": "2026-10-11",
+      "author": "Midori Kobayashi",
+      "title": "League 2.2026 · Trận đá bù vòng 1 của Palun",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Mido, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1881332466175785/",
+      "players": [
+        "son",
+        "mido",
+        "palun"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "league-2-2026"
+    },
+    {
+      "id": "fb-1876777669964598",
+      "date": "2026-10-07",
+      "author": "Midori Kobayashi",
+      "title": "Công nghệ thay đổi thế nào từ thời Tecmo năm 1990?",
+      "summary": "Bài viết nhìn lại sự thay đổi của công nghệ và vai trò của kỹ năng người chơi từ khi Tecmo ra đời.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1876777669964598/",
+      "players": [],
+      "category": "Biên niên sử",
+      "research": true,
+      "featured": false
+    },
+    {
+      "id": "fb-1839758913666474",
+      "date": "2026-08-29",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Chung kết lượt về · Gấu gặp Mido",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1839758913666474/",
+      "players": [
+        "gau",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1839748680334164",
+      "date": "2026-08-28",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Vòng 5, trận 2 · Quốc gặp Gấu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1839748680334164/",
+      "players": [
+        "quoc",
+        "gau",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1836352447340454",
+      "date": "2026-08-27",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Vòng 4, trận 2 · Mido gặp Huy",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mr Dahi, Mido, Palun, Huy Nguyễn.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1836352447340454/",
+      "players": [
+        "mr-dahi",
+        "mido",
+        "palun",
+        "huy-nguyen"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1835424430766589",
+      "date": "2026-08-26",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Vòng 4, trận 1 · Son gặp Quốc",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Mr Dahi, Palun, Huy Nguyễn.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1835424430766589/",
+      "players": [
+        "son",
+        "quoc",
+        "mr-dahi",
+        "palun",
+        "huy-nguyen"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1835408480768184",
+      "date": "2026-08-25",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Vòng 3 · Mido gặp Son",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Mido, Huy Nguyễn.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1835408480768184/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "mido",
+        "huy-nguyen"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1835373137438385",
+      "date": "2026-08-24",
+      "author": "Midori Kobayashi",
+      "title": "Offline Daton Cup 2026 · Vòng 2 · Son gặp Huy",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Mido, Huy Nguyễn.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1835373137438385/",
+      "players": [
+        "son",
+        "quoc",
+        "mido",
+        "huy-nguyen"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "offline-daton-cup-2026"
+    },
+    {
+      "id": "fb-1816025052706527",
+      "date": "2026-08-11",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng C · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Si, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1816025052706527/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "si",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1816021259373573",
+      "date": "2026-08-10",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng B · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Si, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1816021259373573/",
+      "players": [
+        "quoc",
+        "si",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1816003472708685",
+      "date": "2026-08-07",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng C · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1816003472708685/",
+      "players": [
+        "son",
+        "gau",
+        "si"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815998542709178",
+      "date": "2026-08-06",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng B · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815998542709178/",
+      "players": [
+        "son",
+        "si",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815991619376537",
+      "date": "2026-08-05",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng A · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Si, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815991619376537/",
+      "players": [
+        "son",
+        "gau",
+        "si",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1816017489373950",
+      "date": "2026-08-09",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng A · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Si, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1816017489373950/",
+      "players": [
+        "son",
+        "gau",
+        "si",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815912922717740",
+      "date": "2026-08-03",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng C · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Si, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815912922717740/",
+      "players": [
+        "son",
+        "quoc",
+        "si",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815906662718366",
+      "date": "2026-08-02",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng B · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815906662718366/",
+      "players": [
+        "son",
+        "si",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815506059425093",
+      "date": "2026-08-01",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Bảng A · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815506059425093/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1815501029425596",
+      "date": "2026-08-01",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinental One night Cup 2026 · Thể thức 12 đội với sáu game thủ",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Si, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1815501029425596/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "si",
+        "thanh",
+        "mido"
+      ],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026"
+    },
+    {
+      "id": "fb-1809681096674256",
+      "date": "2026-07-26",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Chung kết giải offline",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1809681096674256/",
+      "players": [
+        "gau",
+        "mido"
+      ],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1809197600055939",
+      "date": "2026-07-25",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Bảng B · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1809197600055939/",
+      "players": [
+        "son",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1809282240047475",
+      "date": "2026-07-26",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Các cặp đấu bán kết",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1809282240047475/",
+      "players": [
+        "son",
+        "gau"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1808792283429804",
+      "date": "2026-07-25",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Bảng B · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1808792283429804/",
+      "players": [
+        "son",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1808785886763777",
+      "date": "2026-07-25",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Bảng B · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1808785886763777/",
+      "players": [
+        "son",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1770359697273063",
+      "date": "2026-06-10",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Nhìn lại giải đấu qua những con số",
+      "summary": "Tổng kết hành trình của giải từ trận mở màn offline ngày 10/4.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1770359697273063/",
+      "players": [
+        "son",
+        "gau",
+        "mido"
+      ],
+      "category": "Thống kê và nghiên cứu",
+      "research": true,
+      "featured": true,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1807120993596933",
+      "date": "2026-07-23",
+      "author": "Midori Kobayashi",
+      "title": "Union Cup 2026 · Bảng A · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1807120993596933/",
+      "players": [
+        "son",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "union-cup-2026"
+    },
+    {
+      "id": "fb-1751136815862018",
+      "date": "2026-05-20",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Góc nhìn về các trận bán kết",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Si, Bomit, Thanh, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1751136815862018/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "si",
+        "bomit",
+        "thanh",
+        "palun"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1747557679553265",
+      "date": "2026-05-16",
+      "author": "Midori Kobayashi",
+      "title": "Tecmo World Cup · Bán kết 2 · Gấu gặp Palun",
+      "summary": "Tiêu đề gốc ghi năm 2016. Bài đăng tháng 5/2026, chưa xác định mùa giải.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1747557679553265/",
+      "players": [
+        "gau",
+        "palun"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false
+    },
+    {
+      "id": "fb-1745657139743319",
+      "date": "2026-05-14",
+      "author": "Midori Kobayashi",
+      "title": "Tecmo World Cup · Bán kết 1 · Khi một game thủ chiếm ưu thế",
+      "summary": "Tiêu đề gốc ghi năm 2016. Bài đăng tháng 5/2026, chưa xác định mùa giải.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1745657139743319/",
+      "players": [
+        "gau",
+        "mr-dahi"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false
+    },
+    {
+      "id": "fb-1739868700322163",
+      "date": "2026-05-08",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Trước vòng tứ kết sau 96 trận",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1739868700322163/",
+      "players": [
+        "quoc",
+        "gau"
+      ],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1736010107374689",
+      "date": "2026-05-03",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Trận mở màn vòng 16 đội kéo dài qua đêm",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Si, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1736010107374689/",
+      "players": [
+        "gau",
+        "si",
+        "palun"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1733997987575901",
+      "date": "2026-05-01",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Vòng 32 đội · Trận offline thứ hai giữa Mr Dahi và Mido",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Mr Dahi, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1733997987575901/",
+      "players": [
+        "mr-dahi",
+        "mido"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1729106411398392",
+      "date": "2026-04-26",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Vòng 32 đội · Hai lượt đối đầu Quốc và Gấu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1729106411398392/",
+      "players": [
+        "quoc",
+        "gau"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1728458704796496",
+      "date": "2026-04-25",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Vòng 32 đội · Lịch sử đối đầu Bomit và Gấu",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Bomit.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1728458704796496/",
+      "players": [
+        "gau",
+        "bomit"
+      ],
+      "category": "Thống kê và nghiên cứu",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1727606218215078",
+      "date": "2026-04-24",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Khép lại vòng bảng Mundial 2026",
+      "summary": "",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1727606218215078/",
+      "players": [],
+      "category": "Giải đấu",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1726155005026866",
+      "date": "2026-04-22",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng L · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu, Mr Dahi, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1726155005026866/",
+      "players": [
+        "quoc",
+        "gau",
+        "mr-dahi",
+        "si"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1725672925075074",
+      "date": "2026-04-22",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng K · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1725672925075074/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1725402928435407",
+      "date": "2026-04-22",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng J · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Bomit, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1725402928435407/",
+      "players": [
+        "son",
+        "si",
+        "bomit",
+        "thanh"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1723485808627119",
+      "date": "2026-04-21",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng H · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Mr Dahi, Si, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1723485808627119/",
+      "players": [
+        "son",
+        "mr-dahi",
+        "si",
+        "palun"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1723471925295174",
+      "date": "2026-04-21",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng F · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Mr Dahi, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1723471925295174/",
+      "players": [
+        "son",
+        "gau",
+        "mr-dahi",
+        "palun"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1725392655103101",
+      "date": "2026-04-21",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng I · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Bomit, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1725392655103101/",
+      "players": [
+        "quoc",
+        "bomit",
+        "thanh",
+        "mido"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1723290528646647",
+      "date": "2026-04-20",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng D · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Gấu, Mr Dahi, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1723290528646647/",
+      "players": [
+        "son",
+        "quoc",
+        "gau",
+        "mr-dahi",
+        "thanh",
+        "mido"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1723276581981375",
+      "date": "2026-04-20",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng C · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Mr Dahi, Bomit, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1723276581981375/",
+      "players": [
+        "son",
+        "quoc",
+        "mr-dahi",
+        "bomit",
+        "palun"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1723228811986152",
+      "date": "2026-04-19",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng A · Lượt 3",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Thanh, Mido, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1723228811986152/",
+      "players": [
+        "si",
+        "thanh",
+        "mido",
+        "palun"
+      ],
+      "category": "Nhận định",
+      "research": true,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722894655352901",
+      "date": "2026-04-19",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng J · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Bomit, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722894655352901/",
+      "players": [
+        "son",
+        "si",
+        "bomit",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722872812021752",
+      "date": "2026-04-19",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng A · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Thanh, Mido, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722872812021752/",
+      "players": [
+        "si",
+        "thanh",
+        "mido",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722449425397424",
+      "date": "2026-04-18",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng G · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Bomit, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722449425397424/",
+      "players": [
+        "si",
+        "bomit",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722030118772688",
+      "date": "2026-04-18",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng D · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722030118772688/",
+      "players": [
+        "quoc",
+        "gau",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722319628743737",
+      "date": "2026-04-18",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng E · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Bomit, Thanh, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722319628743737/",
+      "players": [
+        "gau",
+        "bomit",
+        "thanh",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722441362064897",
+      "date": "2026-04-18",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng E · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Bomit, Thanh, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722441362064897/",
+      "players": [
+        "gau",
+        "bomit",
+        "thanh",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1722313785410988",
+      "date": "2026-04-18",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng A · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Si, Thanh, Mido, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1722313785410988/",
+      "players": [
+        "si",
+        "thanh",
+        "mido",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1721226168853083",
+      "date": "2026-04-17",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng C · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Quốc, Mr Dahi, Bomit.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1721226168853083/",
+      "players": [
+        "son",
+        "quoc",
+        "mr-dahi",
+        "bomit"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1720627748912925",
+      "date": "2026-04-16",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng F · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Mr Dahi, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1720627748912925/",
+      "players": [
+        "son",
+        "gau",
+        "mr-dahi",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1720174245624942",
+      "date": "2026-04-15",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng L · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Gấu, Mr Dahi, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1720174245624942/",
+      "players": [
+        "quoc",
+        "gau",
+        "mr-dahi",
+        "si"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1720166668959033",
+      "date": "2026-04-15",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng L · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Mr Dahi, Si.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1720166668959033/",
+      "players": [
+        "gau",
+        "mr-dahi",
+        "si"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1716696922639341",
+      "date": "2026-04-15",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng I · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Bomit, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1716696922639341/",
+      "players": [
+        "quoc",
+        "bomit",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1716689469306753",
+      "date": "2026-04-15",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng K · Lượt 2",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu, Bomit, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1716689469306753/",
+      "players": [
+        "son",
+        "gau",
+        "bomit",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1719422489033451",
+      "date": "2026-04-15",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng H · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Mr Dahi, Si, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1719422489033451/",
+      "players": [
+        "son",
+        "mr-dahi",
+        "si",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1719410899034610",
+      "date": "2026-04-14",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng F · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Gấu.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1719410899034610/",
+      "players": [
+        "son",
+        "gau"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1718554852453548",
+      "date": "2026-04-14",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng B · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Thanh, Palun.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1718554852453548/",
+      "players": [
+        "son",
+        "si",
+        "thanh",
+        "palun"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1717274659248234",
+      "date": "2026-04-13",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng J · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Son, Si, Bomit, Thanh.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1717274659248234/",
+      "players": [
+        "son",
+        "si",
+        "bomit",
+        "thanh"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1716443919331308",
+      "date": "2026-04-12",
+      "author": "Midori Kobayashi",
+      "title": "WC 2026 · Bảng D · Lượt 1",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Thanh, Mido.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1716443919331308/",
+      "players": [
+        "gau",
+        "thanh",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "research": false,
+      "featured": false,
+      "event": "wc-2026"
+    },
+    {
+      "id": "fb-1710115306630836",
+      "date": "2026-04-03",
+      "author": "Midori Kobayashi",
+      "title": "CPL KO 2026 · Chung kết C1 · Mr Dahi, Mr Huy và chuyện bảy lần ra Kỳ Sơn",
+      "summary": "Màn so tài giữa hai đối thủ nhiều duyên nợ qua lăng kính Tam Quốc.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1710115306630836/",
+      "players": [
+        "gau",
+        "mr-dahi",
+        "huy-nguyen"
+      ],
+      "category": "Tecmo diễn nghĩa",
+      "research": true,
+      "featured": false,
+      "event": "cpl-ko-2026"
+    },
+    {
+      "id": "fb-1702592867383080",
+      "date": "2026-03-26",
+      "author": "Midori Kobayashi",
+      "title": "CPL KO 2026 · Bán kết lượt về · Gấu và Mr Dahi",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Mr Dahi.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1702592867383080/",
+      "players": [
+        "gau",
+        "mr-dahi"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "cpl-ko-2026"
+    },
+    {
+      "id": "fb-1702240670751633",
+      "date": "2026-03-25",
+      "author": "Midori Kobayashi",
+      "title": "CPL KO 2026 · Bán kết lượt đi · Gấu và Mr Dahi",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Gấu, Mr Dahi.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1702240670751633/",
+      "players": [
+        "gau",
+        "mr-dahi"
+      ],
+      "category": "Bình luận trận đấu",
+      "research": true,
+      "featured": false,
+      "event": "cpl-ko-2026"
+    },
+    {
+      "id": "fb-1701666587475708",
+      "date": "2026-03-25",
+      "author": "Midori Kobayashi",
+      "title": "CPL KO 2026 · Tứ kết · Duyên nợ chồng duyên",
+      "summary": "Game thủ được nhắc đến trong đoạn trích: Quốc, Mr Dahi.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1701666587475708/",
+      "players": [
+        "quoc",
+        "mr-dahi"
+      ],
+      "category": "Tecmo diễn nghĩa",
+      "research": true,
+      "featured": false,
+      "event": "cpl-ko-2026"
+    }
+  ],
   "videos": [],
   "history": [],
   "references": []

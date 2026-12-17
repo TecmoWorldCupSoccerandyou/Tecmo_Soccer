@@ -677,6 +677,11 @@ const news = ["tin-tuc", "nghien-cuu"].includes(page),
   h2h = page === "doi-dau",
   vid = page === "video";
 const list = (a, key) => [...new Set(a.map(key).filter(Boolean))].sort();
+const archive = page==="nghien-cuu" ? A.filter(p=>p.research) : A;
+function topics(){
+ return '<p>Chọn chuyên mục để lọc bài. Tiêu đề được biên tập từ danh mục Facebook. Bạn có thể cần tham gia nhóm để đọc bài gốc.</p><div class="topics">'+
+ ["",...list(archive,p=>p.category)].map(c=>`<button type="button" data-topic="${esc(c)}">${esc(c||"Tất cả")} <b>${archive.filter(p=>!c||p.category===c).length}</b></button>`).join("")+"</div>"
+}
 function filters() {
   const source = news ? A : vid ? V : M;
   return `<form id="filters">${h2h ? versus() : stats ? "" : '<label>Từ khóa<input type="search" name="text" placeholder="Nhập để tìm…"></label>'}
@@ -702,7 +707,7 @@ function filters() {
        selector(
          "category",
          "Chuyên mục",
-         list(A, (o) => o.category),
+         list(archive, (o) => o.category),
        ) +
        selector(
          "sort",
@@ -748,6 +753,7 @@ function render() {
   const form = $("#filters"),
     data = new FormData(form),
     f = Object.fromEntries(data);
+  document.querySelectorAll("[data-topic]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.topic===f.category)));
   f.compare = data.getAll("compare");
   let source = (news ? A : vid ? V : done).filter((o) => {
     const i = tournament(o),
@@ -809,7 +815,7 @@ function content() {
     );
   }
   if (news || vid || stats || h2h)
-    return `<h1>${nav[page]}</h1>${filters()}<div id="result"></div>`;
+    return `<h1>${nav[page]}</h1>${news?topics():""}${filters()}<div id="result"></div>`;
   const term = norm(q.get("q") || "");
   const filtered = (a) =>
     a.filter((o) =>
@@ -877,6 +883,7 @@ if ($("#filters")) {
     limit = 12;
     render();
   };
+  document.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{form.elements.category.value=b.dataset.topic;form.oninput()});
   form.onreset = () => setTimeout(form.oninput, 0);
   form.onsubmit = (e) => e.preventDefault();
   render();
