@@ -253,6 +253,21 @@ const chronicleGroups = [...db.chronicle].reverse().map(group => ({
   events: latestChronicleEvents(group.events),
 }));
 
+function tournamentHonours() {
+  const rank = value => {
+    if (!value) return "—";
+    const key = norm(value).replace(/^mr\s+/, "");
+    const player = P.find(p => [p.name, ...(p.aliases || [])].some(n => norm(n) === key));
+    return player ? link(player.id) : esc(value);
+  };
+  const tables = chronicleGroups.map(group =>
+    `<h3>${esc(group.title)}</h3><div class="scroll"><table><thead><tr><th>Thời gian</th><th>Giải đấu</th><th>Hạng 1</th><th>Hạng 2</th><th>Hạng 3</th></tr></thead><tbody>${group.events.map(e =>
+      `<tr><td>${esc(e.period)}</td><th scope="row">${esc(e.name)}</th><td>${rank(e.champion)}</td><td>${rank(e.runner)}</td><td>${rank(e.third)}</td></tr>`
+    ).join("")}</tbody></table></div>`
+  ).join("");
+  return section("Bảng vàng xếp hạng các game thủ", tables + "<p>— Chưa ghi nhận thứ hạng trong Biên niên sử.</p>");
+}
+
 function recentChampions() {
   return chronicleGroups.flatMap(group => group.events).filter(e => e.champion).slice(0, 5).map(e => {
     const season = chronicleSeason(e.name);
@@ -864,7 +879,7 @@ function content() {
   if (page === "giai-dau")
     return id
       ? league()
-      : events +
+      : tournamentHonours() + events +
           section("Bài viết theo giải đấu", groupNames(A).map(label => {
             const posts = A.filter(p => articleGroups(p).includes(label));
             return `<details class="event-posts"><summary>${esc(label)} · ${posts.length} bài viết</summary>${cards(posts)}</details>`;
