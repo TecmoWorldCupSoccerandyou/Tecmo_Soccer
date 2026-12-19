@@ -2956,7 +2956,9 @@
       "a": "si",
       "b": "son",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=TYjCYu66BsA",
+      "youtubeTitle": "Group A Estonia Si ita vs Brazil đội phụ Son bra"
     },
     {
       "id": "th-271",
@@ -2966,7 +2968,9 @@
       "a": "palun",
       "b": "thanh",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=76y5EFjBSkU",
+      "youtubeTitle": "Group A Chile Lun sov Uruguay đội phụ Thanh"
     },
     {
       "id": "th-272",
@@ -2976,7 +2980,9 @@
       "a": "palun",
       "b": "si",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=nfM6Jx6AgRo",
+      "youtubeTitle": "Group A Chile Lun sov vs Estonia Si ita"
     },
     {
       "id": "th-273",
@@ -2986,7 +2992,9 @@
       "a": "son",
       "b": "thanh",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=vG0NKW3RpOU",
+      "youtubeTitle": "Bảng A Uruguay đội phụ Son vs Brazil đội phụ Thanh"
     },
     {
       "id": "th-274",
@@ -2996,7 +3004,9 @@
       "a": "si",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=lJ_5Uau3yVU",
+      "youtubeTitle": "Group A Estonia Si ita vs Uruguay đội phụ Thanh"
     },
     {
       "id": "th-275",
@@ -3006,7 +3016,9 @@
       "a": "son",
       "b": "palun",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=WdUCgnha3eY",
+      "youtubeTitle": "Group A Brazil đội phụ Son vs Chile Lun sov"
     },
     {
       "id": "th-276",
@@ -3016,7 +3028,9 @@
       "a": "son",
       "b": "thanh",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=-knzsBVudTw",
+      "youtubeTitle": "Group B Anh Son vs Peru Thanh sov"
     },
     {
       "id": "th-277",
@@ -3026,7 +3040,9 @@
       "a": "si",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=GbGiOmL5Gl8",
+      "youtubeTitle": "Group B Colombia đội phụ Si vs Argentina đội phụ Lun"
     },
     {
       "id": "th-278",
@@ -3036,7 +3052,9 @@
       "a": "si",
       "b": "son",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=6zRkrweOuTs",
+      "youtubeTitle": "Group B Argentina đội phụ Si v Anh Son"
     },
     {
       "id": "th-279",
@@ -3046,7 +3064,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=bHEJ_gYtorY",
+      "youtubeTitle": "Group B Peru Thanh sov vs Colombia đội phụ Lun"
     },
     {
       "id": "th-280",
@@ -3056,7 +3076,9 @@
       "a": "thanh",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Au8Gem9SC84",
+      "youtubeTitle": "Group B Peru Thanh sov vs Argentina đội phụ Si"
     },
     {
       "id": "th-281",
@@ -3066,7 +3088,9 @@
       "a": "son",
       "b": "palun",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=wZcdpO9uaZg",
+      "youtubeTitle": "Group B England Son vs Colombia đội phụ Lun"
     },
     {
       "id": "th-282",
@@ -3076,7 +3100,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=MYDCYEEcmyM",
+      "youtubeTitle": "Copa America Open Semi Final lượt đi Peru Thanh sov vs Brazil đội phụ Bomit"
     },
     {
       "id": "th-283",
@@ -3086,7 +3112,21 @@
       "a": "bomit",
       "b": "thanh",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=49IMo6asGsM",
+      "youtubeTitle": "Copa America Open Semi Final lượt về Peru Thanh sov vs Brazil đội phụ Bomit",
+      "extraVideos": [
+        {
+          "title": "Copa America Open Semi Final Hiệp phụ Peru Thanh sov vs Brazil đội phụ Bomit",
+          "youtube": "https://www.youtube.com/watch?v=SdqbGLzUBVo",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Copa America Open Semi Final Golden ball Peru Thanh sov vs Brazil đội phụ Bomit",
+          "youtube": "https://www.youtube.com/watch?v=xPd-M6phiDI",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-284",
@@ -3096,7 +3136,9 @@
       "a": "son",
       "b": "si",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Z_jW-g5qkv0",
+      "youtubeTitle": "Copa America Open Semi Final lượt đi England Son vs Estonia Si ita"
     },
     {
       "id": "th-285",
@@ -3106,7 +3148,16 @@
       "a": "son",
       "b": "si",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ul4gm_aDHL0",
+      "youtubeTitle": "Copa America Open Semi Final lượt về England Son vs Estonia Si ita",
+      "extraVideos": [
+        {
+          "title": "Copa America Open Semi Final Hiệp phụ England Son vs Estonia Si ita",
+          "youtube": "https://www.youtube.com/watch?v=5uAbrC2HF00",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-286",
@@ -3116,7 +3167,9 @@
       "a": "thanh",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Zw5BIpFXNXQ",
+      "youtubeTitle": "Copa America Open tranh Top 2 game thủ lượt đi Peru Thanh sov vs England Son"
     },
     {
       "id": "th-287",
@@ -3126,7 +3179,21 @@
       "a": "thanh",
       "b": "son",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=WPZq_oj3-u8",
+      "youtubeTitle": "Copa America Open tranh Top 2 game thủ lượt về Peru Thanh sov vs England Son",
+      "extraVideos": [
+        {
+          "title": "Copa America Open tranh Top 2 game thủ hiệp phụ Peru Thanh sov vs England Son",
+          "youtube": "https://www.youtube.com/watch?v=MjW0ua9RFNQ",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Copa America Open tranh Top 2 game thủ bàn thắng vàng Peru Thanh sov vs England Son",
+          "youtube": "https://www.youtube.com/watch?v=E-oC6OlcAIY",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-288",
@@ -3136,7 +3203,9 @@
       "a": "bomit",
       "b": "si",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=JSXpEb1SO3Q",
+      "youtubeTitle": "Copa America Open Final lượt đi Brazil đội phụ Bomit vs Estonia Si ita"
     },
     {
       "id": "th-289",
@@ -3146,7 +3215,26 @@
       "a": "bomit",
       "b": "si",
       "x": 5,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=dqEZjwkTtq8",
+      "youtubeTitle": "Copa America Open Final lượt về Brazil đội phụ Bomit vs Estonia Si ita",
+      "extraVideos": [
+        {
+          "title": "Copa America Open Final Hiệp phụ Brazil đội phụ Bomit vs Estonia Si ita",
+          "youtube": "https://www.youtube.com/watch?v=Hgodyok2KQI",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Copa America Open Final Golden ball 1 Brazil đội phụ Bomit vs Estonia Si ita",
+          "youtube": "https://www.youtube.com/watch?v=cNWdlC-5WF8",
+          "label": "Bàn thắng vàng 1"
+        },
+        {
+          "title": "Copa America Open Final Golden ball 2 Brazil đội phụ Bomit vs Estonia Si ita",
+          "youtube": "https://www.youtube.com/watch?v=4Lh3bsDHPv0",
+          "label": "Bàn thắng vàng 2"
+        }
+      ]
     },
     {
       "id": "th-290",
@@ -3156,7 +3244,9 @@
       "a": "thanh",
       "b": "si",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=2L3HX-tFvnM",
+      "youtubeTitle": "Si bra vs Thanh Ita Tecmo League 3 2025"
     },
     {
       "id": "th-291",
@@ -3166,7 +3256,9 @@
       "a": "mido",
       "b": "son",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=W4dz7Qw-mIM",
+      "youtubeTitle": "Mido sco vs Son ger Tecmo League 3 2025 Offline 24.8.2025"
     },
     {
       "id": "th-292",
@@ -3176,7 +3268,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gfG_JwtFqMI",
+      "youtubeTitle": "Bomit arg vs Gau sco Tecmo League 3 2025"
     },
     {
       "id": "th-293",
@@ -3186,7 +3280,9 @@
       "a": "quoc",
       "b": "palun",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8F1dc1Y4Y8c",
+      "youtubeTitle": "Palun ger vs Hq spa Tecmo League 3 2025"
     },
     {
       "id": "th-294",
@@ -3196,7 +3292,9 @@
       "a": "gau",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=UVVVfTKL_0I",
+      "youtubeTitle": "Palun uru vs Gau col Tecmo League 3 2025"
     },
     {
       "id": "th-295",
@@ -3206,7 +3304,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=QvDILom5JWY",
+      "youtubeTitle": "Bomit sov vs Mi col Tecmo League 3 2025"
     },
     {
       "id": "th-296",
@@ -3216,7 +3316,9 @@
       "a": "thanh",
       "b": "son",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=UyK9iwPPSVM",
+      "youtubeTitle": "Thanh uru vs Son bra Tecmo League 3 2025"
     },
     {
       "id": "th-297",
@@ -3226,7 +3328,9 @@
       "a": "mr-dahi",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gmcn3_hhqPk",
+      "youtubeTitle": "Si arg vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-298",
@@ -3236,7 +3340,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=ftdKy8hnCkU",
+      "youtubeTitle": "Son bra vs Dahi sco Tecmo League 3 2025"
     },
     {
       "id": "th-299",
@@ -3246,7 +3352,9 @@
       "a": "thanh",
       "b": "bomit",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=ZEj9ulJKnMw",
+      "youtubeTitle": "Bomit bra vs Thanh ger Tecmo League 3 2025"
     },
     {
       "id": "th-300",
@@ -3256,7 +3364,9 @@
       "a": "mido",
       "b": "palun",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=4eaLb0DLBbs",
+      "youtubeTitle": "Palun ger vs Mido usa Tecmo League 3 2025"
     },
     {
       "id": "th-301",
@@ -3266,7 +3376,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=uEa1Dladsds",
+      "youtubeTitle": "Gau col vs Hq hol Tecmo League 3 2025"
     },
     {
       "id": "th-302",
@@ -3276,7 +3388,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=cBEY3z5m7fk",
+      "youtubeTitle": "Mido hol vs Hq eng Tecmo League 3 2025"
     },
     {
       "id": "th-303",
@@ -3286,7 +3400,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=hZoGS7q5Ibc",
+      "youtubeTitle": "Thanh ita vs Palun sov Tecmo League 3 2025"
     },
     {
       "id": "th-304",
@@ -3296,7 +3412,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=MYG4nUGLJCc",
+      "youtubeTitle": "Bomit ita vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-305",
@@ -3306,7 +3424,9 @@
       "a": "si",
       "b": "son",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=kbja6bhycFo",
+      "youtubeTitle": "Si arg vs Son ita Tecmo League 3 2025"
     },
     {
       "id": "th-306",
@@ -3316,7 +3436,9 @@
       "a": "si",
       "b": "bomit",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Yf1d4dtxhrs",
+      "youtubeTitle": "Bomit ger vs Si hol Tecmo League 3 2025"
     },
     {
       "id": "th-307",
@@ -3326,7 +3448,9 @@
       "a": "mr-dahi",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=CreE4OXzWFo",
+      "youtubeTitle": "Dahi col vs Palun sov Tecmo League 3 2025"
     },
     {
       "id": "th-308",
@@ -3336,7 +3460,9 @@
       "a": "thanh",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=8bkZ_-7dVhs",
+      "youtubeTitle": "Thanh ita vs Hq eng Tecmo League 3 2025"
     },
     {
       "id": "th-309",
@@ -3346,7 +3472,9 @@
       "a": "mido",
       "b": "gau",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5OmyELeYAf8",
+      "youtubeTitle": "Gau ger vs Mido eng Tecmo League 3 2025"
     },
     {
       "id": "th-310",
@@ -3356,7 +3484,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KlbUQVPUvxQ",
+      "youtubeTitle": "Bomit ger vs Hq spa Tecmo League 3 2025"
     },
     {
       "id": "th-311",
@@ -3366,7 +3496,9 @@
       "a": "son",
       "b": "gau",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=-j3H7MM0bFY",
+      "youtubeTitle": "Son bra vs Gau USA Tecmo League 3 2025"
     },
     {
       "id": "th-312",
@@ -3376,7 +3508,9 @@
       "a": "si",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=HGdr46MKyKc",
+      "youtubeTitle": "Si ita vs Mido col Tecmo League 3 2025"
     },
     {
       "id": "th-313",
@@ -3386,7 +3520,9 @@
       "a": "mr-dahi",
       "b": "thanh",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=-tx9o7L-1zI",
+      "youtubeTitle": "Thanh sov vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-314",
@@ -3396,7 +3532,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=s3wfcMEQDqI",
+      "youtubeTitle": "Mi bra vs Dahi arg Tecmo League 3 2025"
     },
     {
       "id": "th-315",
@@ -3406,7 +3544,9 @@
       "a": "gau",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=kGMirKRMvek",
+      "youtubeTitle": "Gau kor vs Si eng Tecmo League 3 2025"
     },
     {
       "id": "th-316",
@@ -3416,7 +3556,9 @@
       "a": "quoc",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=cSUdOGq2XDE",
+      "youtubeTitle": "Hq usa vs Son bra Tecmo League 3 2025"
     },
     {
       "id": "th-317",
@@ -3426,7 +3568,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=m2Tn2EEKtCQ",
+      "youtubeTitle": "Bomit ger vs Palun sov Tecmo League 3 2025"
     },
     {
       "id": "th-318",
@@ -3436,7 +3580,9 @@
       "a": "palun",
       "b": "son",
       "x": 2,
-      "y": 5
+      "y": 5,
+      "youtube": "https://www.youtube.com/watch?v=VMmi-umHyQM",
+      "youtubeTitle": "Palun sov vs Son arg Tecmo League 3 2025"
     },
     {
       "id": "th-319",
@@ -3446,7 +3592,9 @@
       "a": "quoc",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=AEToYkqQrWQ",
+      "youtubeTitle": "Si hol vs Hq spa Tecmo League 3 2025"
     },
     {
       "id": "th-320",
@@ -3456,7 +3604,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=scymZ70TbFI",
+      "youtubeTitle": "Gau hol vs Dahi arg Tecmo League 3 2025"
     },
     {
       "id": "th-321",
@@ -3466,7 +3616,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Aml5_4PSRCI",
+      "youtubeTitle": "Thanh eng vs Mido col Tecmo League 3 2025"
     },
     {
       "id": "th-322",
@@ -3476,7 +3628,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=IDGCwGw1js4",
+      "youtubeTitle": "Thanh eng vs Gau kor Tecmo League 3 2025"
     },
     {
       "id": "th-323",
@@ -3486,7 +3640,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=nhNgw57vyOA",
+      "youtubeTitle": "Hq ita vs Dahi arg Tecmo League 3 2025"
     },
     {
       "id": "th-324",
@@ -3496,7 +3652,9 @@
       "a": "palun",
       "b": "si",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=DC-9hunISO4",
+      "youtubeTitle": "Si uru vs Palun sov Tecmo League 3 2025"
     },
     {
       "id": "th-325",
@@ -3506,7 +3664,9 @@
       "a": "bomit",
       "b": "son",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=1YggkHH6qsQ",
+      "youtubeTitle": "Bomit ger vs Son arg Tecmo League 3 2025 lượt 1"
     },
     {
       "id": "th-326",
@@ -3516,7 +3676,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=fJ-JzHEpAUw",
+      "youtubeTitle": "Bomit bra vs Hq usa Tecmo League 3 2025"
     },
     {
       "id": "th-327",
@@ -3526,7 +3688,9 @@
       "a": "gau",
       "b": "son",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=hrGsEI5Yqw8",
+      "youtubeTitle": "Gau kor vs Son eng Tecmo League 3 2025"
     },
     {
       "id": "th-328",
@@ -3536,7 +3700,9 @@
       "a": "mido",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=BVkMz3eRPyc",
+      "youtubeTitle": "Mido col vs Si arg Tecmo League 3 2025"
     },
     {
       "id": "th-329",
@@ -3546,7 +3712,9 @@
       "a": "thanh",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=FcuBGzPSjPA",
+      "youtubeTitle": "Thanh arg vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-330",
@@ -3556,7 +3724,9 @@
       "a": "son",
       "b": "thanh",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=ZDGnu_aHRFg",
+      "youtubeTitle": "Thanh ita vs Son eng Tecmo League 3 2025"
     },
     {
       "id": "th-331",
@@ -3566,7 +3736,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=YzH8PPbDVrk",
+      "youtubeTitle": "Si uru vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-332",
@@ -3576,7 +3748,9 @@
       "a": "bomit",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=bvJ3p8QAK_o",
+      "youtubeTitle": "Bomit ita vs Gau col Tecmo League 3 2025"
     },
     {
       "id": "th-333",
@@ -3586,7 +3760,9 @@
       "a": "palun",
       "b": "quoc",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=krN_U3WhfAw",
+      "youtubeTitle": "Palun sov vs Hq usa Tecmo League 3 2025"
     },
     {
       "id": "th-334",
@@ -3596,7 +3772,9 @@
       "a": "son",
       "b": "palun",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=8D6E8PObs4U",
+      "youtubeTitle": "Palun ger vs Son eng Tecmo League 3 2025"
     },
     {
       "id": "th-335",
@@ -3606,7 +3784,9 @@
       "a": "si",
       "b": "quoc",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=fnVde4DlNPg",
+      "youtubeTitle": "Si sov vs Hq usa Tecmo League 3 2025"
     },
     {
       "id": "th-336",
@@ -3616,7 +3796,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=9qWOE0Jvrl0",
+      "youtubeTitle": "Gau bra vs Dahi ger Tecmo League 3 2025"
     },
     {
       "id": "th-337",
@@ -3626,7 +3808,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Gbj3L9V1qm0",
+      "youtubeTitle": "Bomit sov vs Mi usa Tecmo League 3 2025"
     },
     {
       "id": "th-338",
@@ -3636,7 +3820,9 @@
       "a": "bomit",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=oXAOdjZpnOo",
+      "youtubeTitle": "Bomit ger vs Si sov Tecmo League 3 2025"
     },
     {
       "id": "th-339",
@@ -3646,7 +3832,9 @@
       "a": "palun",
       "b": "mr-dahi",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=ou-XE7Nup6E",
+      "youtubeTitle": "Dahi col vs Palun ger Tecmo League 3 2025"
     },
     {
       "id": "th-340",
@@ -3656,7 +3844,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=z_urUAk5YPg",
+      "youtubeTitle": "Thanh ger vs Hq eng Tecmo League 3 2025"
     },
     {
       "id": "th-341",
@@ -3666,7 +3856,9 @@
       "a": "gau",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=34Cxi149imc",
+      "youtubeTitle": "Mido bra vs Gau hol Tecmo League 3 2025"
     },
     {
       "id": "th-342",
@@ -3676,7 +3868,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=w4FMYjVQhto",
+      "youtubeTitle": "Son ger vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-343",
@@ -3686,7 +3880,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5A5_LlTP1G0",
+      "youtubeTitle": "Bomit arg vs Thanh eng Tecmo League 3 2025"
     },
     {
       "id": "th-344",
@@ -3696,7 +3892,9 @@
       "a": "palun",
       "b": "mido",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=1g3W3E_4DzQ",
+      "youtubeTitle": "Palun sov vs Mido sco Tecmo League 3 2025"
     },
     {
       "id": "th-345",
@@ -3706,7 +3904,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=c9r2wmUfm2o",
+      "youtubeTitle": "Gau hol vs Hq fra Tecmo League 3 2025"
     },
     {
       "id": "th-346",
@@ -3716,7 +3916,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=UjihM1tdL7M",
+      "youtubeTitle": "Mido jap vs Thanh uru Tecmo League 3 2025"
     },
     {
       "id": "th-347",
@@ -3726,7 +3928,9 @@
       "a": "si",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=qXt8LSWNbpo",
+      "youtubeTitle": "Gau jap vs Si sov Tecmo League 3 2025"
     },
     {
       "id": "th-348",
@@ -3736,7 +3940,9 @@
       "a": "son",
       "b": "quoc",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=XfL8Cmt88DM",
+      "youtubeTitle": "Hq spa vs Son eng Tecmo League 3 2025"
     },
     {
       "id": "th-349",
@@ -3746,7 +3952,9 @@
       "a": "bomit",
       "b": "palun",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=OcI-m6nnbQ8",
+      "youtubeTitle": "Bomit arg vs Palun bra Tecmo League 3 2025"
     },
     {
       "id": "th-350",
@@ -3756,7 +3964,9 @@
       "a": "son",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=fImH4RXKsy8",
+      "youtubeTitle": "Mido col vs Son arg Tecmo League 3 2025"
     },
     {
       "id": "th-351",
@@ -3766,7 +3976,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=-BdDQiQJrlw",
+      "youtubeTitle": "Thanh ger vs Gau kor Tecmo League 3 2025"
     },
     {
       "id": "th-352",
@@ -3776,7 +3988,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gSbDuj0mhVU",
+      "youtubeTitle": "Hq hol vs Dahi bra Tecmo League 3 2025"
     },
     {
       "id": "th-353",
@@ -3786,7 +4000,9 @@
       "a": "si",
       "b": "palun",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=dIOXcfflj4U",
+      "youtubeTitle": "Si arg vs Palun ger Tecmo League 3 2025"
     },
     {
       "id": "th-354",
@@ -3796,7 +4012,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=tyyr0vqAIWg",
+      "youtubeTitle": "Mido ger vs Hq ita Tecmo League 3 2025"
     },
     {
       "id": "th-355",
@@ -3806,7 +4024,9 @@
       "a": "palun",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KWtiMplXOtM",
+      "youtubeTitle": "Thanh ger vs Palun bra Tecmo League 3 2025"
     },
     {
       "id": "th-356",
@@ -3816,7 +4036,9 @@
       "a": "bomit",
       "b": "mr-dahi",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5DaYmCPu1DQ",
+      "youtubeTitle": "Bomit arg vs Dahi col Tecmo League 3 2025"
     },
     {
       "id": "th-357",
@@ -3826,7 +4048,9 @@
       "a": "son",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=mhZ7PbcEGa0",
+      "youtubeTitle": "Si hol vs Son eng Tecmo League 3 2025"
     },
     {
       "id": "th-358",
@@ -3836,7 +4060,9 @@
       "a": "palun",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gbGDaap2vIc",
+      "youtubeTitle": "Palun sov vs Gau jap Tecmo League 3 2025"
     },
     {
       "id": "th-359",
@@ -3846,7 +4072,9 @@
       "a": "si",
       "b": "thanh",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=-Y3E4vFF5Fg",
+      "youtubeTitle": "Thanh eng vs Si sov Tecmo League 3 2025"
     },
     {
       "id": "th-360",
@@ -3856,7 +4084,21 @@
       "a": "son",
       "b": "bomit",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=_SRfL2u8v4w",
+      "youtubeTitle": "Bomit ger vs Son arg Tecmo League 3 2025 lượt 2",
+      "extraVideos": [
+        {
+          "title": "Bomit ger vs Son arg Tecmo League 3 2025 lượt về mất điện",
+          "youtube": "https://www.youtube.com/watch?v=7ucuiHHpJF8",
+          "label": "Trước khi mất điện"
+        },
+        {
+          "title": "Bomit ger vs Son arg Tecmo League 3 2025 lượt về có điện lại",
+          "youtube": "https://www.youtube.com/watch?v=fAbnqC34sEA",
+          "label": "Sau khi có điện lại"
+        }
+      ]
     },
     {
       "id": "th-361",
@@ -3866,7 +4108,9 @@
       "a": "mr-dahi",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=jy5f6NTVe64",
+      "youtubeTitle": "Mi hol vs Dahi arg Tecmo League 3 2025"
     },
     {
       "id": "th-362",
@@ -3876,7 +4120,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=IF9JWZFEWeU",
+      "youtubeTitle": "Super Cup 2025 Ger gau vs Fra quoc"
     },
     {
       "id": "th-363",
@@ -3886,7 +4132,9 @@
       "a": "si",
       "b": "bomit",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=t5pHW1ALOI0",
+      "youtubeTitle": "Super Cup 2025 Denmark Sov bomit vs Bra si đội phụ"
     },
     {
       "id": "th-364",
@@ -3896,7 +4144,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=5e4Cxtj8LUc",
+      "youtubeTitle": "Super Cup 2025 Denmark sov bomit vs Ger gau"
     },
     {
       "id": "th-365",
@@ -3906,7 +4156,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=T-Tfa1RghTk",
+      "youtubeTitle": "Super Cup 2025 Bra mido vs Fra quoc"
     },
     {
       "id": "th-366",
@@ -3916,7 +4168,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=wWW3fB478qs",
+      "youtubeTitle": "Super Cup 2025 Denmark Sov bomit vs Fra quoc"
     },
     {
       "id": "th-367",
@@ -3926,7 +4180,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=5GVl3_ojlNc",
+      "youtubeTitle": "Super Cup 2025 Ger gau vs Bra đội phụ thanh"
     },
     {
       "id": "th-368",
@@ -3936,7 +4192,9 @@
       "a": "palun",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=kRhooUSoxvc",
+      "youtubeTitle": "Super Cup 2025 Uru mido vs Sov palun"
     },
     {
       "id": "th-369",
@@ -3946,7 +4204,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=iLJaPIX-AYQ",
+      "youtubeTitle": "Super Cup 2025 Eng thanh vs Ita son đội phụ"
     },
     {
       "id": "th-370",
@@ -3956,7 +4216,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=JrK9tUMm41M",
+      "youtubeTitle": "Super Cup 2025 Sov palun vs Eng thanh"
     },
     {
       "id": "th-371",
@@ -3966,7 +4228,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=jsiJJV43fWc",
+      "youtubeTitle": "Super Cup 2025 Uru mido vs Ita dahi đội phụ"
     },
     {
       "id": "th-372",
@@ -3976,7 +4240,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=oxii7zDynlY",
+      "youtubeTitle": "Super Cup 2025 Uru mido vs Eng thanh"
     },
     {
       "id": "th-373",
@@ -3986,7 +4252,9 @@
       "a": "bomit",
       "b": "palun",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=Fw59IEcsFMc",
+      "youtubeTitle": "Super Cup 2025 Italy đội phụ bomit vs Sov palun"
     },
     {
       "id": "th-374",
@@ -3996,7 +4264,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=OZxKoHliUJ4",
+      "youtubeTitle": "Super Cup 2025 Pol si vs Mex ger dahi"
     },
     {
       "id": "th-375",
@@ -4006,7 +4276,9 @@
       "a": "son",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=c_Z78FMpsrY",
+      "youtubeTitle": "Super Cup 2025 Hol gau đội phụ vs Arg son"
     },
     {
       "id": "th-376",
@@ -4016,7 +4288,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=NAYh6bjeNlo",
+      "youtubeTitle": "Super Cup 2025 Mex ger dahi vs Arg son"
     },
     {
       "id": "th-377",
@@ -4026,7 +4300,9 @@
       "a": "palun",
       "b": "si",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=_cM9Xs2l9RY",
+      "youtubeTitle": "Super Cup 2025 Hol palun đội phụ vs Pol Si"
     },
     {
       "id": "th-378",
@@ -4036,7 +4312,9 @@
       "a": "son",
       "b": "si",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=ZcCG8LVIgGs",
+      "youtubeTitle": "Super Cup 2025 Pol si vs Arg son"
     },
     {
       "id": "th-379",
@@ -4046,7 +4324,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=aXzC2zEt5L4",
+      "youtubeTitle": "Super Cup 2025 Mex ger dahi vs Hol đội phụ quoc"
     },
     {
       "id": "th-380",
@@ -4056,7 +4336,16 @@
       "a": "gau",
       "b": "quoc",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=1UGZ_ii1C00",
+      "youtubeTitle": "Super Cup 2025 Hà Lan đội phụ quoc vs Gấu Đức Tứ kết 90 phút",
+      "extraVideos": [
+        {
+          "title": "Super Cup 2025 Hà Lan đội phụ quoc vs Gấu Đức Tứ kết Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=Qb7W8MWZoTY",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-381",
@@ -4066,7 +4355,9 @@
       "a": "son",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yW1ym3iXnjg",
+      "youtubeTitle": "Super Cup 2025 Palun sov vs Argentina Son Tứ kết"
     },
     {
       "id": "th-382",
@@ -4076,7 +4367,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Ti4QnvjxB9E",
+      "youtubeTitle": "Super Cup 2025 Đan mạch bomit sov vs Ý đội phụ thanh Tứ kết"
     },
     {
       "id": "th-383",
@@ -4086,7 +4379,21 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=gpjLtcyucGI",
+      "youtubeTitle": "Super Cup 2025 Uru mido vs Mex dahi ger Tứ kết 90 phút",
+      "extraVideos": [
+        {
+          "title": "Super Cup 2025 Uru mido vs Mex dahi ger Tứ kết Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=7MbXfnTY5Lk",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Super Cup 2025 Uru mido vs Mex dahi ger Tứ kết bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=z0T4-DnyYk4",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-384",
@@ -4096,7 +4403,9 @@
       "a": "son",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=t0JH9kSHWcU",
+      "youtubeTitle": "Super Cup 2025 Hà Lan khách mời thanh vs Argentina Son Bán kết"
     },
     {
       "id": "th-385",
@@ -4106,7 +4415,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=XAEXf_lJXqk",
+      "youtubeTitle": "Super Cup 2025 Mido Uru vs Ý khách mời Quốc Bán kết"
     },
     {
       "id": "th-386",
@@ -4116,7 +4427,9 @@
       "a": "son",
       "b": "si",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=6PbYcAxOfVc",
+      "youtubeTitle": "Super Cup 2025 Ý khách mời Si vs Argentina Son tranh giải 3"
     },
     {
       "id": "th-387",
@@ -4126,7 +4439,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=oQ5se7eNaFA",
+      "youtubeTitle": "Super Cup 2025 Uru mido vs Holland khách mời dahi Chung kết"
     },
     {
       "id": "th-388",
@@ -4136,7 +4451,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=vL1u1GhSGLM",
+      "youtubeTitle": "Mido col vs Bomit ita Tecmo League 2026 a1"
     },
     {
       "id": "th-389",
@@ -4146,7 +4463,9 @@
       "a": "thanh",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 5
+      "y": 5,
+      "youtube": "https://www.youtube.com/watch?v=At_oNe6G1KE",
+      "youtubeTitle": "Thanh ita vs Huy spa Tecmo League 2026 a1"
     },
     {
       "id": "th-390",
@@ -4156,7 +4475,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=kpBOQ6q5UvA",
+      "youtubeTitle": "Gau ita vs Dahi col Tecmo League 2026 a1"
     },
     {
       "id": "th-391",
@@ -4166,7 +4487,9 @@
       "a": "son",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=2uqPfV8p4ms",
+      "youtubeTitle": "Si uru vs Son eng Tecmo League 2026 a1"
     },
     {
       "id": "th-392",
@@ -4176,7 +4499,9 @@
       "a": "thanh",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=8ihm2ZqmZWw",
+      "youtubeTitle": "Thanh hol vs Quoc sco Tecmo League 2026 a2"
     },
     {
       "id": "th-393",
@@ -4186,7 +4511,9 @@
       "a": "gau",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Fzb8tRueWWo",
+      "youtubeTitle": "Gau eng vs Mido sco Tecmo League 2026 a2"
     },
     {
       "id": "th-394",
@@ -4196,7 +4523,9 @@
       "a": "son",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=QriLNk-gtJ0",
+      "youtubeTitle": "Son eng vs Huy usa Tecmo League 2026 a2"
     },
     {
       "id": "th-395",
@@ -4206,7 +4535,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=_k0PXdrtrgQ",
+      "youtubeTitle": "Si arg vs Dahi col Tecmo League 2026 a2"
     },
     {
       "id": "th-396",
@@ -4216,7 +4547,9 @@
       "a": "huy-nguyen",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=onyPQJInAw8",
+      "youtubeTitle": "Si bra vs Huy sco Tecmo League 2026 a3"
     },
     {
       "id": "th-397",
@@ -4226,7 +4559,9 @@
       "a": "mido",
       "b": "son",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=02dOasY1MAw",
+      "youtubeTitle": "Mido col vs Son hol Tecmo League 2026 a3"
     },
     {
       "id": "th-398",
@@ -4236,7 +4571,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=n_7hhk5jC04",
+      "youtubeTitle": "Gau arg vs Quoc sco Tecmo League 2026 a3"
     },
     {
       "id": "th-399",
@@ -4246,7 +4583,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=VkCVqcuSRQo",
+      "youtubeTitle": "Thanh bra vs Bomit ger Tecmo League 2026 a3"
     },
     {
       "id": "th-400",
@@ -4256,7 +4595,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=mx8Aa9BYK4w",
+      "youtubeTitle": "Mido arg vs Dahi ger Tecmo League 2026 a4"
     },
     {
       "id": "th-401",
@@ -4266,7 +4607,9 @@
       "a": "quoc",
       "b": "si",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=r8FKMXFKpbk",
+      "youtubeTitle": "Si hol vs Quoc usa Tecmo League 2026 a4"
     },
     {
       "id": "th-402",
@@ -4276,7 +4619,9 @@
       "a": "bomit",
       "b": "son",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=cqWDLzoMADE",
+      "youtubeTitle": "Bomit arg vs Son eng Tecmo League 2026 a4"
     },
     {
       "id": "th-403",
@@ -4286,7 +4631,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=BQA-O0bS2Tg",
+      "youtubeTitle": "Thanh ger vs Gau ita Tecmo League 2026 a4"
     },
     {
       "id": "th-404",
@@ -4296,7 +4643,9 @@
       "a": "son",
       "b": "thanh",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=PBCPlY5qGLM",
+      "youtubeTitle": "Thanh ita vs Son hol Tecmo League 2026 a5"
     },
     {
       "id": "th-405",
@@ -4306,7 +4655,9 @@
       "a": "si",
       "b": "bomit",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=7sRcfhWzeUQ",
+      "youtubeTitle": "Bomit ger vs Si bra Tecmo League 2026 a5"
     },
     {
       "id": "th-406",
@@ -4316,7 +4667,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ZFJhvTeYi6c",
+      "youtubeTitle": "Quoc ita vs Dahi hol Tecmo League 2026 a5"
     },
     {
       "id": "th-407",
@@ -4326,7 +4679,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=OukLDbBSTc4",
+      "youtubeTitle": "Mido arg vs Huy hol Tecmo League 2026 a5"
     },
     {
       "id": "th-408",
@@ -4336,7 +4691,9 @@
       "a": "si",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=2qeegxyApCU",
+      "youtubeTitle": "Si bra vs Gau hol Tecmo League 2026 a6"
     },
     {
       "id": "th-409",
@@ -4346,7 +4703,9 @@
       "a": "mr-dahi",
       "b": "thanh",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=lvQO-yq2R08",
+      "youtubeTitle": "Thanh ger vs Dahi col Tecmo League 2026 a6"
     },
     {
       "id": "th-410",
@@ -4356,7 +4715,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=zGsyN1hojNE",
+      "youtubeTitle": "Bomit bra vs Huy sco Tecmo League 2026 a6"
     },
     {
       "id": "th-411",
@@ -4366,7 +4727,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3TOdMxrcjl8",
+      "youtubeTitle": "Mido hol vs Quoc ita Tecmo League 2026 a6"
     },
     {
       "id": "th-412",
@@ -4376,7 +4739,9 @@
       "a": "quoc",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=dx5VhvDClKU",
+      "youtubeTitle": "Quoc ita vs Huy hol Tecmo League 2026 a7"
     },
     {
       "id": "th-413",
@@ -4386,7 +4751,9 @@
       "a": "bomit",
       "b": "mr-dahi",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=NBc1RAOBW-o",
+      "youtubeTitle": "Bomit ger vs Dahi col Tecmo League 2026 a7"
     },
     {
       "id": "th-414",
@@ -4396,7 +4763,9 @@
       "a": "thanh",
       "b": "si",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=NfjC6_cEngY",
+      "youtubeTitle": "Si ita vs Thanh sov Tecmo League 2026 a7"
     },
     {
       "id": "th-415",
@@ -4406,7 +4775,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=zB9DBCbUJGA",
+      "youtubeTitle": "Gau ita vs Son hol Tecmo League 2026 a7"
     },
     {
       "id": "th-416",
@@ -4416,7 +4787,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=kDxbsKLEQD0",
+      "youtubeTitle": "Dahi col vs Son arg Tecmo League 2026 a8"
     },
     {
       "id": "th-417",
@@ -4426,7 +4799,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=CpyZ7R3u4_A",
+      "youtubeTitle": "Gau bra vs Huy spa Tecmo League 2026 a8"
     },
     {
       "id": "th-418",
@@ -4436,7 +4811,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=SuLgJGVe24Q",
+      "youtubeTitle": "Mido col vs Thanh arg Tecmo League 2026 a8"
     },
     {
       "id": "th-419",
@@ -4446,7 +4823,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=CF-_ThQF5S4",
+      "youtubeTitle": "Bomit ger vs Quoc sco Tecmo League 2026 a8"
     },
     {
       "id": "th-420",
@@ -4456,7 +4835,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KZ1K_7mYz-8",
+      "youtubeTitle": "Bomit arg vs Gau hol Tecmo League 2026 a9"
     },
     {
       "id": "th-421",
@@ -4466,7 +4847,9 @@
       "a": "son",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=9mFv0QWe8C0",
+      "youtubeTitle": "Son eng vs Quoc spa Tecmo League 2026 a9"
     },
     {
       "id": "th-422",
@@ -4476,7 +4859,9 @@
       "a": "si",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=hUkPx4X5_fM",
+      "youtubeTitle": "Mido usa vs Si hol Tecmo League 2026 a9"
     },
     {
       "id": "th-423",
@@ -4486,7 +4871,9 @@
       "a": "mr-dahi",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=1E7Uai3y8xQ",
+      "youtubeTitle": "Dahi ger vs Huy bra Tecmo League 2026 a9"
     },
     {
       "id": "th-424",
@@ -4496,7 +4883,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Rr8H7OeSC6k",
+      "youtubeTitle": "Thanh bra vs Quoc spa Tecmo League 2026 c10"
     },
     {
       "id": "th-425",
@@ -4506,7 +4895,9 @@
       "a": "mido",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=HwIZcLLep60",
+      "youtubeTitle": "Gau sov vs Mido spa Tecmo League 2026 c10"
     },
     {
       "id": "th-426",
@@ -4516,7 +4907,9 @@
       "a": "huy-nguyen",
       "b": "son",
       "x": 5,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=lgZPd0RTm7M",
+      "youtubeTitle": "Son hol vs Huy sco Tecmo League 2026 c10"
     },
     {
       "id": "th-427",
@@ -4526,7 +4919,9 @@
       "a": "mr-dahi",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=pC2euWINxmE",
+      "youtubeTitle": "Si bra vs Dahi col Tecmo League 2026 c10"
     },
     {
       "id": "th-428",
@@ -4536,7 +4931,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=IqsPkbhF_i8",
+      "youtubeTitle": "Gau sov vs Dahi col Tecmo League 2026 c11"
     },
     {
       "id": "th-429",
@@ -4546,7 +4943,9 @@
       "a": "bomit",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=zs_Pp_Kylys",
+      "youtubeTitle": "Bomit arg vs Huy spa Tecmo League 2026 c11"
     },
     {
       "id": "th-430",
@@ -4556,7 +4955,9 @@
       "a": "quoc",
       "b": "son",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5n57lvsH6-s",
+      "youtubeTitle": "Son hol vs Quoc sco Tecmo League 2026 c11"
     },
     {
       "id": "th-431",
@@ -4566,7 +4967,9 @@
       "a": "mido",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=jdsS9uinS2M",
+      "youtubeTitle": "Mido usa vs Si bra Tecmo League 2026 c11"
     },
     {
       "id": "th-432",
@@ -4576,7 +4979,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Jz5i1quJ2F8",
+      "youtubeTitle": "Thanh bra vs Son eng Tecmo League 2026 c12"
     },
     {
       "id": "th-433",
@@ -4586,7 +4991,9 @@
       "a": "bomit",
       "b": "si",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=sagrEhVNxNY",
+      "youtubeTitle": "Bomit ita vs Si arg Tecmo League 2026 c12"
     },
     {
       "id": "th-434",
@@ -4596,7 +5003,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=7KvJuUbL9HQ",
+      "youtubeTitle": "Quoc eng vs Dahi ger Tecmo League 2026 c12"
     },
     {
       "id": "th-435",
@@ -4606,7 +5015,9 @@
       "a": "mido",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=o0DH-CcIOe4",
+      "youtubeTitle": "Mido hol vs Huy ger Tecmo League 2026 c12"
     },
     {
       "id": "th-436",
@@ -4616,7 +5027,9 @@
       "a": "son",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=RX3XfdlIOjU",
+      "youtubeTitle": "Mido sco vs Son eng Tecmo League 2026 c13"
     },
     {
       "id": "th-437",
@@ -4626,7 +5039,9 @@
       "a": "thanh",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=UqV1Z4bqQn4",
+      "youtubeTitle": "Thanh hol vs Bomit arg Tecmo League 2026 c13"
     },
     {
       "id": "th-438",
@@ -4636,7 +5051,9 @@
       "a": "gau",
       "b": "si",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KJuX-sfSMn4",
+      "youtubeTitle": "Si uru vs Gau hol Tecmo League 2026 c13"
     },
     {
       "id": "th-439",
@@ -4646,7 +5063,9 @@
       "a": "huy-nguyen",
       "b": "mr-dahi",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=2BmyfWZi2hg",
+      "youtubeTitle": "Dahi arg vs Huy hol Tecmo League 2026 c13"
     },
     {
       "id": "th-440",
@@ -4656,7 +5075,9 @@
       "a": "mr-dahi",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=zNnKYfcNOqc",
+      "youtubeTitle": "Mido hol vs Dahi arg Tecmo League 2026 c14"
     },
     {
       "id": "th-441",
@@ -4666,7 +5087,9 @@
       "a": "si",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=NOGWcRweIhw",
+      "youtubeTitle": "Si ita vs Quoc sco Tecmo League 2026 c14"
     },
     {
       "id": "th-442",
@@ -4676,7 +5099,9 @@
       "a": "son",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=5i1F6J1EJzU",
+      "youtubeTitle": "Bomit bra vs Son hol Tecmo League 2026 c14"
     },
     {
       "id": "th-443",
@@ -4686,7 +5111,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yEwm1ODwLCA",
+      "youtubeTitle": "Gau ita vs Thanh ger Tecmo League 2026 c14"
     },
     {
       "id": "th-444",
@@ -4696,7 +5123,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=M4Pa-IfDdGU",
+      "youtubeTitle": "Mido usa vs Bomit bra Tecmo League 2026 c15"
     },
     {
       "id": "th-445",
@@ -4706,7 +5135,9 @@
       "a": "si",
       "b": "huy-nguyen",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=pPvb7ns-30Q",
+      "youtubeTitle": "Si hol vs Huy spa Tecmo League 2026 c15"
     },
     {
       "id": "th-446",
@@ -4716,7 +5147,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=lCFLrL92dfI",
+      "youtubeTitle": "Gau ita vs Quoc usa Tecmo League 2026 c15"
     },
     {
       "id": "th-447",
@@ -4726,7 +5159,9 @@
       "a": "thanh",
       "b": "mr-dahi",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=PD0Y5Jtscos",
+      "youtubeTitle": "Thanh eng vs Dahi col Tecmo League 2026 c15"
     },
     {
       "id": "th-448",
@@ -4736,7 +5171,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=nVA9cpGlxyg",
+      "youtubeTitle": "Quoc hol vs Huy bra Tecmo League 2026 c16"
     },
     {
       "id": "th-449",
@@ -4746,7 +5183,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=BjT_3vI1hhU",
+      "youtubeTitle": "Bomit arg vs Dahi col Tecmo League 2026 c16"
     },
     {
       "id": "th-450",
@@ -4756,7 +5195,9 @@
       "a": "si",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=RMiQzC1uZg0",
+      "youtubeTitle": "Si bra vs Thanh hol Tecmo League 2026 c16"
     },
     {
       "id": "th-451",
@@ -4766,7 +5207,9 @@
       "a": "son",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=OmFCqoJJuz4",
+      "youtubeTitle": "Gau uru vs Son eng Tecmo League 2026 c16"
     },
     {
       "id": "th-452",
@@ -4776,7 +5219,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=iGb1TfYk6yQ",
+      "youtubeTitle": "Dahi col vs Son hol Tecmo League 2026 c17"
     },
     {
       "id": "th-453",
@@ -4786,7 +5231,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=1FAoST-InR8",
+      "youtubeTitle": "Gau hol vs Huy sco Tecmo League 2026 c17"
     },
     {
       "id": "th-454",
@@ -4796,7 +5243,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=k4obLnfZ314",
+      "youtubeTitle": "Mido jap vs Thanh uru Tecmo League 2026 c17"
     },
     {
       "id": "th-455",
@@ -4806,7 +5255,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=yhjVl0zkhwU",
+      "youtubeTitle": "Bomit ger vs Quoc sco Tecmo League 2026 c17"
     },
     {
       "id": "th-456",
@@ -4816,7 +5267,16 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=kEhOlbcsLA4",
+      "youtubeTitle": "Thanh sov vs Huy col Tecmo League 2026 c18",
+      "extraVideos": [
+        {
+          "title": "Thanh sov vs Huy col Tecmo League 2026 c18 H1",
+          "youtube": "https://www.youtube.com/watch?v=7wjkpskpvvk",
+          "label": "Hiệp 1"
+        }
+      ]
     },
     {
       "id": "th-457",
@@ -4826,7 +5286,9 @@
       "a": "si",
       "b": "son",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=EnTrNvQC1ks",
+      "youtubeTitle": "Si eng vs Son hol Tecmo League 2026 c18"
     },
     {
       "id": "th-458",
@@ -4836,7 +5298,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=hcbzmFKn5ro",
+      "youtubeTitle": "Mido bra vs Quoc hol Tecmo League 2026 c18"
     },
     {
       "id": "th-459",
@@ -4846,7 +5310,9 @@
       "a": "bomit",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3wKVcV8aj6I",
+      "youtubeTitle": "Bomit ger vs Gau ita Tecmo League 2026 c18"
     },
     {
       "id": "th-460",
@@ -4856,7 +5322,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=papgt9Oky0o",
+      "youtubeTitle": "Jordan Thanh eng vs Việt Nam Bomit sov"
     },
     {
       "id": "th-461",
@@ -4866,7 +5334,9 @@
       "a": "si",
       "b": "mido",
       "x": 0,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=9uXo_bN7Sq8",
+      "youtubeTitle": "U23 Asian 2026 Kyrgyzstan Si Sov vs Ả Rập Xê Út Mido Jap"
     },
     {
       "id": "th-462",
@@ -4876,7 +5346,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=d70BYEEQGqY",
+      "youtubeTitle": "U23 Asian 2026 Ả Rập Xê Út Mido jap vs Jordan Thanh sov"
     },
     {
       "id": "th-463",
@@ -4886,7 +5358,9 @@
       "a": "bomit",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=qdT3hzlDzyg",
+      "youtubeTitle": "U23 Asian 2026 Việt Nam Bomit sov Kyrgyzstan Si sov"
     },
     {
       "id": "th-464",
@@ -4896,7 +5370,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=CP7y4Xx9xd4",
+      "youtubeTitle": "U23 Asian 2026 Ả Rập Xê Út Mido jap vs Việt Nam Bomit sov"
     },
     {
       "id": "th-465",
@@ -4906,7 +5382,9 @@
       "a": "thanh",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=jtiionr5Yio",
+      "youtubeTitle": "U23 Asian 2026 Jordan Thanh sov vs Kyrgyzstan Si eng"
     },
     {
       "id": "th-466",
@@ -4916,7 +5394,9 @@
       "a": "palun",
       "b": "gau",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=4IvCKfsYTZA",
+      "youtubeTitle": "U23 Asian 2026 Nhật Bản Palun ita vs Syria Gau ger"
     },
     {
       "id": "th-467",
@@ -4926,7 +5406,9 @@
       "a": "son",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=R1Po2daYNqA",
+      "youtubeTitle": "U23 Asian 2026 UAE Son eng vs Qatar Mr Huy kor"
     },
     {
       "id": "th-468",
@@ -4936,7 +5418,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=FwfGkRFC4tI",
+      "youtubeTitle": "U23 Asian Qatar Anh Huy Korea vs  Syria Gau Germany"
     },
     {
       "id": "th-469",
@@ -4946,7 +5430,9 @@
       "a": "palun",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fHtWBlFsdHo",
+      "youtubeTitle": "U23 Asian 2026 Nhật Bản Palun ita vs UAE Son eng"
     },
     {
       "id": "th-470",
@@ -4956,7 +5442,9 @@
       "a": "huy-nguyen",
       "b": "palun",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=WBPssgNapxA",
+      "youtubeTitle": "U23 Asian 2026 Nhật Bản Palun ita vs Qatar Mr Huy kor"
     },
     {
       "id": "th-471",
@@ -4966,7 +5454,9 @@
       "a": "gau",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=F9BvwCk9zqI",
+      "youtubeTitle": "U23 Asian 2026 UAE Son eng vs Syria Gau ger"
     },
     {
       "id": "th-472",
@@ -4976,7 +5466,9 @@
       "a": "si",
       "b": "son",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Jl-4r2ET2P0",
+      "youtubeTitle": "U23 Asian 2026 Uzbekistan Si ita vs Liban Son sov"
     },
     {
       "id": "th-473",
@@ -4986,7 +5478,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=c9Vw_0IZZTo",
+      "youtubeTitle": "U23 Asian 2026 Iran Gau eng vs Hàn Quốc Mr Dahi kor"
     },
     {
       "id": "th-474",
@@ -4996,7 +5490,9 @@
       "a": "mr-dahi",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=mCxQyO0NeYE",
+      "youtubeTitle": "U23 Asian 2026 Uzbekistan Si ita vs Hàn Quốc Mr Da kor"
     },
     {
       "id": "th-475",
@@ -5006,7 +5502,9 @@
       "a": "son",
       "b": "gau",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=opxSEdrAYEg",
+      "youtubeTitle": "U23 Asian 2026 Iran Gau eng vs Liban Son sov"
     },
     {
       "id": "th-476",
@@ -5016,7 +5514,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=0IG_SyMZcxo",
+      "youtubeTitle": "U23 Asian 2026 Hàn Quốc Mr Dahi kor vs Liban Son eng"
     },
     {
       "id": "th-477",
@@ -5026,7 +5526,9 @@
       "a": "si",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=JenYvn-ysGo",
+      "youtubeTitle": "U23 Asian 2026 Iran Gau eng vs Uzbekistan Si ita"
     },
     {
       "id": "th-478",
@@ -5036,7 +5538,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=XbqXblG38EI",
+      "youtubeTitle": "U23 Asian 2026 Iraq Bomit ger vs Thái Lan Quoc sco"
     },
     {
       "id": "th-479",
@@ -5046,7 +5550,9 @@
       "a": "palun",
       "b": "thanh",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=PnQIwGJF2ic",
+      "youtubeTitle": "U23 Asian 2026 Úc Palun bra vs Trung Quốc Thanh sov"
     },
     {
       "id": "th-480",
@@ -5056,7 +5562,9 @@
       "a": "bomit",
       "b": "palun",
       "x": 4,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=wlaL_thoph0",
+      "youtubeTitle": "U23 Asian 2026 Úc Palun bra vs Iraq Bomit ger"
     },
     {
       "id": "th-481",
@@ -5066,7 +5574,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=0f44J-wDPHo",
+      "youtubeTitle": "U23 Asian 2026 Thái Lan Quoc sco vs Trung Quốc Thanh sov"
     },
     {
       "id": "th-482",
@@ -5076,7 +5586,9 @@
       "a": "palun",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=_GKJ7dewxac",
+      "youtubeTitle": "U23 Asian 2026 Thái Lan Quoc sco vs Úc Palun bra"
     },
     {
       "id": "th-483",
@@ -5086,7 +5598,9 @@
       "a": "thanh",
       "b": "bomit",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=BrNAriNn-5g",
+      "youtubeTitle": "U23 Asian 2026  Iraq Bomit ger vs Trung Quốc Thanh sov"
     },
     {
       "id": "th-484",
@@ -5096,7 +5610,9 @@
       "a": "mido",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=NYBAhVVIrGE",
+      "youtubeTitle": "U23 Asian 2026 QF2 Arập Saudi Mido jap vs Qatar Mr Huy kor"
     },
     {
       "id": "th-485",
@@ -5106,7 +5622,16 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=y1b62cYYwsY",
+      "youtubeTitle": "U23 Asian 2026 QF4 Mr Dahi Hàn Quốc kor vs Quốc Thái Lan sco 90 Mins",
+      "extraVideos": [
+        {
+          "title": "U23 Asian 2026 QF4 Mr Dahi Hàn Quốc kor vs Quốc Thái Lan sco Extra time",
+          "youtube": "https://www.youtube.com/watch?v=zs6g2MS4BQQ",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-486",
@@ -5116,7 +5641,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=1PLFNOPRq30",
+      "youtubeTitle": "U23 Asian 2026 QF1 Việt Nam Bomit sov vs Nhật Bản Palun ita"
     },
     {
       "id": "th-487",
@@ -5126,7 +5653,16 @@
       "a": "bomit",
       "b": "gau",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=5RCQ86ugt44",
+      "youtubeTitle": "U23 Asian 2026 QF3 Iraq Bomit ger vs Iran Gau eng 90 mins",
+      "extraVideos": [
+        {
+          "title": "U23 Asian 2026 QF3 Iraq Bomit ger vs Iran Gau eng Extra time",
+          "youtube": "https://www.youtube.com/watch?v=3fNHe7t-mEA",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-488",
@@ -5136,7 +5672,9 @@
       "a": "huy-nguyen",
       "b": "mr-dahi",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=-8NGjG4uP70",
+      "youtubeTitle": "U23 Asian 2026 SF1 Mr Dahi Hàn Quốc col vs Mr Huy Qatar kor"
     },
     {
       "id": "th-489",
@@ -5146,7 +5684,9 @@
       "a": "bomit",
       "b": "gau",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=k3GpuzIrnq0",
+      "youtubeTitle": "U23 Asian 2026 SF2 Vietnam Bomit sov vs Iran Gau eng"
     },
     {
       "id": "th-490",
@@ -5156,7 +5696,21 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fYuYTIleANY",
+      "youtubeTitle": "U23 Asian 2026 3Rd Iran Gau eng vs Korea Mr Dahi kor 90 mins",
+      "extraVideos": [
+        {
+          "title": "U23 Asian 2026 3Rd Iran Gau eng vs Korea Mr Dahi kor Extra time",
+          "youtube": "https://www.youtube.com/watch?v=mYKaunxzi-E",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "U23 Asian 2026 3Rd Iran Gau eng vs Korea Mr Dahi kor golden ball",
+          "youtube": "https://www.youtube.com/watch?v=Q_RN798AOeU",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-491",
@@ -5166,7 +5720,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 5,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=MFaKYEyP9NA",
+      "youtubeTitle": "U23 Asian 2026 Final Mr Huy Qatar kor vs Bomit Việt Nam sov"
     },
     {
       "id": "th-492",
