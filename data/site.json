@@ -256,7 +256,7 @@
       "name": "League 2.2026",
       "type": "Tecmo League",
       "season": "2026",
-      "cup": false
+      "cup": false, "champion": "quoc", "otherChampion": "son"
     },
     {
       "id": "cup-quoc-gia-2-2026",
