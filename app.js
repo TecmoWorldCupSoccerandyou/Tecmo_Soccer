@@ -629,9 +629,28 @@ function duel(ms, f) {
       : "")
   );
 }
+function profileHonours(player) {
+  const key = value => norm(value || "").trim().replace(/^mr\s+/, "");
+  const names = new Set([player.name, ...(player.aliases || [])].map(key));
+  const events = latestChronicleEvents(db.chronicle.flatMap(group => group.events));
+  return [["Vô địch", "champion"], ["Á quân", "runner"], ["Hạng 3", "third"]].map(([label, field]) => ({
+    label,
+    events: events.filter(e => e[field] && names.has(key(e[field]))),
+  }));
+}
+
+function honoursList(groups) {
+  return groups.map(({label, events}, index) => {
+    const number = index + 1;
+    const items = events.map((e, i) => `<li>${number}.${i + 1} ${esc(e.name)}</li>`).join("");
+    return `<h3>${number}. ${label}</h3>${items ? `<ol style="list-style:none;padding-left:1em">${items}</ol>` : "<p>Chưa ghi nhận.</p>"}`;
+  }).join("");
+}
+
 function profile() {
   const lastMatchIndex = new Map(done.map((match, index) => [match.event, index]));
   const o = find(P, id),
+    honours = profileHonours(o),
     ms = done.filter((m) => has(m, id)),
     p = find(all, id);
   return (
@@ -648,8 +667,9 @@ function profile() {
             "Giải đấu",
           ],
           [ms.length, "Trận"],
-          [E.filter((e) => [e.champion,e.otherChampion].includes(id)).length, "Vô địch"],
+          [honours[0].events.length, "Vô địch"],
         ]) +
+        honoursList(honours) +
         (p.n
           ? playerResults(p) + standings([p]) +
             `<p>Thắng ${p.percent}% · ${p.avg} bàn/trận · Chuỗi thắng ${p.best} · Chuỗi bất bại dài nhất ${p.unbeaten} trận</p>`
