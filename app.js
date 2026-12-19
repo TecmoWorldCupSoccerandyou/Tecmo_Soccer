@@ -384,11 +384,10 @@ function breakdown(ms, player) {
   if (!ms.length) return empty("kết quả");
   const n = (f) => ms.filter(f).length;
   const ratios = [
-    ...(player ? [["Trận thắng", (m) =>
-      (m.a === player && m.x > m.y) || (m.b === player && m.y > m.x)
-    ]] : []),
-    ["Có thắng thua", (m) => margin(m) > 0],
-    ["Hòa", (m) => !margin(m)],
+    ...(!player ? [
+      ["Có thắng thua", (m) => margin(m) > 0],
+      ["Hòa", (m) => !margin(m)],
+    ] : []),
     ["Hòa 0–0", (m) => !goals(m)],
     ["Từ 3 bàn", (m) => goals(m) >= 3],
     ...[1, 2, 3].map((i) => [
@@ -403,7 +402,15 @@ function breakdown(ms, player) {
     summary(ms) +
     table(
       ["Kết quả", "Trận", "Tỷ lệ"],
-      ratios.map(([k, f]) => [k, n(f), pct(n(f), ms.length)]),
+      [
+        ...(player ? [
+          ["Thắng", player.w],
+          ["Hòa", player.d],
+          ["Thua", player.l],
+          ["Bất bại", player.w + player.d],
+        ] : []),
+        ...ratios.map(([label, test]) => [label, n(test)]),
+      ].map(([label, count]) => [label, count, pct(count, ms.length)]),
     ) +
     "<h3>Phân bố bàn thắng</h3>" +
     bars(group(ms, goals).map(([k, v]) => [k + " bàn", v.length])) +
@@ -417,7 +424,8 @@ function breakdown(ms, player) {
   );
 }
 function statistics(ms, f) {
-  const ps = rows(db, ms).filter((p) => p.n >= Number(f.min || 1));
+  const results = rows(db, ms);
+  const ps = results.filter((p) => p.n >= Number(f.min || 1));
   const periods = [
     ["Năm", (m) => m.date.slice(0, 4)],
     ["Tháng", (m) => m.date.length===4?m.date+" · chưa rõ tháng":m.date.slice(0,7)],
@@ -431,7 +439,7 @@ function statistics(ms, f) {
     (m) => m.type,
   );
   return (
-    section("Tổng quan", breakdown(ms, f.player)) +
+    section("Tổng quan", breakdown(ms, results.find(p => p.id === f.player))) +
     section(
       "Thành tích game thủ",
       table(
@@ -439,6 +447,9 @@ function statistics(ms, f) {
           "Game thủ",
           "Trận",
           "Thắng",
+          "Hòa",
+          "Thua",
+          "Bất bại",
           "% thắng",
           "BT",
           "BT/trận",
@@ -450,6 +461,9 @@ function statistics(ms, f) {
           link(p.id),
           p.n,
           p.w,
+          p.d,
+          p.l,
+          p.w + p.d,
           p.percent,
           p.g,
           p.avg,
