@@ -956,8 +956,6 @@ function content() {
   );
 }
 $("main").innerHTML = content();
-if (["doi-dau","thong-ke","game-thu","giai-dau"].includes(page) && done.some(m=>m.date.length===4))
- ($("#bang-vang") || $("main")).insertAdjacentHTML($("#bang-vang") ? "afterend" : "afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
 if ($("#filters")) {
   const form = $("#filters");
   form.oninput = () => {
