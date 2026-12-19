@@ -7106,7 +7106,9 @@
       "a": "son",
       "b": "thanh",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=aH5Phc9-Rko",
+      "youtubeTitle": "Cúp Liên lục địa Bảng A Son Hà Lan vs Thanh Argentina"
     },
     {
       "id": "th-680",
@@ -7116,7 +7118,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=AKRrgp7kRR8",
+      "youtubeTitle": "Cúp Liên lục địa Bảng A Gấu Ukraine bra Mexico Đội phụ Quốc ger"
     },
     {
       "id": "th-681",
@@ -7126,7 +7130,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=7NwhKkCZBVE",
+      "youtubeTitle": "Cup Liên lục địa Bảng A Thanh Argentina vs Gau Ukraine col"
     },
     {
       "id": "th-682",
@@ -7136,7 +7142,9 @@
       "a": "son",
       "b": "si",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=CyEBrUASTJk",
+      "youtubeTitle": "Cup Liên lục địa Bảng A Son Hà Lan Mexico Đội phụ Si ger"
     },
     {
       "id": "th-683",
@@ -7146,7 +7154,9 @@
       "a": "gau",
       "b": "son",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=AoZ4ook7Euo",
+      "youtubeTitle": "Cup Liên lục địa Bảng A Son Hà Lan vs Gau Ukraine col"
     },
     {
       "id": "th-684",
@@ -7156,7 +7166,9 @@
       "a": "thanh",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=GV46smf_YLM",
+      "youtubeTitle": "Cup Liên lục địa Bảng A Thanh Argentina vs Mexico Đội phụ Si ger"
     },
     {
       "id": "th-685",
@@ -7166,7 +7178,9 @@
       "a": "si",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Z7iCbtSCeG0",
+      "youtubeTitle": "Cup liên lục địa Bảng B Mido Nigeria jap vs Si Nhật ita"
     },
     {
       "id": "th-686",
@@ -7176,7 +7190,9 @@
       "a": "thanh",
       "b": "son",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=20m15JrxaKc",
+      "youtubeTitle": "Cup liên lục địa Bảng B Đội phụ Đức Son ger vs Thanh Brazil"
     },
     {
       "id": "th-687",
@@ -7186,7 +7202,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=YiIem9p8miU",
+      "youtubeTitle": "Cup Liên lục Bảng B Mido Nigeria uru vs Thanh Brazil"
     },
     {
       "id": "th-688",
@@ -7196,7 +7214,9 @@
       "a": "son",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=OsjBb_TAF64",
+      "youtubeTitle": "Cup Liên lục địa Bảng B Đức Đội phụ Son ger vs Si Nhật ita"
     },
     {
       "id": "th-689",
@@ -7206,7 +7226,9 @@
       "a": "thanh",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=dnBvuLOjIkY",
+      "youtubeTitle": "Cup Liên lục địa Bảng B Thanh Brazil vs Si Nhật ita"
     },
     {
       "id": "th-690",
@@ -7216,7 +7238,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=VfTWDYRSZKA",
+      "youtubeTitle": "Cup Liên lục địa Bảng B Mido Nigeria uru vs Đức Đội phụ Quốc ger"
     },
     {
       "id": "th-691",
@@ -7226,7 +7250,9 @@
       "a": "quoc",
       "b": "son",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=OBmLko_GNYs",
+      "youtubeTitle": "Cup Liên lục địa Bảng C Son Anh vs Quốc Ý sco"
     },
     {
       "id": "th-692",
@@ -7236,7 +7262,9 @@
       "a": "thanh",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=o9CkVkjYbvk",
+      "youtubeTitle": "Cup Liên lục địa Bảng C Uruguay Đội phụ Thanh arg vs Si Hàn Quốc"
     },
     {
       "id": "th-693",
@@ -7246,7 +7274,9 @@
       "a": "son",
       "b": "si",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=bn7jtKbJf4I",
+      "youtubeTitle": "Cup Liên lục địa Bảng C Son Anh vs Si Hàn Quốc"
     },
     {
       "id": "th-694",
@@ -7256,7 +7286,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=wskNIlo6O3E",
+      "youtubeTitle": "Cup Liên lục địa Bảng C Đội phụ Uru Gau arg vs Quoc Ý"
     },
     {
       "id": "th-695",
@@ -7266,7 +7298,9 @@
       "a": "si",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=S2iOXKFk7eQ",
+      "youtubeTitle": "Cup Liên lục địa Bảng C Si Hàn Quốc vs Quốc Ý sco"
     },
     {
       "id": "th-696",
@@ -7286,7 +7320,9 @@
       "a": "son",
       "b": "si",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=nljK1GgmrEM",
+      "youtubeTitle": "Cup Liên lục địa Tứ kết Son Hà Lan vs Đức Đội phụ Si ger"
     },
     {
       "id": "th-698",
@@ -7296,7 +7332,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=9Jvm6wmqyDE",
+      "youtubeTitle": "Cup Liên lục địa Tứ kết Thanh Brazil vs Gau Ukraine jap"
     },
     {
       "id": "th-699",
@@ -7306,7 +7344,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=4RHEJiwiH-0",
+      "youtubeTitle": "Cup Liên lục địa Tứ kết Thanh Argentina vs Quốc Ý sco 90 phút"
     },
     {
       "id": "th-700",
@@ -7316,7 +7356,9 @@
       "a": "mido",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=4NWIASGrsEM",
+      "youtubeTitle": "Cup Liên lục địa Tứ kết Son Anh hol vs Mido Nigeria jap"
     },
     {
       "id": "th-701",
@@ -7326,7 +7368,9 @@
       "a": "son",
       "b": "thanh",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=WSYBFDuk2rc",
+      "youtubeTitle": "Cup Liên lục địa Bán kết Son Hà Lan vs Thanh Brazil 90 phút"
     },
     {
       "id": "th-702",
@@ -7336,7 +7380,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=pgNpcxRxndA",
+      "youtubeTitle": "Cup Liên lục địa Bán kết Thanh Argentina vs Mido Nigeria jap"
     },
     {
       "id": "th-703",
@@ -7346,7 +7392,9 @@
       "a": "son",
       "b": "mido",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=mwPLeWIkf2I",
+      "youtubeTitle": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap 90 phút"
     },
     {
       "id": "th-704",
@@ -7356,7 +7404,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=UACznse40VI",
+      "youtubeTitle": "Offline Daton Cup 2026 R1 Mr Huy hol vs Quoc arg"
     },
     {
       "id": "th-705",
@@ -7366,7 +7416,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=b38sHK6qOc4",
+      "youtubeTitle": "Offline Daton Cup 2026 R1 Gau usa vs Son uru"
     },
     {
       "id": "th-706",
@@ -7376,7 +7428,9 @@
       "a": "son",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=lexXyy4S5Yw",
+      "youtubeTitle": "Offline Daton Cup 2026 R2 Son uru vs Mr Huy kor"
     },
     {
       "id": "th-707",
@@ -7386,7 +7440,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5nhUm3ZLssQ",
+      "youtubeTitle": "Offline Daton Cup 2026 R2 Quoc ita vs Mido hol"
     },
     {
       "id": "th-708",
@@ -7396,7 +7452,9 @@
       "a": "mido",
       "b": "son",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=C9eVVw4-W8Q",
+      "youtubeTitle": "Offline Daton Cup 2026 R3 Mido sco vs Son uru"
     },
     {
       "id": "th-709",
@@ -7406,7 +7464,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=wXn9cMIamC0",
+      "youtubeTitle": "Offline Daton Cup 2026 R3 Mr Huy ita vs Gau sov"
     },
     {
       "id": "th-710",
@@ -7416,7 +7476,9 @@
       "a": "gau",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=opEj_d_HVbU",
+      "youtubeTitle": "Offline Daton Cup 2026 R5 Gau ger vs Mido arg"
     },
     {
       "id": "th-711",
@@ -7426,7 +7488,9 @@
       "a": "son",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=xn7aP1XJYss",
+      "youtubeTitle": "Offline Daton Cup 2026 R4 Son uru vs Quoc spa"
     },
     {
       "id": "th-712",
@@ -7436,7 +7500,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Oxg4Rpdo4MA",
+      "youtubeTitle": "Offline Daton Cup 2026 R5 Quoc hol vs Gau ita"
     },
     {
       "id": "th-713",
@@ -7446,7 +7512,9 @@
       "a": "mido",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yqwkD7E1qTc",
+      "youtubeTitle": "Offline Daton Cup 2026 R4 Mido hol vs Mr Huy uru"
     },
     {
       "id": "th-714",
@@ -7456,7 +7524,9 @@
       "a": "mido",
       "b": "gau",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=aUUFZduSEuY",
+      "youtubeTitle": "Offline Daton Cup 2026 Final 1st leg Gau arg vs Mido hol"
     },
     {
       "id": "th-715",
@@ -7466,7 +7536,9 @@
       "a": "mido",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=xb4vQGVUDyU",
+      "youtubeTitle": "Offline Daton Cup 2026 Final 2nd leg Gau eng vs Mido bra"
     },
     {
       "id": "th-716",
