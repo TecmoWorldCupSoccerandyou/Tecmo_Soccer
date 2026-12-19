@@ -212,7 +212,7 @@ function cards(posts) {
     posts
       .map(
         (p) =>
-          `<article>${img(p)}<small>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</small><h3><a href="tin-tuc/${p.id}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")}</article>`,
+          `<article>${img(p)}<small>${date(p.date)} · ${esc(p.author)}${hideTopics ? "" : " · " + esc(p.category)}</small><h3><a href="tin-tuc/${p.id}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")}</article>`,
       )
       .join("") || empty("bài viết")
   );
@@ -380,10 +380,13 @@ const summary = (ms) =>
     [sum(ms, goals), "Bàn"],
     [rate(sum(ms, goals), ms.length), "Bàn / trận"],
   ]);
-function breakdown(ms) {
+function breakdown(ms, player) {
   if (!ms.length) return empty("kết quả");
   const n = (f) => ms.filter(f).length;
   const ratios = [
+    ...(player ? [["Trận thắng", (m) =>
+      (m.a === player && m.x > m.y) || (m.b === player && m.y > m.x)
+    ]] : []),
     ["Có thắng thua", (m) => margin(m) > 0],
     ["Hòa", (m) => !margin(m)],
     ["Hòa 0–0", (m) => !goals(m)],
@@ -428,7 +431,7 @@ function statistics(ms, f) {
     (m) => m.type,
   );
   return (
-    section("Tổng quan", breakdown(ms)) +
+    section("Tổng quan", breakdown(ms, f.player)) +
     section(
       "Thành tích game thủ",
       table(
@@ -643,6 +646,7 @@ const groupLinks = p => articleGroups(p).map(label => {
   return target ? `<a href="giai-dau/${target}/">${esc(label)}</a>` : esc(label);
 }).join(" · ");
 const archive = news && channels[page] ? A.filter(p => p[channels[page]]) : A;
+const hideTopics = ["tin-tuc", "tecmo-va-khoa-hoc", "khoanh-khac-an-tuong"].includes(page);
 function topics(){
  return '<p>Chọn chuyên mục để lọc bài. Một số bài gốc yêu cầu tham gia nhóm Facebook.</p><div class="topics">'+
  ["",...list(archive,p=>p.category)].map(c=>`<button type="button" data-topic="${esc(c)}">${esc(c||"Tất cả")} <b>${archive.filter(p=>!c||p.category===c).length}</b></button>`).join("")+"</div>"
@@ -669,11 +673,11 @@ function filters() {
          "Tác giả",
          list(archive, (o) => o.author),
        ) +
-       selector(
+       (hideTopics ? "" : selector(
          "category",
          "Chuyên mục",
          list(archive, (o) => o.category),
-       ) +
+       )) +
        selector(
          "sort",
          "Sắp xếp",
@@ -761,7 +765,7 @@ function content() {
     return (
       section(
         esc(p.title),
-        `${img(p)}<p>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</p><p class="body">${esc(p.body || p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")} ${ext(p.youtube, "Xem video")}<p>${(p.players || []).map(link).join(", ")} ${groupLinks(p)} ${p.match ? score(find(M, p.match)) : ""}</p>`,
+        `${img(p)}<p>${date(p.date)} · ${esc(p.author)}${hideTopics ? "" : " · " + esc(p.category)}</p><p class="body">${esc(p.body || p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")} ${ext(p.youtube, "Xem video")}<p>${(p.players || []).map(link).join(", ")} ${groupLinks(p)} ${p.match ? score(find(M, p.match)) : ""}</p>`,
       ) +
       section(
         "Bài liên quan",
@@ -778,7 +782,7 @@ function content() {
     );
   }
   if (news || vid || stats || h2h)
-    return `<h1>${nav[page]}</h1>${news?topics():""}${filters()}<div id="result"></div>`;
+    return `<h1>${nav[page]}</h1>${news && !hideTopics ? topics() : ""}${filters()}<div id="result"></div>`;
   const term = norm(q.get("q") || "");
   const filtered = (a) =>
     a.filter((o) =>
