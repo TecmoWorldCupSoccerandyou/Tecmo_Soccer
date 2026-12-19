@@ -660,3 +660,21 @@ section {
 .event-posts { border-bottom: 1px solid #dae3ef; }
 .event-posts summary { padding: 14px 0; cursor: pointer; color: #092755; font-weight: 700; }
 .event-posts summary:hover { text-decoration: underline; }
+
+#bang-vang table {
+  table-layout: fixed;
+  white-space: normal;
+}
+#bang-vang th, #bang-vang td {
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+#bang-vang th:nth-child(1) { width: 13%; }
+#bang-vang th:nth-child(2) { width: 22%; }
+#bang-vang th:nth-child(3) { width: 35%; }
+#bang-vang th:nth-child(n+4) { width: 10%; }
+@media (max-width: 600px) {
+  #bang-vang th, #bang-vang td { padding: 6px 3px; }
+  #bang-vang table { font-size: 12px; }
+}
