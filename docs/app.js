@@ -113,7 +113,7 @@ const overview = (ms) =>
     [ms.length, "Trận đấu", "field"],
     [sum(ms, goals), "Bàn thắng", "ball"],
     [P.length, "Game thủ", "users"],
-    [E.length, "Giải đấu", "cup"],
+    [db.chronicle.reduce((count, group) => count + group.events.length, 0) + E.filter(e => e.inProgress && !db.chronicle.some(group => group.events.some(entry => norm(entry.name) === norm(e.name)))).length, "Giải đấu", "cup"],
     [ms.length ? rate(sum(ms, goals), ms.length) : "—", "Bàn / trận", "chart"],
     [A.length, "Bài viết", "news"],
   ]);
