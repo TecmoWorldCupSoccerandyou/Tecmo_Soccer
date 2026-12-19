@@ -5176,7 +5176,9 @@
       "a": "palun",
       "b": "si",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=t6r4meuSnT0",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Palun ger vs Si hol"
     },
     {
       "id": "th-493",
@@ -5186,7 +5188,9 @@
       "a": "mido",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=jc2N-ykzjvc",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Gấu kor vs Mido col"
     },
     {
       "id": "th-494",
@@ -5196,7 +5200,9 @@
       "a": "si",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=kU0nfOF7myk",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Gấu kor vs Si hol"
     },
     {
       "id": "th-495",
@@ -5206,7 +5212,9 @@
       "a": "palun",
       "b": "mido",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=vT3pEZ55Hlo",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Mido col vs Palun ger"
     },
     {
       "id": "th-496",
@@ -5216,7 +5224,9 @@
       "a": "gau",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=v5pph5GVKCw",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Gau kor vs Palun ger"
     },
     {
       "id": "th-497",
@@ -5226,7 +5236,9 @@
       "a": "si",
       "b": "mido",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=EGJNo7D8x8Y",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng A Mido col vs Si hol"
     },
     {
       "id": "th-498",
@@ -5236,7 +5248,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=JhjvdxY_sHg",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Thanh bra vs Quốc sco"
     },
     {
       "id": "th-499",
@@ -5246,7 +5260,9 @@
       "a": "son",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=GaOjY93_uko",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Mr Huy spa vs Son uru"
     },
     {
       "id": "th-500",
@@ -5256,7 +5272,9 @@
       "a": "son",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=uBQUXF_GEPM",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Quốc sco vs Son uru"
     },
     {
       "id": "th-501",
@@ -5266,7 +5284,9 @@
       "a": "thanh",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=73vrAdZMNI4",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Thanh bra vs Mr Huy spa"
     },
     {
       "id": "th-502",
@@ -5276,7 +5296,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ufmab6uVva0",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Thanh bra vs Son uru"
     },
     {
       "id": "th-503",
@@ -5286,7 +5308,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=2EMxlSWUwkg",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bảng B Quốc sco vs Mr Huy spa"
     },
     {
       "id": "th-504",
@@ -5296,7 +5320,21 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=7ddWKPJ1Tc8",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bán kết 1 Mido col vs Quốc sco 90 phút",
+      "extraVideos": [
+        {
+          "title": "Cúp chào xuân Ất tỵ Bán kết 1 Mido col vs Quốc sco Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=QDz8KG9reSc",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Cúp chào xuân Ất tỵ Bán kết 1 Mido col vs Quốc sco Golden ball",
+          "youtube": "https://www.youtube.com/watch?v=aC6GTA_TedI",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-505",
@@ -5306,7 +5344,9 @@
       "a": "huy-nguyen",
       "b": "palun",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=VSEw8u9Bu6E",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Bán kết 2 Mr Huy spa vs Palun ger"
     },
     {
       "id": "th-506",
@@ -5316,7 +5356,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=CzNG_3PyK6A",
+      "youtubeTitle": "Cúp chào xuân Ất tỵ Chung kết Mido col vs Mr Huy spa"
     },
     {
       "id": "th-507",
@@ -5326,7 +5368,9 @@
       "a": "gau",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=6LbAAOB-lnU",
+      "youtubeTitle": "Mini League Feb 2026 Mido eng vs Gau arg a1"
     },
     {
       "id": "th-508",
@@ -5336,7 +5380,9 @@
       "a": "thanh",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=3AuUOj9fhDQ",
+      "youtubeTitle": "Mini League Feb 2026 Thanh ita vs Si sov a1"
     },
     {
       "id": "th-509",
@@ -5346,7 +5392,9 @@
       "a": "palun",
       "b": "son",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=aMhos0tHsLU",
+      "youtubeTitle": "Mini League Feb 2026 Palun pol vs Son uru a1"
     },
     {
       "id": "th-510",
@@ -5356,7 +5404,9 @@
       "a": "gau",
       "b": "si",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ud46Dj_gipU",
+      "youtubeTitle": "Mini League Feb 2026 Gau sco vs Si bra a3"
     },
     {
       "id": "th-511",
@@ -5366,7 +5416,9 @@
       "a": "palun",
       "b": "thanh",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=mcJ9ttAF9NU",
+      "youtubeTitle": "Mini League Feb 2026 Thanh uru vs Palun jap a3"
     },
     {
       "id": "th-512",
@@ -5376,7 +5428,9 @@
       "a": "son",
       "b": "mido",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=9_o9HhjP2gQ",
+      "youtubeTitle": "Mini League Feb/2026 Mido jap vs Son uru a3"
     },
     {
       "id": "th-513",
@@ -5386,7 +5440,9 @@
       "a": "gau",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=sfowjon0W4I",
+      "youtubeTitle": "Mini League Feb 2026 Gau col vs Palun jap a2"
     },
     {
       "id": "th-514",
@@ -5396,7 +5452,9 @@
       "a": "mido",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wBoBsbjiH_4",
+      "youtubeTitle": "Mini League Feb 2026 Mido jap vs Si uru a2"
     },
     {
       "id": "th-515",
@@ -5406,7 +5464,9 @@
       "a": "son",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=dDS77bvj2rU",
+      "youtubeTitle": "Mini League Feb/2026 Thanh hol vs Son uru a2"
     },
     {
       "id": "th-516",
@@ -5416,7 +5476,9 @@
       "a": "si",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=R0NZiq3oEbk",
+      "youtubeTitle": "Mini League Feb 2026 Si hol vs Palun pol a4"
     },
     {
       "id": "th-517",
@@ -5426,7 +5488,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3xzreol5rmY",
+      "youtubeTitle": "Mini League Feb 2026 Mido ame vs Thanh hol a4"
     },
     {
       "id": "th-518",
@@ -5436,7 +5500,9 @@
       "a": "son",
       "b": "gau",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=SdbR8h4ez_U",
+      "youtubeTitle": "Mini League Feb/2026 Gau ame vs Son uru a4"
     },
     {
       "id": "th-519",
@@ -5446,7 +5512,9 @@
       "a": "mido",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=X-MkGRNQBDg",
+      "youtubeTitle": "Mini League Feb 2026 Mido arg vs Palun sov a5"
     },
     {
       "id": "th-520",
@@ -5456,7 +5524,9 @@
       "a": "si",
       "b": "son",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=V-LxnG-Ej1g",
+      "youtubeTitle": "Mini League Feb/2026 Son uru vs Si hol a5"
     },
     {
       "id": "th-521",
@@ -5466,7 +5536,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ryVKE9o_0xc",
+      "youtubeTitle": "Mini League Feb 2026 Gau sco vs Thanh arg a5"
     },
     {
       "id": "th-522",
@@ -5476,7 +5548,9 @@
       "a": "mido",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=37XL1EGzohM",
+      "youtubeTitle": "Mini League Feb 2026 Mido arg vs Gau ita c7"
     },
     {
       "id": "th-523",
@@ -5486,7 +5560,9 @@
       "a": "si",
       "b": "thanh",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=fY7npZgHiyQ",
+      "youtubeTitle": "Mini League Feb 2026 Thanh bra vs Si hol c9"
     },
     {
       "id": "th-524",
@@ -5496,7 +5572,9 @@
       "a": "son",
       "b": "palun",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=jnQjUFE4rfg",
+      "youtubeTitle": "Mini League Feb 2026 Palun pol vs Son uru c10"
     },
     {
       "id": "th-525",
@@ -5506,7 +5584,9 @@
       "a": "si",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Rjgu0LUReX0",
+      "youtubeTitle": "Mini League Feb 2026 Gau col vs Si sov c8"
     },
     {
       "id": "th-526",
@@ -5516,7 +5596,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fahGpa77KTw",
+      "youtubeTitle": "Mini League Feb 2026 Thanh sov vs Palun col c7"
     },
     {
       "id": "th-527",
@@ -5526,7 +5608,9 @@
       "a": "mido",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=THqzBviMioE",
+      "youtubeTitle": "Mini League Feb/2026 Mido ame vs Son uru c9"
     },
     {
       "id": "th-528",
@@ -5536,7 +5620,9 @@
       "a": "palun",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=VnFmm1R3JbQ",
+      "youtubeTitle": "Mini League Feb 2026 Gau sco vs Palun sov c9"
     },
     {
       "id": "th-529",
@@ -5546,7 +5632,9 @@
       "a": "si",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=J_Yh8Ov5BXE",
+      "youtubeTitle": "Mini League Feb 2026 Mido sco vs Si hol c10"
     },
     {
       "id": "th-530",
@@ -5556,7 +5644,9 @@
       "a": "thanh",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=FEhMyI_IBeg",
+      "youtubeTitle": "Mini League Feb/2026 Thanh bra vs Son uru c8"
     },
     {
       "id": "th-531",
@@ -5566,7 +5656,9 @@
       "a": "palun",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=yEH7WqgZ68M",
+      "youtubeTitle": "Mini League Feb 2026 Si arg vs Palun jap c6"
     },
     {
       "id": "th-532",
@@ -5576,7 +5668,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ZTOKLRdWKmA",
+      "youtubeTitle": "Mini League Feb 2026 Mido col vs Thanh arg c6"
     },
     {
       "id": "th-533",
@@ -5586,7 +5680,9 @@
       "a": "gau",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8pse8Vg1AAc",
+      "youtubeTitle": "Mini League Feb/2026 Gau col vs Son uru c6"
     },
     {
       "id": "th-534",
@@ -5596,7 +5692,9 @@
       "a": "palun",
       "b": "mido",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=OZlM4JCI6fA",
+      "youtubeTitle": "Mini League Feb 2026 Mido ita vs Palun sov c8"
     },
     {
       "id": "th-535",
@@ -5606,7 +5704,9 @@
       "a": "son",
       "b": "si",
       "x": 5,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=WAjW4JWJ2vI",
+      "youtubeTitle": "Mini League Feb/2026 Son uru vs Si ger c7"
     },
     {
       "id": "th-536",
@@ -5616,7 +5716,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yaq3A5t3Bxg",
+      "youtubeTitle": "Mini League Feb 2026 Gau sco vs Thanh eng c10"
     },
     {
       "id": "th-537",
@@ -5626,7 +5728,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=0hU2A2BiYJM",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Bomit Chelsea ita vs Quoc PSG sco"
     },
     {
       "id": "th-538",
@@ -5636,7 +5740,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=g8t0Z0yh6_w",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Bomit Chelsea ita vs Quoc PSG sco"
     },
     {
       "id": "th-539",
@@ -5646,7 +5752,9 @@
       "a": "mr-dahi",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=6OVuw2bKO5k",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Mr Dahi Galatasaray hol vs Palun Liverpoon eng"
     },
     {
       "id": "th-540",
@@ -5656,7 +5764,9 @@
       "a": "mr-dahi",
       "b": "palun",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=OI5iVVGyruA",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Mr Dahi Galatasaray eng vs Palun Liverpoon sov"
     },
     {
       "id": "th-541",
@@ -5666,7 +5776,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=OyrS4L_KS0o",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Thanh Real eng vs Gau Man City sco"
     },
     {
       "id": "th-542",
@@ -5676,7 +5788,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=qIeQTmmxFQs",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Thanh Real eng vs Gau Man City sco"
     },
     {
       "id": "th-543",
@@ -5686,7 +5800,9 @@
       "a": "son",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=EvMQe5RDJJ8",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Si Bayern Munich sov vs Son Atalanta ita"
     },
     {
       "id": "th-544",
@@ -5696,7 +5812,9 @@
       "a": "son",
       "b": "si",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=VsHjTH0CPwY",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Si Bayern Munich sov vs Son Atalanta ita"
     },
     {
       "id": "th-545",
@@ -5706,7 +5824,9 @@
       "a": "bomit",
       "b": "palun",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=0BK9qwCCjLQ",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Bomit Newcastle United eng vs Palun Barcelona pol"
     },
     {
       "id": "th-546",
@@ -5716,7 +5836,9 @@
       "a": "bomit",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ZFLe6lMW6Us",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Bomit Newcastle United eng vs Palun Barcelona pol"
     },
     {
       "id": "th-547",
@@ -5726,7 +5848,9 @@
       "a": "si",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=xktNFXOXUCs",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Mido Tottenham Hotspur jap vs Si Atlético Madrid sov"
     },
     {
       "id": "th-548",
@@ -5736,7 +5860,9 @@
       "a": "si",
       "b": "mido",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=teSW91AejXw",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Mido Tottenham Hotspur jap vs Si Atlético Madrid sov"
     },
     {
       "id": "th-549",
@@ -5746,7 +5872,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=zJwxmnDTKPQ",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi Son Sporting CP uru  vs Thanh Bodø Glimt bra"
     },
     {
       "id": "th-550",
@@ -5756,7 +5884,21 @@
       "a": "thanh",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=EDlGfmIIuRI",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Son Sporting CP uru  vs Thanh Bodø Glimt bra",
+      "extraVideos": [
+        {
+          "title": "C1 2026 Vòng 16 đội lượt về Son Sporting CP uru  vs Thanh Bodø Glimt bra Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=PzyqgcFOxcQ",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "C1 2026 Vòng 16 đội lượt về Son Sporting CP uru  vs Thanh Bodø Glimt bra Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=Dx1c61GEJT4",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-551",
@@ -5766,7 +5908,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=4EwFIYd0tX4",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt đi  Gau Arsenal ita vs Mr Huy Leverkusen sov"
     },
     {
       "id": "th-552",
@@ -5776,7 +5920,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=wXETlal018o",
+      "youtubeTitle": "C1 2026 Vòng 16 đội lượt về Gau Arsenal sov vs Mr Huy Leverkusen eng"
     },
     {
       "id": "th-553",
@@ -5786,7 +5932,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=y__hfPZ3GWE",
+      "youtubeTitle": "C1 2026 Vòng Tứ kết lượt đi Mr Dahi Galatasaray hol vs Quốc PSG arg"
     },
     {
       "id": "th-554",
@@ -5796,7 +5944,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=dG_zJhxRXks",
+      "youtubeTitle": "C1 2026 Vòng Tứ kết lượt về Mr Dahi Galatasaray hol vs Quốc PSG ita"
     },
     {
       "id": "th-555",
@@ -5806,7 +5956,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=kJloiq8q-pI",
+      "youtubeTitle": "C1 2026 Tứ kết lượt đi Son Atalanta ita vs Gau Man City sco"
     },
     {
       "id": "th-556",
@@ -5816,7 +5968,9 @@
       "a": "gau",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=yDJpRHmVmmU",
+      "youtubeTitle": "C1 2026 Tứ kết lượt về Son Atalanta ita vs Gau Man City sco"
     },
     {
       "id": "th-557",
@@ -5826,7 +5980,9 @@
       "a": "palun",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=b-hB9Qa1IQo",
+      "youtubeTitle": "C1 2026 Tứ kết lượt đi Mido Tottenham Hotspur eng vs Palun Barcelona pol"
     },
     {
       "id": "th-558",
@@ -5836,7 +5992,9 @@
       "a": "palun",
       "b": "mido",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8lvHjCqGKMM",
+      "youtubeTitle": "C1 2026 Tứ kết lượt về Mido Tottenham Hotspur eng vs Palun Barcelona pol"
     },
     {
       "id": "th-559",
@@ -5846,7 +6004,9 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=LDy-MwX6aPg",
+      "youtubeTitle": "C1 2026 Tứ kết lượt đi Thanh Bodø Glimt bra vs Mr Huy B Leverkusen spa"
     },
     {
       "id": "th-560",
@@ -5856,7 +6016,9 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=7E068RN_xDE",
+      "youtubeTitle": "C1 2026 Tứ kết lượt về Thanh Bodø Glimt bra vs Mr Huy B Leverkusen spa"
     },
     {
       "id": "th-561",
@@ -5866,7 +6028,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=OOlUILNtY4o",
+      "youtubeTitle": "C1 2026 Vòng Bán kết lượt đi Mr Dahi Galatasaray hol vs Gấu Man City arg"
     },
     {
       "id": "th-562",
@@ -5876,7 +6040,16 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=2s-s1oFT-uk",
+      "youtubeTitle": "C1 2026 Vòng Bán kết lượt về Mr Dahi Galatasaray ger vs Gấu Man City arg 90 phút",
+      "extraVideos": [
+        {
+          "title": "C1 2026 Vòng Bán kết lượt về Mr Dahi Galatasaray ger vs Gấu Man City arg Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=SADPUbOMCz8",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-563",
@@ -5886,7 +6059,9 @@
       "a": "huy-nguyen",
       "b": "palun",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=gcxocZnZypw",
+      "youtubeTitle": "C1 2026 Bán kết lượt đi Mr Huy B Leverkusen sov vs Palun Barca pol"
     },
     {
       "id": "th-564",
@@ -5896,7 +6071,9 @@
       "a": "huy-nguyen",
       "b": "palun",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Q_nOG9zFIoQ",
+      "youtubeTitle": "C1 2026 Bán kết lượt về Mr Huy B Leverkusen sov vs Palun Barca pol"
     },
     {
       "id": "th-565",
@@ -5906,7 +6083,9 @@
       "a": "huy-nguyen",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=pnBgo1CTYoY",
+      "youtubeTitle": "C1 2026 Chung kết Mr Huy B Leverkusen bra vs Mr Dahi Galatasaray hol"
     },
     {
       "id": "th-566",
