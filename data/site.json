@@ -276,7 +276,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=waedTt6aGPM",
+      "youtubeTitle": "Euro 2024 Group  A Round 1 bm ger Germany - Scotland mi sco"
     },
     {
       "id": "th-3",
@@ -286,7 +288,9 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=nWDS5J56E3c",
+      "youtubeTitle": "Euro 2024 Group  A Round 1 mp kor Hungary - Switzerland hq eng"
     },
     {
       "id": "th-4",
@@ -296,7 +300,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=kUDYxAQUsMw",
+      "youtubeTitle": "Euro 2024 Group  B Round 1 mi spa Spain - Croatia mp ita"
     },
     {
       "id": "th-5",
@@ -306,7 +312,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=vESrwMWxD5o",
+      "youtubeTitle": "Euro 2024 Group  B Round 1 bm ita Italy - Albania hq kor"
     },
     {
       "id": "th-6",
@@ -316,7 +324,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ugUspef2fss",
+      "youtubeTitle": "Euro 2024 Group  C Round 1 mi sov Serbia - England hq eng"
     },
     {
       "id": "th-7",
@@ -326,7 +336,9 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Dg2is1HtrFs",
+      "youtubeTitle": "Euro 2024 Group  C Round 1 mp jap Slovenia - Denmark bm sov"
     },
     {
       "id": "th-8",
@@ -336,7 +348,9 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Ji1Oh9QtN4A",
+      "youtubeTitle": "Euro 2024 Group  D Round 1 mp pol Poland   Netherlands bm hol"
     },
     {
       "id": "th-9",
@@ -346,7 +360,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=avF_1DG11O4",
+      "youtubeTitle": "Euro 2024 Group  D Round 1 mi sov Austria - France hq fra"
     },
     {
       "id": "th-10",
@@ -356,7 +372,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=wMZG8zaPYb8",
+      "youtubeTitle": "Euro 2024 Group  E Round 1 hq hol Belgium - Slovakia mi sco"
     },
     {
       "id": "th-11",
@@ -366,7 +384,16 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=zenn6J1Zug8",
+      "youtubeTitle": "Euro 2024 Group  E Round 1 mp col Romania   Ukraine bm sco P1",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Group  E Round 1 mp col Romania   Ukraine bm sco P2",
+          "youtube": "https://www.youtube.com/watch?v=XIeUgn_UbgE",
+          "label": "Phần 2"
+        }
+      ]
     },
     {
       "id": "th-12",
@@ -376,7 +403,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=WzcL7YeOcLk",
+      "youtubeTitle": "Euro 2024 Group  F Round 1 mi sov Turkey - Georgia bm jap"
     },
     {
       "id": "th-13",
@@ -386,7 +415,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=MRsBf-TgUzM",
+      "youtubeTitle": "Euro 2024 Group  F Round 1 hq hol Portugal - Czechia mp eng"
     },
     {
       "id": "th-14",
@@ -406,7 +437,16 @@
       "a": "bomit",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=eiFVGePbCQs",
+      "youtubeTitle": "Euro 2024 Group  A Round 2 bm ger Germany - Hungary hq kor  Part 1",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Group  A Round 2 bm ger Germany - Hungary hq kor Part 2",
+          "youtube": "https://www.youtube.com/watch?v=vb9N2tohMcY",
+          "label": "Phần 2"
+        }
+      ]
     },
     {
       "id": "th-16",
@@ -416,7 +456,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=N8bSy91TVUg",
+      "youtubeTitle": "Euro 2024 Group  B Round 2 bm eng Croatia   Albania mi kor"
     },
     {
       "id": "th-17",
@@ -426,7 +468,9 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=W6npWnBzbq0",
+      "youtubeTitle": "Euro 2024 Group  B Round 2 mp spa Spain - Italy hq ita"
     },
     {
       "id": "th-18",
@@ -436,7 +480,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=bdU-fE6W3NM",
+      "youtubeTitle": "Euro 2024 Group  C Round 2 bm sov Denmark - England hq eng"
     },
     {
       "id": "th-19",
@@ -446,7 +492,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=aFh9uKxzZIA",
+      "youtubeTitle": "Euro 2024 Group  C Round 2 mi jap Slovenia - Serbia mp sov"
     },
     {
       "id": "th-20",
@@ -456,7 +504,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=28zKJMJluX8",
+      "youtubeTitle": "Euro 2024 Group  D Round 2 mi pol Poland - Austria bm sov"
     },
     {
       "id": "th-21",
@@ -466,7 +516,9 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=DcloRMRRD88",
+      "youtubeTitle": "Euro 2024 Group  D Round 2 mp hol Netherlands - France hq fra"
     },
     {
       "id": "th-22",
@@ -476,7 +528,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=Gv3p8z-1jmE",
+      "youtubeTitle": "Euro 2024 Group  E Round 2 bm sco Slovakia - Ukraine mi col"
     },
     {
       "id": "th-23",
@@ -486,7 +540,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=sSGCMlbE6R8",
+      "youtubeTitle": "Euro 2024 Group  E Round 2 hq hol Belgium - Romania mp col"
     },
     {
       "id": "th-24",
@@ -496,7 +552,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=gRoqqtMbxQs",
+      "youtubeTitle": "Euro 2024 Group  F Round 2 mi sov Turkey - Portugal hq arg"
     },
     {
       "id": "th-25",
@@ -506,7 +564,9 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=B-71vjBgUQI",
+      "youtubeTitle": "Euro 2024 Group  F Round 2 mp jap Georgia - Czechia bm sov"
     },
     {
       "id": "th-26",
@@ -516,7 +576,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fhZQB1CiNAA",
+      "youtubeTitle": "Euro 2024 Group  A Round 3 mi sov Switzerland - Germany hq ger"
     },
     {
       "id": "th-27",
@@ -526,7 +588,9 @@
       "a": "bomit",
       "b": "minh-phan",
       "x": 0,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=b8qT_7Vi2HE",
+      "youtubeTitle": "Euro 2024 Group  A Round 3 bm sco Scotland - Hungary mp kor"
     },
     {
       "id": "th-28",
@@ -536,7 +600,9 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=jP8SzDiK4GY",
+      "youtubeTitle": "Euro 2024 Group  B Round 3 mp kor Albania - Spain bm spa"
     },
     {
       "id": "th-29",
@@ -546,7 +612,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=7x3bz5O477U",
+      "youtubeTitle": "Euro 2024 Group  B Round 3 mi eng Croatia - Italy hq ita"
     },
     {
       "id": "th-30",
@@ -556,7 +624,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=3RrGCgwSqVI",
+      "youtubeTitle": "Euro 2024 Group  C Round 3 hq eng England - Slovenia mp sco"
     },
     {
       "id": "th-31",
@@ -566,7 +636,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=gdYSyLVl0sA",
+      "youtubeTitle": "Euro 2024 Group  C Round 3 bm sov Denmark - Serbia mi eng"
     },
     {
       "id": "th-32",
@@ -576,7 +648,9 @@
       "a": "minh-phan",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=AUNER4zFqmA",
+      "youtubeTitle": "Euro 2024 Group  D Round 3 mp hol Netherlands - Austria mi eng"
     },
     {
       "id": "th-33",
@@ -586,7 +660,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=4LmCQbvbxWg",
+      "youtubeTitle": "Euro 2024 Group  D Round 3 hq fra France - Poland bm pol"
     },
     {
       "id": "th-34",
@@ -596,7 +672,16 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=rvLXYrlBsWo",
+      "youtubeTitle": "Euro 2024 Group  E Round 3 mi sco Slovakia - Romania mp col Part 1",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Group  E Round 3 mi sco Slovakia - Romania mp col Part 2",
+          "youtube": "https://www.youtube.com/watch?v=HHr2no2P3_I",
+          "label": "Phần 2"
+        }
+      ]
     },
     {
       "id": "th-35",
@@ -606,7 +691,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ElTRmZyRDXg",
+      "youtubeTitle": "Euro 2024 Group  E Round 3 hq col Ukraine - Belgium bm hol"
     },
     {
       "id": "th-36",
@@ -616,7 +703,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=CGvEs0xO8Z8",
+      "youtubeTitle": "Euro 2024 Group  F Round 3 hq jap Georgia - Portugal bm hol"
     },
     {
       "id": "th-37",
@@ -626,7 +715,9 @@
       "a": "minh-phan",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=oy8-CsVVuTQ",
+      "youtubeTitle": "Euro 2024 Group  F Round 3 mp sov Czechia - Turkey mi eng"
     },
     {
       "id": "th-38",
@@ -646,7 +737,16 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=poqU_UsMAWc",
+      "youtubeTitle": "Euro 2024 Round 1/8 mi kor Albania - Portugal hq arg 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Round 1/8 mi kor Albania - Portugal hq arg Extra time",
+          "youtube": "https://www.youtube.com/watch?v=IynYY4CgDBA",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-40",
@@ -666,7 +766,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=LZt02bgPp64",
+      "youtubeTitle": "Euro 2024 Round 1/8 hq sov Serbia - Poland mp jap"
     },
     {
       "id": "th-42",
@@ -676,7 +778,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=TxpozTh4wCg",
+      "youtubeTitle": "Euro 2024 Round 1/8 hq jap Georgia - Spain bm spa"
     },
     {
       "id": "th-43",
@@ -686,7 +790,21 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=KhbTcnyF78U",
+      "youtubeTitle": "Euro 2024 Round 1/8 mi hol Netherlands - Ukraine mp col 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Round 1/8 mi hol Netherlands - Ukraine mp col Extra time",
+          "youtube": "https://www.youtube.com/watch?v=FeLLvqDq3Aw",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Euro 2024 Round 1/8 mi hol Netherlands - Ukraine mp col Golden Ball",
+          "youtube": "https://www.youtube.com/watch?v=mwmdJp4XOIU",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-44",
@@ -696,7 +814,16 @@
       "a": "mido",
       "b": "bomit",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=OuSJtwi4aMk",
+      "youtubeTitle": "Euro 2024 Round 1/8 mi hol Belgium - Denmark bm eng 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Round 1/8 mi hol Belgium - Denmark bm eng Extra time",
+          "youtube": "https://www.youtube.com/watch?v=UePR2eoO0Vw",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-45",
@@ -706,7 +833,26 @@
       "a": "quoc",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fppLxbPis2k",
+      "youtubeTitle": "Euro 2024 Round 1/8 hq fra France - Turkey mi sov 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Round 1/8 hq fra France - Turkey mi sov Extra time",
+          "youtube": "https://www.youtube.com/watch?v=HsnStGjNPuw",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Euro 2024 Round 1/8 hq fra France - Turkey mi sov Golden Ball Part 1",
+          "youtube": "https://www.youtube.com/watch?v=HThRgpLmWcc",
+          "label": "Bàn thắng vàng · Phần 1"
+        },
+        {
+          "title": "Euro 2024 Round 1/8 hq fra France - Turkey mi sov Golden Ball Part 2",
+          "youtube": "https://www.youtube.com/watch?v=8syaDNoEEto",
+          "label": "Bàn thắng vàng · Phần 2"
+        }
+      ]
     },
     {
       "id": "th-46",
@@ -716,7 +862,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=P8tzuKEGuyY",
+      "youtubeTitle": "Euro 2024 QF 1 bm hol Portugal - Hungary mi jap"
     },
     {
       "id": "th-47",
@@ -726,7 +874,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=97f0KGBPLH4",
+      "youtubeTitle": "Euro 2024 QF 2 hq jap Georgia vs Ukraine mp col"
     },
     {
       "id": "th-48",
@@ -736,7 +886,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=oogzYTZjR7c",
+      "youtubeTitle": "Euro 2024 QF 4 bm sov Denmark vs France hq fra"
     },
     {
       "id": "th-49",
@@ -746,7 +898,9 @@
       "a": "minh-phan",
       "b": "mido",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=QE1KEorcR6Y",
+      "youtubeTitle": "Euro 2024 QF 3 mp jap Poland - Switzerland mi sov"
     },
     {
       "id": "th-50",
@@ -756,7 +910,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=G2T_dxEsmvA",
+      "youtubeTitle": "Euro 2024 Semi Final 1 bm hol Portugal vs Ukraine mi col"
     },
     {
       "id": "th-51",
@@ -766,7 +922,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=dBPpH4KrHCM",
+      "youtubeTitle": "Euro 2024 Semi Final 2 hq fra France vs  Poland mp pol"
     },
     {
       "id": "th-52",
@@ -786,7 +944,21 @@
       "a": "quoc",
       "b": "mido",
       "x": 3,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=o4XOcqtaGjg",
+      "youtubeTitle": "Euro 2024 Final hq fra France vs  Ukraine mi col 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Euro 2024 Final hq fra France vs  Ukraine mi col Extra time",
+          "youtube": "https://www.youtube.com/watch?v=F9vrap2AFts",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Euro 2024 Final hq fra France vs Ukraine mi col Golden ball",
+          "youtube": "https://www.youtube.com/watch?v=7ZEhh_d2o24",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-54",
