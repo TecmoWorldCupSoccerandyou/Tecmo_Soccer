@@ -727,7 +727,16 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3zz2Iikds6c",
+      "youtubeTitle": "Euro 2024 Round 1/8 mp kor Hungary - Slovenia bm jap 90 Mins",
+      "extraVideos": [
+        {
+          "label": "Hiệp phụ",
+          "title": "Euro 2024 Round 1/8 mp kor Hungary - Slovenia bm jap Extra time",
+          "youtube": "https://www.youtube.com/watch?v=btSpKeJcqYQ"
+        }
+      ]
     },
     {
       "id": "th-39",
@@ -756,7 +765,9 @@
       "a": "minh-phan",
       "b": "bomit",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=8rD182o1um8",
+      "youtubeTitle": "Euro 2024 Round 1/8 mp sov Switzerland - Croatia bm eng"
     },
     {
       "id": "th-41",
