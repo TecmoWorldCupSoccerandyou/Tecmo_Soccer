@@ -647,6 +647,19 @@ function honoursList(groups) {
   }).join("");
 }
 
+function profileVideos(ms) {
+  const clipRows = [];
+  for (const m of [...ms].reverse()) {
+    if (m.youtube) clipRows.push([eventLink(m.event), score(m), esc(m.youtubeTitle || m.round), ext(m.youtube, "▶ Xem clip")]);
+    for (const v of m.extraVideos || []) {
+      clipRows.push([eventLink(m.event), score(m), esc(v.title || v.label), ext(v.youtube, "▶ Xem clip")]);
+    }
+  }
+  const other = V.filter(v => related(v, id) && !ms.some(m => m.id === v.match && m.youtube === v.youtube));
+  return (clipRows.length ? table(["Giải đấu", "Trận đấu", "Tên clip", "Video"], clipRows) : "") +
+    (other.length ? videos(other) : clipRows.length ? "" : empty("video"));
+}
+
 function profile() {
   const lastMatchIndex = new Map(done.map((match, index) => [match.event, index]));
   const o = find(P, id),
@@ -686,9 +699,9 @@ function profile() {
         )
         .join(""),
     ) +
-    section("Lịch sử thi đấu", matches(ms.reverse())) +
+    section("Lịch sử thi đấu", matches([...ms].reverse())) +
     section("Bài viết", cards(A.filter((a) => related(a, id)))) +
-    section("Video", videos(V.filter((a) => related(a, id))))
+    section("Video", profileVideos(ms))
   );
 }
 function league() {
