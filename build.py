@@ -171,6 +171,9 @@ def build(d=None, out=Path("docs")):
         honours = honours_table(d) if path == "giai-dau/" else ""
         if honours:
             script = "app.js?v=bang-vang-2"
+        social = '<div id="ket-noi" class="wrap" style="display:grid;justify-content:end;gap:5px;padding-block:8px"><a class="fb" href="https://www.facebook.com/groups/1146202939688745/" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">f</b>Nhóm Facebook</a><a class="fb" href="https://www.youtube.com/@Tecmo_WorldCup_Soccer_NES" target="_blank" rel="noopener noreferrer"><b style="background:#c00;font:15px/27px Arial" aria-hidden="true">▶</b>Kênh YouTube</a></div>' if not path else ""
+        if not path:
+            script = "app.js?v=ket-noi-youtube-2"
         stylesheet = "style.css?v=bang-vang-columns-1" if path == "giai-dau/" else "style.css"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
@@ -189,7 +192,7 @@ def build(d=None, out=Path("docs")):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{esc(image if image.startswith('https:') else root+(image or 'assets/san-co.png'))}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="{stylesheet}"></head>
-<body><header></header><main>{honours}<h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
+<body><header></header>{social}<main>{honours}<h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
         )
 
     for p, t in zip(
