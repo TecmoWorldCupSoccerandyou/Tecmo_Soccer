@@ -199,7 +199,7 @@ const matches = (ms) =>
   ms.length
     ? table(
         ["Ngày / năm", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
-        ms.map((m) => [
+        ms.flatMap((m) => [[
           date(m.date),
           eventLink(m.event),
           esc(m.round),
@@ -209,7 +209,10 @@ const matches = (ms) =>
             .map((t) => esc(find(db.teams, t).name))
             .join(" – "),
           ext(m.youtube || V.find((v) => v.match === m.id)?.youtube, "▶ Xem"),
-        ]),
+        ], ...(m.extraVideos || []).map((v) => [
+          date(m.date), eventLink(m.event), esc(m.round), esc(v.label),
+          esc(v.title), ext(v.youtube, "▶ Xem"),
+        ])]),
       )
     : empty("trận đấu");
 function cards(posts) {
