@@ -5916,7 +5916,9 @@
       "a": "mido",
       "b": "si",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=s7JPR_gZ7MU",
+      "youtubeTitle": "WC 2026 Gr A1 Mexico Mido ger vs Nam Phi Si bra"
     },
     {
       "id": "th-567",
@@ -5926,7 +5928,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=kLSIWwdgZfg",
+      "youtubeTitle": "WC 2026 Gr A1 Séc Thanh sov vs Hàn Quốc Palun kor"
     },
     {
       "id": "th-568",
@@ -5936,7 +5940,9 @@
       "a": "mido",
       "b": "palun",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=WwndQ2iDq-M",
+      "youtubeTitle": "WC 2026 Gr A2 Mexico Mido ger vs Hàn Quốc Palun kor"
     },
     {
       "id": "th-569",
@@ -5946,7 +5952,9 @@
       "a": "si",
       "b": "thanh",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ffj8amiB8qg",
+      "youtubeTitle": "WC 2026 Gr A2 Nam Phi Si bra vs Séc Thanh sov"
     },
     {
       "id": "th-570",
@@ -5956,7 +5964,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=k29Z01S-cco",
+      "youtubeTitle": "WC 2026 Gr A3 Séc Thanh sov vs Mexico Mido ger"
     },
     {
       "id": "th-571",
@@ -5966,7 +5976,9 @@
       "a": "palun",
       "b": "si",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=U5rNoGxQ0f8",
+      "youtubeTitle": "WC 2026 Gr A3 Hàn Quốc Palun kor vs Nam Phi Si bra"
     },
     {
       "id": "th-572",
@@ -5976,7 +5988,9 @@
       "a": "palun",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Bh3PD1K2sg8",
+      "youtubeTitle": "WC 2026 Gr B1 Bosnia và Hercegovina Palun sco vs Canada Thanh sov"
     },
     {
       "id": "th-573",
@@ -5986,7 +6000,9 @@
       "a": "si",
       "b": "son",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=gvFzXeX6V3w",
+      "youtubeTitle": "WC 2026 Gr B1 Qatar Si kor vs Thụy Sĩ Son sov"
     },
     {
       "id": "th-574",
@@ -5996,7 +6012,9 @@
       "a": "son",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=UM8KrlRrq04",
+      "youtubeTitle": "WC 2026 Gr B2 Thụy Sĩ Son sov vs Bosnia và Hercegovina Palun jap"
     },
     {
       "id": "th-575",
@@ -6006,7 +6024,9 @@
       "a": "thanh",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=C6gmtzX8A9k",
+      "youtubeTitle": "WC 2026 Gr B2 Canada Thanh sov vs Qatar Si kor"
     },
     {
       "id": "th-576",
@@ -6016,7 +6036,16 @@
       "a": "palun",
       "b": "si",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=h1nIGZYLHSk",
+      "youtubeTitle": "WC 2026 Gr B3 Bosnia và Hercegovina Palun sco vs Qatar Si kor Hiệp 1",
+      "extraVideos": [
+        {
+          "title": "WC 2026 Gr B3 Bosnia và Hercegovina Palun sco vs Qatar Si kor Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=K1oJIOBnDjE",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-577",
@@ -6026,7 +6055,9 @@
       "a": "son",
       "b": "thanh",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=bQEFU3ZQX5M",
+      "youtubeTitle": "WC 2026 Gr B3 Thụy Sĩ Son eng vs Canada Thanh sov"
     },
     {
       "id": "th-578",
@@ -6036,7 +6067,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=SNvGQWLnYY8",
+      "youtubeTitle": "WC 2026 Gr C1 Maroc Son uru vs Brasil Dahi bra"
     },
     {
       "id": "th-579",
@@ -6046,7 +6079,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KeVkekygumY",
+      "youtubeTitle": "WC 2026 Gr C1 Scotland Quoc sov vs Haiti Bomit ita"
     },
     {
       "id": "th-580",
@@ -6056,7 +6091,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=qaXHhUGEpvU",
+      "youtubeTitle": "WC 2026 Gr C2 Brasil Dahi bra vs Haiti Bomit ita"
     },
     {
       "id": "th-581",
@@ -6066,7 +6103,9 @@
       "a": "son",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=E2DgCWOQPd0",
+      "youtubeTitle": "WC 2026 Gr C2 Maroc Son uru vs Scotland Quoc sco"
     },
     {
       "id": "th-582",
@@ -6076,7 +6115,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=dxew-y13eiE",
+      "youtubeTitle": "WC 2026 Gr C3 Brasil Dahi bra vs Scotland Quoc sco"
     },
     {
       "id": "th-583",
@@ -6086,7 +6127,9 @@
       "a": "bomit",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=U1DK2cFPy4M",
+      "youtubeTitle": "WC 2026 Gr C3 Haiti Bomit ita vs Maroc Son uru"
     },
     {
       "id": "th-584",
@@ -6096,7 +6139,16 @@
       "a": "gau",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=pdbdDExSHEU",
+      "youtubeTitle": "WC 2026 Gr D1 Úc Gau col vs Thổ Nhĩ Kỳ Mido sov Hiệp 1",
+      "extraVideos": [
+        {
+          "title": "WC 2026 Gr D1 Úc Gau col vs Thổ Nhĩ Kỳ Mido sov Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=pxkcoGGA4xc",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-585",
@@ -6106,7 +6158,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=XxejgyE9aHw",
+      "youtubeTitle": "WC 2026 Gr D1 Paraguay Quoc sov vs Hoa Kỳ Thanh usa"
     },
     {
       "id": "th-586",
@@ -6116,7 +6170,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=xacrobuV5o0",
+      "youtubeTitle": "WC 2026 Gr D2 Hoa Kỳ Thanh usa vs Úc Gau col"
     },
     {
       "id": "th-587",
@@ -6126,7 +6182,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=I2JHh75l8gA",
+      "youtubeTitle": "WC 2026 Gr D2 Thổ Nhĩ Kỳ Mido sov vs Paraguay Quoc spa"
     },
     {
       "id": "th-588",
@@ -6136,7 +6194,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=TYbwp_qqJP4",
+      "youtubeTitle": "WC 2026 Gr D3 Úc Gau col vs Paraguay Quoc spa"
     },
     {
       "id": "th-589",
@@ -6146,7 +6206,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ZJtVPD-fktY",
+      "youtubeTitle": "WC 2026 Gr D3 Hoa Kỳ Thanh usa vs Thổ Nhĩ Kỳ Mido sov"
     },
     {
       "id": "th-590",
@@ -6156,7 +6218,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=kRSqI6OLQE8",
+      "youtubeTitle": "WC 2026 Gr E1 Curaçao Palun jap vs Đức Bomit ger"
     },
     {
       "id": "th-591",
@@ -6166,7 +6230,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=opzIih3kUkk",
+      "youtubeTitle": "WC 2026 Gr E1 Ecuador Thanh bra vs Bờ Biển Ngà Gau hol"
     },
     {
       "id": "th-592",
@@ -6176,7 +6242,9 @@
       "a": "thanh",
       "b": "palun",
       "x": 6,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=mp8jJg5QIhI",
+      "youtubeTitle": "WC 2026 Gr E2 Ecuador Thanh bra vs Curaçao Palun sco"
     },
     {
       "id": "th-593",
@@ -6186,7 +6254,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=By8moqjH3Mc",
+      "youtubeTitle": "WC 2026 Gr E2 Bờ Biển Ngà Gau hol vs Đức Bomit ger"
     },
     {
       "id": "th-594",
@@ -6196,7 +6266,9 @@
       "a": "palun",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=dbV6WMgDOiM",
+      "youtubeTitle": "WC 2026 Gr E3 Curaçao Palun sco vs Bờ Biển Ngà Gau hol"
     },
     {
       "id": "th-595",
@@ -6206,7 +6278,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=_fU09W5lgRU",
+      "youtubeTitle": "WC 2026 Gr E3 Đức Bomit ger vs Ecuador Thanh bra"
     },
     {
       "id": "th-596",
@@ -6216,7 +6290,9 @@
       "a": "son",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=KvqHopVqEzw",
+      "youtubeTitle": "WC 2026 Gr F1 Tunisia Son sov vs Thụy Điển Gau col"
     },
     {
       "id": "th-597",
@@ -6226,7 +6302,9 @@
       "a": "palun",
       "b": "mr-dahi",
       "x": 0,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=5zQ6UkSzBaE",
+      "youtubeTitle": "WC 2026 Gr F1 Hà Lan Palun hol vs Nhật Bản Dahi ita"
     },
     {
       "id": "th-598",
@@ -6236,7 +6314,9 @@
       "a": "gau",
       "b": "palun",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=nVX5M2MnXNw",
+      "youtubeTitle": "WC 2026 Gr F2 Thụy Điển Gau col vs Hà Lan Palun hol"
     },
     {
       "id": "th-599",
@@ -6246,7 +6326,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=36iBB5UjEmM",
+      "youtubeTitle": "WC 2026 Gr F2 Nhật Bản Dahi sco vs Tunisia Son sov"
     },
     {
       "id": "th-600",
@@ -6256,7 +6338,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Dv05OR1g1zQ",
+      "youtubeTitle": "WC 2026 Gr F3 Thụy Điển Gau col vs Nhật Bản Dahi sco"
     },
     {
       "id": "th-601",
@@ -6266,7 +6350,9 @@
       "a": "son",
       "b": "palun",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=agTl5A2mNL0",
+      "youtubeTitle": "WC 2026 Gr F3 Tunisia Son sov vs Hà Lan Palun pol"
     },
     {
       "id": "th-602",
@@ -6276,7 +6362,9 @@
       "a": "palun",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=pmhLbMw8t1s",
+      "youtubeTitle": "WC 2026 Gr G1 Ai Cập Palun sov vs Bỉ Quoc eng"
     },
     {
       "id": "th-603",
@@ -6286,7 +6374,9 @@
       "a": "bomit",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=uW-Semi4rrQ",
+      "youtubeTitle": "WC 2026 Gr G1 Iran Bomit eng vs New Zealand Si sco"
     },
     {
       "id": "th-604",
@@ -6296,7 +6386,9 @@
       "a": "si",
       "b": "palun",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gJ-ZdU1-IkI",
+      "youtubeTitle": "WC 2026 Gr G2 New Zealand Si sco vs Ai Cập Palun sov"
     },
     {
       "id": "th-605",
@@ -6306,7 +6398,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=itJnDU2bUUA",
+      "youtubeTitle": "WC 2026 Gr G2 Bỉ Quoc sov vs Iran Bomit eng"
     },
     {
       "id": "th-606",
@@ -6316,7 +6410,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=-px2CvWaGnw",
+      "youtubeTitle": "WC 2026 Gr G3 Ai Cập Palun sov vs Iran Bomit eng"
     },
     {
       "id": "th-607",
@@ -6326,7 +6422,9 @@
       "a": "si",
       "b": "quoc",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=m5KSGUCSXfk",
+      "youtubeTitle": "WC 2026 Gr G3 New Zealand Si sco vs Bỉ Quoc sov"
     },
     {
       "id": "th-608",
@@ -6336,7 +6434,9 @@
       "a": "mr-dahi",
       "b": "palun",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=c1tYOPxt_lg",
+      "youtubeTitle": "WC 2026 Gr H1 Tây Ban Nha Dahi hol vs Cabo Verde Palun jap"
     },
     {
       "id": "th-609",
@@ -6346,7 +6446,9 @@
       "a": "son",
       "b": "si",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=kqdunWbPIjE",
+      "youtubeTitle": "WC 2026 Gr H1 Uruguay Son arg vs Ả Rập Xê Út Si ger"
     },
     {
       "id": "th-610",
@@ -6356,7 +6458,9 @@
       "a": "palun",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=3u7v8wn3M0s",
+      "youtubeTitle": "WC 2026 Gr H2 Cabo Verde Palun sco vs Uruguay Son uru"
     },
     {
       "id": "th-611",
@@ -6366,7 +6470,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=n_o1FyBpLmk",
+      "youtubeTitle": "WC 2026 Gr H2 Ả Rập Xê Út Si ger vs Tây Ban Nha Dahi hol"
     },
     {
       "id": "th-612",
@@ -6376,7 +6482,9 @@
       "a": "palun",
       "b": "si",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=GAzCef2Sl4Q",
+      "youtubeTitle": "WC 2026 Gr H3 Cabo Verde Palun sco vs Ả Rập Xê Út Si ger"
     },
     {
       "id": "th-613",
@@ -6386,7 +6494,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=vXVzdjc6pU8",
+      "youtubeTitle": "WC 2026 Gr H3 Tây Ban Nha Dahi hol vs Uruguay Son arg"
     },
     {
       "id": "th-614",
@@ -6396,7 +6506,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=uZXKBH2y3Ns",
+      "youtubeTitle": "WC 2026 Gr I1 Pháp Mido fra vs Sénégal Quoc eng"
     },
     {
       "id": "th-615",
@@ -6406,7 +6518,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=v0y6CqCMamA",
+      "youtubeTitle": "WC 2026 Gr I1 Iraq Bomit ger vs Na Uy Thanh sov"
     },
     {
       "id": "th-616",
@@ -6416,7 +6530,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=AP8Y2-Bwzlk",
+      "youtubeTitle": "WC 2026 Gr I2 Sénégal Quoc jap vs Na Uy Thanh sov"
     },
     {
       "id": "th-617",
@@ -6426,7 +6542,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=kVP4MoV3hlc",
+      "youtubeTitle": "WC 2026 Gr I2 Pháp Mido fra vs Iraq Bomit ger"
     },
     {
       "id": "th-618",
@@ -6436,7 +6554,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=MBR2W9LaPoQ",
+      "youtubeTitle": "WC 2026 Gr I3 Sénégal Quoc jap vs Iraq Bomit ger"
     },
     {
       "id": "th-619",
@@ -6446,7 +6566,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=f_68DRWsAaY",
+      "youtubeTitle": "WC 2026 Gr I3 Na Uy Thanh sov vs Pháp Mido fra"
     },
     {
       "id": "th-620",
@@ -6456,7 +6578,9 @@
       "a": "son",
       "b": "si",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wIttph-EMZU",
+      "youtubeTitle": "WC 2026 Gr J1 Argentina Son arg vs Algérie Si ger"
     },
     {
       "id": "th-621",
@@ -6466,7 +6590,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gqTHHeXcuuM",
+      "youtubeTitle": "WC 2026 Gr J1 Áo Bomit sov vs Jordan Thanh sco"
     },
     {
       "id": "th-622",
@@ -6476,7 +6602,9 @@
       "a": "son",
       "b": "bomit",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=M3URzyFyxyc",
+      "youtubeTitle": "WC 2026 Gr J2 Argentina Son arg vs Áo Bomit sov"
     },
     {
       "id": "th-623",
@@ -6486,7 +6614,9 @@
       "a": "thanh",
       "b": "si",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wNox3xjYmoI",
+      "youtubeTitle": "WC 2026 Gr J2 Jordan Thanh sov vs Algérie Si ger"
     },
     {
       "id": "th-624",
@@ -6496,7 +6626,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=MJXSNnqhJuo",
+      "youtubeTitle": "WC 2026 Gr J3 Jordan Thanh sov vs Argentina Son arg"
     },
     {
       "id": "th-625",
@@ -6506,7 +6638,9 @@
       "a": "si",
       "b": "bomit",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=bHH9Bc8QLE0",
+      "youtubeTitle": "WC 2026 Gr J3 Algérie Si ger vs Áo Bomit sov"
     },
     {
       "id": "th-626",
@@ -6516,7 +6650,9 @@
       "a": "bomit",
       "b": "gau",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=CUKjkCIKjZU",
+      "youtubeTitle": "WC 2026 Gr K1 Uzbekistan Bomit ita vs Colombia Gau col"
     },
     {
       "id": "th-627",
@@ -6526,7 +6662,9 @@
       "a": "mido",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=KVIjMZIG8hs",
+      "youtubeTitle": "WC 2026 Gr K1 Bồ Đào Nha Mido sov vs CHDC Congo Son ita"
     },
     {
       "id": "th-628",
@@ -6556,7 +6694,9 @@
       "a": "gau",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=8d97ws6M10c",
+      "youtubeTitle": "WC 2026 Gr K3 Colombia Gau col vs Bồ Đào Nha Mido sov"
     },
     {
       "id": "th-631",
@@ -6566,7 +6706,9 @@
       "a": "son",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=bBfbNX4GIu8",
+      "youtubeTitle": "WC 2026 Gr K3 CHDC Congo Son sov vs Uzbekistan Bomit ita"
     },
     {
       "id": "th-632",
@@ -6576,7 +6718,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=jxtHO3I9HO8",
+      "youtubeTitle": "WC 2026 Gr L1 Croatia Quoc ita vs Anh Dahi eng"
     },
     {
       "id": "th-633",
@@ -6586,7 +6730,9 @@
       "a": "gau",
       "b": "si",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=VmT88ZDpGm8",
+      "youtubeTitle": "WC 2026 Gr L1 Ghana Gau bra vs Panama Si sov"
     },
     {
       "id": "th-634",
@@ -6596,7 +6742,9 @@
       "a": "si",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=7WNGTVWOupY",
+      "youtubeTitle": "WC 2026 Gr L2 Panama Si sov vs Croatia Quoc ita"
     },
     {
       "id": "th-635",
@@ -6606,7 +6754,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=RAEkCsEXro8",
+      "youtubeTitle": "WC 2026 Gr L2 Anh Dahi eng vs Ghana Gau bra"
     },
     {
       "id": "th-636",
@@ -6616,7 +6766,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=lQKY6qFDguM",
+      "youtubeTitle": "WC 2026 Gr L3 Croatia Quoc ita vs Ghana Gau bra"
     },
     {
       "id": "th-637",
@@ -6626,7 +6778,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=6E5gvHNAQcQ",
+      "youtubeTitle": "WC 2026 Gr L3 Panamá Si sov vs Anh Dahi eng"
     },
     {
       "id": "th-638",
@@ -6636,7 +6790,26 @@
       "a": "bomit",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=H08LiI4LylQ",
+      "youtubeTitle": "WC 2026 R 32 1 Đức Bomit ger vs Úc Gau col 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 1 Đức Bomit ger vs Úc Gau col Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=sCVcjiIqOvk",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 32 1 Đức Bomit ger vs Úc Gau col Bàn thắng vàng 1",
+          "youtube": "https://www.youtube.com/watch?v=2nqtxlWFj0M",
+          "label": "Bàn thắng vàng 1"
+        },
+        {
+          "title": "WC 2026 R 32 1 Đức Bomit ger vs Úc Gau col Bàn thắng vàng 2",
+          "youtube": "https://www.youtube.com/watch?v=9q44FUwaATM",
+          "label": "Bàn thắng vàng 2"
+        }
+      ]
     },
     {
       "id": "th-639",
@@ -6646,7 +6819,21 @@
       "a": "mido",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=JFDoEQWaxyc",
+      "youtubeTitle": "WC 2026 R 32 2 Pháp Mido fra vs Tunisia Son sov 90 phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 2 Pháp Mido fra vs Tunisia Son sov Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=CXa8AYsF9ZA",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 32 2 Pháp Mido fra vs Tunisia Son sov Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=G5Cd1A8K34U",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-640",
@@ -6656,7 +6843,9 @@
       "a": "si",
       "b": "palun",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yGKVxo8AxtE",
+      "youtubeTitle": "WC 2026 R 32 3 Nam Phi Si bra vs Bosnia và Hercegovina Palun ita"
     },
     {
       "id": "th-641",
@@ -6666,7 +6855,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=MvSPrQJo5oQ",
+      "youtubeTitle": "WC 2026 R 32 4 Nhật Bản Dahi sco vs Ma rốc Son uru"
     },
     {
       "id": "th-642",
@@ -6676,7 +6867,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Kbp7OZBNyoE",
+      "youtubeTitle": "WC 2026 R 32 5 Bồ Đào Nha Mido hol vs Anh Dahi eng"
     },
     {
       "id": "th-643",
@@ -6686,7 +6879,16 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=QoIKwtY4SlA",
+      "youtubeTitle": "WC 2026 R 32 6 Spain Dahi hol vs Argentina Son arg 90 phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 6 Spain Dahi hol vs Argentina Son arg Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=mti-Z8cTzp8",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-644",
@@ -6696,7 +6898,21 @@
       "a": "mido",
       "b": "son",
       "x": 3,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=if9llVDsR1Y",
+      "youtubeTitle": "WC 2026 R 32 7 Thổ Nhĩ Kỳ Mido sov vs Thụy Sĩ Son eng 90 phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 7 Thổ Nhĩ Kỳ Mido sov vs Thụy Sĩ Son eng Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=-bxb_Ie7Tcs",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 32 7 Thổ Nhĩ Kỳ Mido sov vs Thụy Sĩ Son eng Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=UpD8odmVzjQ",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-645",
@@ -6706,7 +6922,9 @@
       "a": "quoc",
       "b": "palun",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=xwwo-yoq-2M",
+      "youtubeTitle": "WC 2026 R 32 8 Bỉ Quoc sov vs  Hàn Quốc Palun pol"
     },
     {
       "id": "th-646",
@@ -6716,7 +6934,16 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=MpmFo_0Nx9g",
+      "youtubeTitle": "WC 2026 R 32 9 Scotland Quoc sco vs Thụy Điển Gau col 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 9 Scotland Quoc sco vs Thụy Điển Gau col Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=JRLi81zoibE",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-647",
@@ -6726,7 +6953,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=fxS1z07tIZk",
+      "youtubeTitle": "WC 2026 R 32 10 Bờ Biển Ngà Gau hol vs Senegal Quoc eng"
     },
     {
       "id": "th-648",
@@ -6736,7 +6965,16 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=85Lka2JMyGg",
+      "youtubeTitle": "WC 2026 R 32 11 Mexico Mido ger vs Brazil Dahi bra 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 11 Mexico Mido ger vs Brazil Dahi bra Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=4ah4z2VZVJM",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-649",
@@ -6746,7 +6984,21 @@
       "a": "gau",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=rJGF--k4EbE",
+      "youtubeTitle": "WC 2026 R 32 12 Ghana Gau col vs Uzebekistan Bomit ita 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 12 Ghana Gau col vs Uzebekistan Bomit ita Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=BnhqYLAaKzM",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 32 12 Ghana Gau col vs Uzebekistan Bomit ita Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=vcq_Q0bk3ws",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-650",
@@ -6756,7 +7008,16 @@
       "a": "bomit",
       "b": "palun",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=iVsGeX5bvdY",
+      "youtubeTitle": "WC 2026 R 32 13 Áo Bomit sov vs Cape Verde Palun sco 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 32 13 Áo Bomit sov vs Cape Verde Palun sco Hiệp  phụ",
+          "youtube": "https://www.youtube.com/watch?v=Ut-56ibUPf0",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-651",
@@ -6766,7 +7027,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=LyFme3sZl6Q",
+      "youtubeTitle": "WC 2026 R 32 14 Paraguay Quoc spa vs Iran Bomit eng"
     },
     {
       "id": "th-652",
@@ -6776,7 +7039,9 @@
       "a": "thanh",
       "b": "si",
       "x": 0,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=MbcOv8FA5-c",
+      "youtubeTitle": "WC 2026 R 32 15 Canada Thanh sov vs Algeria Si ger"
     },
     {
       "id": "th-653",
@@ -6786,7 +7051,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=C0lNgmNfgvw",
+      "youtubeTitle": "WC 2026 R 32 16 Colombia Gau col vs Ecuador Thanh ita"
     },
     {
       "id": "th-654",
@@ -6796,7 +7063,21 @@
       "a": "gau",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=QxqaaHhZ8HY",
+      "youtubeTitle": "WC 2026 R 16 1 Úc Gau col vs Pháp Mido fra 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 16 1 Úc Gau col vs Pháp Mido fra Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=5Hwqciu_3cc",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 16 1 Úc Gau col vs Pháp Mido fra Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=NbZEVJ5zjAo",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-655",
@@ -6806,7 +7087,9 @@
       "a": "si",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=1foeguYTtvc",
+      "youtubeTitle": "WC 2026 R 16 2 Nam Phi Si bra vs Nhật Bản Dahi sco"
     },
     {
       "id": "th-656",
@@ -6816,7 +7099,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=m31NFZogLxc",
+      "youtubeTitle": "WC 2026 R 16 3 Bồ Đào Nha Mido uru vs Spain Dahi hol"
     },
     {
       "id": "th-657",
@@ -6826,7 +7111,9 @@
       "a": "son",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=menQN_7BcjU",
+      "youtubeTitle": "WC 2026 R 16 4 Thụy Sĩ Son uru vs Bỉ Quoc sov"
     },
     {
       "id": "th-658",
@@ -6836,7 +7123,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=TiGQ-Sg7v_E",
+      "youtubeTitle": "WC 2026 R 16 5 Scotland Quoc ita vs Bờ Biển Ngà Gau hol"
     },
     {
       "id": "th-659",
@@ -6846,7 +7135,21 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=XIP_mbjhDhg",
+      "youtubeTitle": "WC 2026 R 16 6 Brazil Dahi bra vs Ghana Gau hol 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 16 6 Brazil Dahi bra vs Ghana Gau hol Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=uGAU-guO-Mg",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 16 6 Brazil Dahi bra vs Ghana Gau hol Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=RNcYqGEfsNg",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-660",
@@ -6856,7 +7159,26 @@
       "a": "palun",
       "b": "quoc",
       "x": 4,
-      "y": 5
+      "y": 5,
+      "youtube": "https://www.youtube.com/watch?v=KmWBJ3SqJ3U",
+      "youtubeTitle": "WC 2026 R 16 7 Cape Verde Palun  sco vs Paraguay Quoc spa Hiệp 1",
+      "extraVideos": [
+        {
+          "title": "WC 2026 R 16 7 Cape Verde Palun  sco vs Paraguay Quoc spa Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=KYmuSQiMtVw",
+          "label": "Hiệp 2"
+        },
+        {
+          "title": "WC 2026 R 16 7 Cape Verde Palun  sco vs Paraguay Quoc spa Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=m-Zucg4wpsg",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 R 16 7 Cape Verde Palun  ita vs Paraguay Quoc spa Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=Cn71pnownlw",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-661",
@@ -6866,7 +7188,9 @@
       "a": "si",
       "b": "gau",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=8_-mD-NkzOI",
+      "youtubeTitle": "WC 2026 R 16 8 Algeria Si ger vs Colombia Gau col"
     },
     {
       "id": "th-662",
@@ -6876,7 +7200,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=QGZv5_pBuRE",
+      "youtubeTitle": "WC 2026 QF1 Pháp Mido fra  Nhật Bản Dahi ita"
     },
     {
       "id": "th-663",
@@ -6886,7 +7212,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=gOt2wkk05MA",
+      "youtubeTitle": "WC 2026 QF2 Spain Dahi hol vs Bỉ Quoc eng"
     },
     {
       "id": "th-664",
@@ -6896,7 +7224,26 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=fWbF4KCzLTE",
+      "youtubeTitle": "WC 2026 QF3 Scotland Quoc sco vs Ghana Gau col 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 QF3 Scotland Quoc sco  Ghana Gau col Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=2GEy1pLzKt8",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "WC 2026 QF3 Scotland Quoc sco  Ghana Gau col Bàn thắng vàng 1",
+          "youtube": "https://www.youtube.com/watch?v=gnNyavsm_BM",
+          "label": "Bàn thắng vàng 1"
+        },
+        {
+          "title": "WC 2026 QF3 Scotland Quoc sco  Ghana Gau col Bàn thắng vàng 2",
+          "youtube": "https://www.youtube.com/watch?v=qOQmkST7Df8",
+          "label": "Bàn thắng vàng 2"
+        }
+      ]
     },
     {
       "id": "th-665",
@@ -6906,7 +7253,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=pzUU0SjDxrw",
+      "youtubeTitle": "WC 2026 QF4 Paraguay Quoc spa  Colombia Gau col"
     },
     {
       "id": "th-666",
@@ -6916,7 +7265,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Xp1SCIgLGfY",
+      "youtubeTitle": "WC 2026 SF1 Nhật Bản Gau đội phụ ita vs Spain Dahi đội chính hol"
     },
     {
       "id": "th-667",
@@ -6926,7 +7277,9 @@
       "a": "gau",
       "b": "palun",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=red96Bgnbuc",
+      "youtubeTitle": "WC 2026 SF2 Offline Ghana Gau đội chính col vs Colombia Palun đội phụ sco"
     },
     {
       "id": "th-668",
@@ -6936,7 +7289,16 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=UiIZO4NysC0",
+      "youtubeTitle": "WC 2026 3Rd Spain Dahi đội chính hol vs Colombia Gau đội phụ col 90 Phút",
+      "extraVideos": [
+        {
+          "title": "WC 2026 3Rd Spain Dahi đội chính hol vs Colombia Gau đội phụ col Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=V0jgv85QJwk",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-669",
@@ -6946,7 +7308,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=br8manVbDo4",
+      "youtubeTitle": "WC 2026 Final Nhật Bản Dahi đội phụ ita vs Ghana Gau đội chính bra"
     },
     {
       "id": "th-670",
@@ -6956,7 +7320,9 @@
       "a": "bomit",
       "b": "son",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=LOjMkq0T5vk",
+      "youtubeTitle": "Union Cup 2026 GrB Match 2  Thể Công Bomit Sov vs Khánh Hòa Son Arg"
     },
     {
       "id": "th-671",
@@ -6966,7 +7332,9 @@
       "a": "son",
       "b": "gau",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=Pq5NI6d7EhE",
+      "youtubeTitle": "Union Cup 2026 GrB Match 3  Khánh Hòa Son Arg vs SLNA Gau Col"
     },
     {
       "id": "th-672",
@@ -6976,7 +7344,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=v3CD02J1JTI",
+      "youtubeTitle": "Union Cup 2026 GrB Match 3  Thể Công Bomit Sov vs CAHN Mido Kor"
     },
     {
       "id": "th-673",
@@ -6986,7 +7356,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=pvMPaHFZn-E",
+      "youtubeTitle": "Union Cup 2026 GrB Match 1  SLNA Gau Col vs Thể Công Bomit Sov"
     },
     {
       "id": "th-674",
@@ -6996,7 +7368,9 @@
       "a": "mido",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=WkAHy5PKYsw",
+      "youtubeTitle": "Union Cup 2026 GrB Match 2  CAHN Mido Kor vs SLNA Gau Col"
     },
     {
       "id": "th-675",
@@ -7006,7 +7380,9 @@
       "a": "son",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ezRMPqDvJQc",
+      "youtubeTitle": "Union Cup 2026 GrB Match 1  Khánh Hòa Son Arg vs CAHN Mido Kor"
     },
     {
       "id": "th-820",
@@ -7016,7 +7392,9 @@
       "a": "mido",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=KQZBSavSMD4",
+      "youtubeTitle": "Union Cup 2026 GrA Match 1  Hà Nội T&T Mido Pol vs Nam Định Gau Jap"
     },
     {
       "id": "th-821",
@@ -7026,7 +7404,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=l9tb4UvT_XY",
+      "youtubeTitle": "Union Cup 2026 GrA Match 2  Nam Định Gau Jap vs HAGL Son Bra"
     },
     {
       "id": "th-822",
@@ -7036,7 +7416,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=6y6fu-EMpDA",
+      "youtubeTitle": "Union Cup 2026 GrA Match 2  Hà Nội T&T Mido Pol vs Bà Rịa Vũng Tàu Bomit Ita"
     },
     {
       "id": "th-823",
@@ -7046,7 +7428,9 @@
       "a": "son",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=9SoJkEBpF3I",
+      "youtubeTitle": "Union Cup 2026 GrA Match 3  HAGL Son Bra vs Hà Nội T&T Mido Pol"
     },
     {
       "id": "th-824",
@@ -7056,7 +7440,9 @@
       "a": "bomit",
       "b": "son",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=dwdJHJiVWUU",
+      "youtubeTitle": "Union Cup 2026 GrA Match 1  Bà Rịa Vũng Tàu Bomit Ita vs HAGL Son Bra"
     },
     {
       "id": "th-825",
@@ -7066,7 +7452,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=v4gpzE8hZCE",
+      "youtubeTitle": "Union Cup 2026 GrA Match 3  Nam Định Gau Jap VS Bà Rịa Vũng Tàu Bomit Ita"
     },
     {
       "id": "th-676",
@@ -7076,7 +7464,9 @@
       "a": "gau",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=0B1z2QcDMS4",
+      "youtubeTitle": "Union Cup 2026 SF2 Khánh Hòa Son Arg vs Nam Định Gau Jap"
     },
     {
       "id": "th-677",
@@ -7086,7 +7476,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=fp8b_Tc0Vq8",
+      "youtubeTitle": "Union Cup 2026 SF1 Hà Nội T&T Mido Pol vs CAHN Bomit Sov (đội phụ)"
     },
     {
       "id": "th-678",
@@ -7096,7 +7488,9 @@
       "a": "gau",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=7Bp0lpsHMaw",
+      "youtubeTitle": "Union Cup 2026 Final Hà Nội T&T Mido Pol vs Nam Định Gau Jap"
     },
     {
       "id": "th-679",
