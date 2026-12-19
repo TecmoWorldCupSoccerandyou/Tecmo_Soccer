@@ -6,8 +6,7 @@ M.sort(byDate);
 for (const a of [A, V, db.history]) a.sort((x, y) => byDate(y, x));
 const done = M.filter((m) => m.x != null),
   upcoming = M.filter((m) => m.x == null);
-const all = rows(db, done),
-  elo = [...all].sort((a, b) => b.elo - a.elo);
+const all = rows(db, done);
 const [page, id] = location.pathname
   .slice(new URL(document.baseURI).pathname.length)
   .split("/");
@@ -65,7 +64,7 @@ const nav = {
   "thong-ke": "Thống kê",
   "khoanh-khac-an-tuong": "Khoảnh khắc ấn tượng",
   "tecmo-va-khoa-hoc": "Tecmo và khoa học",
-  "goc-hai-huoc-va-an-tuong": "Góc hài hước và ấn tượng",
+  "goc-hai-huoc-va-an-tuong": "Góc Hài hước hước",
   video: "Video",
   "lich-su": "Biên niên sử",
   "gioi-thieu": "Giới thiệu",
@@ -189,18 +188,6 @@ const standings = (ps) =>
       p.form.slice(-5).join(" "),
     ]),
   );
-const eloTable = (ps) =>
-  ps.length
-    ? table(
-        ["#", "Game thủ", "Elo", "Đỉnh Elo"],
-        ps.map((p, i) => [
-          i + 1,
-          link(p.id),
-          p.elo.toFixed(1),
-          p.peak.toFixed(1),
-        ]),
-      )
-    : empty("trận đấu để tính Elo");
 const score = (m) =>
   `${link(m.a)} <b>${m.x == null ? "–" : m.x + " : " + m.y}</b> ${link(m.b)}`;
 const matches = (ms) =>
@@ -254,8 +241,8 @@ const champions = (es) =>
 function home() {
   const live = [...E].reverse().find((e) => e.type==="Tecmo League" && !e.champion && done.some((m) => m.event === e.id));
   return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
- <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "khoanh-khac-an-tuong/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
- <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${section("Bảng xếp hạng Elo", eloTable(elo.slice(0, 10)), "thong-ke/")}${
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.slice(0, 2)), "tin-tuc/")}${section("Bài viết gần đây", cards(A.slice(2, 6)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${
    live
      ? section(
          eventLink(live.id),
@@ -328,11 +315,8 @@ function bars(data) {
     )
     .join("");
 }
-function chart(ps, radar = false) {
+function chart(ps) {
   if (!ps.length) return empty("dữ liệu biểu đồ");
-  const values = ps.flatMap((p) => p.line.map((a) => a[1])),
-    low = Math.min(db.elo, ...values) - 5,
-    high = Math.max(db.elo, ...values) + 5;
   const axes = [
     "Thắng",
     "Bất bại",
@@ -340,7 +324,6 @@ function chart(ps, radar = false) {
     "Giữ sạch lưới",
     "Hiệu số dương",
   ];
-  const idx = new Map(done.map((m, i) => [m.id, i + 1]));
   const xy = (j, v) => [
     300 + 175 * v * Math.sin(j * Math.PI * 0.4),
     200 - 140 * v * Math.cos(j * Math.PI * 0.4),
@@ -348,8 +331,7 @@ function chart(ps, radar = false) {
   const legend = ps
     .map((p, i) => `<b style="color:${colors[i % 9]}">● ${esc(p.name)}</b>`)
     .join(" &nbsp; ");
-  const grid = radar
-    ? [0.25, 0.5, 0.75, 1]
+  const grid = [0.25, 0.5, 0.75, 1]
         .map(
           (v) =>
             `<polygon fill="none" stroke="#cdd9e7" points="${axes.map((_, i) => xy(i, v)).join(" ")}"/>`,
@@ -360,20 +342,13 @@ function chart(ps, radar = false) {
           (t, i) =>
             `<text x="${xy(i, 1.31)[0]}" y="${xy(i, 1.31)[1] + 5}" text-anchor="middle">${t}</text>`,
         )
-        .join("")
-    : [0, 0.5, 1]
-        .map(
-          (t) =>
-            `<text x="0" y="${355 - 320 * t}">${Math.round(low + t * (high - low))}</text><path d="M52 ${350 - 320 * t}h535" stroke="#ccd7e6"/>`,
-        )
         .join("");
   return (
     legend +
     `<svg class="plot" viewBox="0 0 600 380">${grid}${ps
       .map((p, i) => {
         const color = colors[i % 9];
-        const points = radar
-          ? [p.w, p.w + p.d, p.g, p.shut, Math.max(0, p.gd)].map((v, j) => [
+        const points = [p.w, p.w + p.d, p.g, p.shut, Math.max(0, p.gd)].map((v, j) => [
               ...xy(
                 j,
                 v /
@@ -387,14 +362,8 @@ function chart(ps, radar = false) {
                   ),
               ),
               axes[j] + " " + v,
-            ])
-          : [["Ban đầu", db.elo], ...p.line].map(([d, e, m]) => [
-              52 + (530 * (idx.get(m) || 0)) / Math.max(1, done.length),
-              350 - (320 * (e - low)) / (high - low),
-              d + " · " + e.toFixed(1),
             ]);
-        const tag = radar ? "polygon" : "polyline";
-        return `<${tag} stroke="${color}" stroke-width="2" fill="${radar ? color + "22" : "none"}" points="${points.map(([x, y]) => [x, y]).join(" ")}"/>${points.map(([x, y, t]) => `<circle tabindex="0" cx="${x}" cy="${y}" r="4" fill="${color}" data-tip="${esc(p.name + " · " + t)}"><title>${esc(p.name + " · " + t)}</title></circle>`).join("")}`;
+        return `<polygon stroke="${color}" stroke-width="2" fill="${color}22" points="${points.map(([x, y]) => [x, y]).join(" ")}"/>${points.map(([x, y, t]) => `<circle tabindex="0" cx="${x}" cy="${y}" r="4" fill="${color}" data-tip="${esc(p.name + " · " + t)}"><title>${esc(p.name + " · " + t)}</title></circle>`).join("")}`;
       })
       .join("")}</svg><output>Chọn một điểm để xem chi tiết.</output>`
   );
@@ -446,11 +415,6 @@ function breakdown(ms) {
 }
 function statistics(ms, f) {
   const ps = rows(db, ms).filter((p) => p.n >= Number(f.min || 1));
-  const selected = elo.filter((p) =>
-    f.player
-      ? p.id === f.player
-      : !f.compare?.length || f.compare.includes(p.id),
-  );
   const periods = [
     ["Năm", (m) => m.date.slice(0, 4)],
     ["Tháng", (m) => m.date.length===4?m.date+" · chưa rõ tháng":m.date.slice(0,7)],
@@ -493,12 +457,6 @@ function statistics(ms, f) {
       ),
     ) +
     section("Kỷ lục", records(ms)) +
-    section(
-      "Elo toàn lịch sử",
-      `<p>Điểm đầu ${db.elo} · K = ${db.k}. Điểm mới = điểm cũ + K × (S − E). E = 1 / (1 + 10^((Elo đối thủ − Elo của bạn) / 400)). S bằng 1 khi thắng, 0,5 khi hòa và 0 khi thua. Trục ngang theo thứ tự trận toàn hệ thống.</p>` +
-        eloTable(elo) +
-        chart(selected),
-    ) +
     section(
       "Biến động theo thời gian",
       periods
@@ -584,7 +542,7 @@ function duel(ms, f) {
                 ),
               ]),
             ) +
-            chart([a, b], true) +
+            chart([a, b]) +
             records(ms)
         : empty("trận đối đầu trong phạm vi đã chọn"),
     ) +
@@ -613,7 +571,6 @@ function profile() {
           ],
           [ms.length, "Trận"],
           [E.filter((e) => [e.champion,e.otherChampion].includes(id)).length, "Vô địch"],
-          [p.n ? "#" + (elo.indexOf(p) + 1) : "—", "Hạng Elo"],
         ]) +
         (p.n
           ? standings([p]) +
@@ -621,7 +578,6 @@ function profile() {
           : "") +
         `<a class="btn" href="doi-dau/?a=${id}&b=${P.find((a) => a.id !== id)?.id}">Tra cứu đối đầu</a>`,
     ) +
-    section("Diễn biến Elo", p.n ? chart([p]) : empty()) +
     section(
       "Thành tích từng mùa",
       group(ms, (m) => m.event)
@@ -748,7 +704,7 @@ function filters() {
        '<label>Từ ngày<input type="date" name="from"></label><label>Đến ngày<input type="date" name="to"></label>'
      : ""
  }
- ${stats ? '<label>Số trận tối thiểu<input type="number" name="min" min="1" value="1"></label><details><summary>So sánh Elo</summary>' + P.map((p) => `<label><input type="checkbox" name="compare" value="${p.id}">${esc(p.name)}</label>`).join("") + "</details>" : ""}
+ ${stats ? '<label>Số trận tối thiểu<input type="number" name="min" min="1" value="1"></label>' : ""}
  <button type="reset">Đặt lại</button></form>`;
 }
 let limit = 12;
@@ -757,7 +713,6 @@ function render() {
     data = new FormData(form),
     f = Object.fromEntries(data);
   document.querySelectorAll("[data-topic]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.topic===f.category)));
-  f.compare = data.getAll("compare");
   let source = (news ? archive : vid ? V : done).filter((o) => {
     const i = tournament(o),
       e = find(E, i);
@@ -844,7 +799,7 @@ function content() {
   if (page === "game-thu")
     return id
       ? profile()
-      : people + section("Bảng xếp hạng Elo", eloTable(elo));
+      : people;
   if (page === "giai-dau")
     return id
       ? league()
@@ -882,7 +837,7 @@ function content() {
 }
 $("main").innerHTML = content();
 if (["doi-dau","thong-ke","game-thu","giai-dau"].includes(page) && done.some(m=>m.date.length===4))
- $("main").insertAdjacentHTML("afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Elo, phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
+ $("main").insertAdjacentHTML("afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
 if ($("#filters")) {
   const form = $("#filters");
   form.oninput = () => {
