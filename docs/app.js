@@ -71,7 +71,7 @@ const nav = {
 };
 const brand = `<a class="brand" href="./"><img width="48" src="assets/logo.svg" alt=""><span>TECMO <b>VIETNAM</b><small>${esc(db.name)}</small></span></a>`;
 $("header").innerHTML =
-  `<div class="wrap top">${brand}<form action="tim-kiem/" class="search"><input aria-label="Tìm kiếm" name="q" placeholder="Tìm game thủ, giải đấu, bài viết..." value="${esc(q.get("q"))}"><button aria-label="Tìm">${icon("search")}</button></form>${ext(db.facebook, "<b>f</b><span>Nhóm Facebook</span>", "fb")}${ext(db.youtube, "YouTube")}<button id="menu" aria-expanded="false" aria-label="Menu">${icon("menu")}</button></div><nav><div class="wrap">${Object.entries(
+  `<div class="wrap top">${brand}<form action="tim-kiem/" class="search"><input aria-label="Tìm kiếm" name="q" placeholder="Tìm game thủ, giải đấu, bài viết..." value="${esc(q.get("q"))}"><button aria-label="Tìm">${icon("search")}</button></form>${!page ? `<div style="display:grid;gap:5px">${ext(db.facebook, "<b>f</b><span>Nhóm Facebook</span>", "fb")}${ext(db.youtube || "https://www.youtube.com/@Tecmo_WorldCup_Soccer_NES", '<b style="background:#c00;font:15px/27px Arial" aria-hidden="true">▶</b>Kênh YouTube', "fb")}</div>` : `${ext(db.facebook, "<b>f</b><span>Nhóm Facebook</span>", "fb")}${ext(db.youtube, "YouTube")}`}<button id="menu" aria-expanded="false" aria-label="Menu">${icon("menu")}</button></div><nav><div class="wrap">${Object.entries(
     nav,
   )
     .map(
