@@ -204,7 +204,7 @@ const matches = (ms) =>
           eventLink(m.event),
           esc(m.round),
           score(m),
-          [m.teamA, m.teamB]
+          m.youtubeTitle ? esc(m.youtubeTitle) : [m.teamA, m.teamB]
             .filter(Boolean)
             .map((t) => esc(find(db.teams, t).name))
             .join(" – "),
