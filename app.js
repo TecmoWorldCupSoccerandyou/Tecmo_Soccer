@@ -484,6 +484,7 @@ function breakdown(ms, player) {
   );
 }
 function statistics(ms, f) {
+  const filteredCompetitions = [f.event, f.year, f.month, f.from, f.to, f.type, f.season, f.round].some(Boolean);
   const results = rows(db, ms);
   const ps = results.filter((p) => p.n >= Number(f.min || 1));
   const periods = [
@@ -529,7 +530,7 @@ function statistics(ms, f) {
           p.avg,
           p.def,
           p.gd,
-          p.cups,
+          filteredCompetitions ? p.cups : profileHonours(find(P, p.id))[0].events.length,
         ]),
       ),
     ) +
