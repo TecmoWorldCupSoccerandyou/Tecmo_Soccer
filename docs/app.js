@@ -233,13 +233,34 @@ const videos = (vs) => vs.map(video).join("") || empty("video");
 const related = (o, i) =>
   o.players?.includes(i) || (o.match && has(find(M, o.match), i));
 const tournament = (o) => o.event || find(M, o.match).event;
+function chronicleSeason(name) {
+  return name.replace(/\s*(?:\((?:Miền núi|Núi rừng|Đồng bằng)\)| (?:núi|đồng))$/iu, "").trim();
+}
+
 function latestChronicleEvents(events) {
-  const periods = new Map();
+  const seasons = [];
   for (const event of events) {
-    if (!periods.has(event.period)) periods.set(event.period, []);
-    periods.get(event.period).push(event);
+    const last = seasons.at(-1);
+    if (last && chronicleSeason(last[0].name) === chronicleSeason(event.name) && last[0].period === event.period) last.push(event);
+    else seasons.push([event]);
   }
-  return [...periods.values()].reverse().flat();
+  return seasons.reverse().flat();
+}
+
+const chronicleGroups = [...db.chronicle].reverse().map(group => ({
+  ...group,
+  title: group.title.replace(/(15|30|45)p?\/hiệp/, "$1 phút/hiệp"),
+  events: latestChronicleEvents(group.events),
+}));
+
+function recentChampions() {
+  return chronicleGroups.flatMap(group => group.events).filter(e => e.champion).slice(0, 5).map(e => {
+    const season = chronicleSeason(e.name);
+    const tournament = E.find(t => t.name === season || t.name === season + " " + t.season);
+    const player = P.find(p => [p.name, ...(p.aliases || [])].some(n => norm(n) === norm(e.champion)));
+    const label = tournament ? `<a href="giai-dau/${tournament.id}/">${esc(e.name)}</a>` : esc(e.name);
+    return `<p>🏆 ${label} · ${player ? link(player.id) : esc(e.champion)}</p>`;
+  }).join("");
 }
 
 const champions = (es) =>
@@ -264,7 +285,7 @@ function home() {
          ),
        )
      : ""
- }${section("Nhà vô địch", champions([...E].sort(byDateSafe).reverse().filter(e=>e.champion).slice(0,5)) || empty("nhà vô địch"))}${section("Kỷ lục Tecmo", records(done))}</div></div>`;
+ }${section("Nhà vô địch", recentChampions() || empty("nhà vô địch"))}${section("Kỷ lục Tecmo", records(done))}</div></div>`;
 }
 const byDateSafe = (a, b) => (a.date || "").localeCompare(b.date || "");
 function records(ms) {
@@ -859,9 +880,9 @@ function content() {
       section("Video", videos(filtered(V)))
     );
   if (page === "lich-su")
-    return "<h1>Biên niên sử các nhà vô địch</h1>" + [...db.chronicle].reverse().map(group =>
+    return "<h1>Biên niên sử các nhà vô địch</h1>" + chronicleGroups.map(group =>
       section(group.title, (group.intro ? `<p>${esc(group.intro)}</p>` : "") +
-        latestChronicleEvents(group.events).map(e => {
+        group.events.map(e => {
           const podium = [["Vô địch", e.champion], ["Á quân", e.runner], ["Hạng ba", e.third]]
             .map(([rank, player]) => `<li>${rank}: ${player ? esc(player) : "Chưa ghi nhận"}</li>`).join("");
           return `<article class="timeline"><b>${esc(e.period)}</b><h3>${esc(e.name)}</h3>
