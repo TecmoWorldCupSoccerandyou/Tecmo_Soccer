@@ -261,11 +261,11 @@ function tournamentHonours() {
     return player ? link(player.id) : esc(value);
   };
   const tables = chronicleGroups.map(group =>
-    `<h3>${esc(group.title)}</h3><div class="scroll"><table><thead><tr><th>Thời gian</th><th>Giải đấu</th><th>Hạng 1</th><th>Hạng 2</th><th>Hạng 3</th></tr></thead><tbody>${group.events.map(e =>
-      `<tr><td>${esc(e.period)}</td><th scope="row">${esc(e.name)}</th><td>${rank(e.champion)}</td><td>${rank(e.runner)}</td><td>${rank(e.third)}</td></tr>`
+    `<h3>${esc(group.title)}</h3><div class="scroll"><table><thead><tr><th>Thời gian</th><th>Giải đấu</th><th>Thể thức giải đấu</th><th>Hạng 1</th><th>Hạng 2</th><th>Hạng 3</th></tr></thead><tbody>${group.events.map(e =>
+      `<tr><td>${esc(e.period)}</td><th scope="row">${esc(e.name)}</th><td>${esc(e.format || "—")}</td><td>${rank(e.champion)}</td><td>${rank(e.runner)}</td><td>${rank(e.third)}</td></tr>`
     ).join("")}</tbody></table></div>`
   ).join("");
-  return section("Bảng vàng xếp hạng các game thủ", tables + "<p>— Chưa ghi nhận thứ hạng trong Biên niên sử.</p>");
+  return `<section id="bang-vang"><div class="heading"><h2>Bảng vàng xếp hạng các game thủ</h2></div>${tables}<p>— Chưa ghi nhận thứ hạng trong Biên niên sử.</p></section>`;
 }
 
 function recentChampions() {
@@ -914,7 +914,7 @@ function content() {
 }
 $("main").innerHTML = content();
 if (["doi-dau","thong-ke","game-thu","giai-dau"].includes(page) && done.some(m=>m.date.length===4))
- $("main").insertAdjacentHTML("afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
+ ($("#bang-vang") || $("main")).insertAdjacentHTML($("#bang-vang") ? "afterend" : "afterbegin",'<p class="note">Nguồn tổng hợp 15/12/2026 không ghi ngày từng trận. Phong độ và chuỗi trận tạm tính theo thứ tự trong bảng. Dùng bộ lọc năm để xem các trận này. Lọc theo ngày chỉ lấy trận có ngày cụ thể.</p>');
 if ($("#filters")) {
   const form = $("#filters");
   form.oninput = () => {

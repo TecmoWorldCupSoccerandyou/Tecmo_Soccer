@@ -134,6 +134,25 @@ def postkey(url):
     )
 
 
+def honours_table(data):
+    esc = html.escape
+    groups = []
+    for group in reversed(data.get("chronicle", [])):
+        seasons = []
+        for event in group["events"]:
+            season = re.sub(r"\s*(?:\((?:Miền núi|Núi rừng|Đồng bằng)\)| (?:núi|đồng))$", "", event["name"], flags=re.I)
+            key = (season, event["period"])
+            if not seasons or seasons[-1][0] != key:
+                seasons.append((key, []))
+            cells = "".join("<td>" + esc(event.get(k) or "—") + "</td>" for k in ("format", "champion", "runner", "third"))
+            seasons[-1][1].append(f'<tr><td>{esc(event["period"])}</td><th scope="row">{esc(event["name"])}</th>{cells}</tr>')
+        title = re.sub(r"(15|30|45)p?/hiệp", r"\1 phút/hiệp", group["title"])
+        rows = "".join(row for _, season in reversed(seasons) for row in season)
+        columns = "".join(f'<th scope="col">{name}</th>' for name in ("Thời gian", "Giải đấu", "Thể thức giải đấu", "Hạng 1", "Hạng 2", "Hạng 3"))
+        groups.append(f'<h3>{esc(title)}</h3><div class="scroll"><table><thead><tr>{columns}</tr></thead><tbody>{rows}</tbody></table></div>')
+    return '<section id="bang-vang"><div class="heading"><h2>Bảng vàng xếp hạng các game thủ</h2></div>' + "".join(groups) + '<p>— Chưa ghi nhận thứ hạng trong Biên niên sử.</p></section>'
+
+
 def build(d=None, out=Path("docs")):
     d = d or json.load(open("data/site.json", encoding="utf8"))
     validate(d)
@@ -149,6 +168,9 @@ def build(d=None, out=Path("docs")):
 
     def page(path, title, desc="", image=""):
         script = "app.js?v=player-results-1" if path.startswith(("thong-ke/", "game-thu/")) else "app.js"
+        honours = honours_table(d) if path == "giai-dau/" else ""
+        if honours:
+            script = "app.js?v=bang-vang-2"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
@@ -166,7 +188,7 @@ def build(d=None, out=Path("docs")):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{esc(image if image.startswith('https:') else root+(image or 'assets/san-co.png'))}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
-<body><header></header><main><h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
+<body><header></header><main>{honours}<h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
         )
 
     for p, t in zip(
