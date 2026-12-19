@@ -627,6 +627,7 @@ function duel(ms, f) {
   );
 }
 function profile() {
+  const lastMatchIndex = new Map(done.map((match, index) => [match.event, index]));
   const o = find(P, id),
     ms = done.filter((m) => has(m, id)),
     p = find(all, id);
@@ -655,6 +656,7 @@ function profile() {
     section(
       "Thành tích từng mùa",
       group(ms, (m) => m.event)
+        .sort(([a], [b]) => lastMatchIndex.get(b) - lastMatchIndex.get(a))
         .map(
           ([i, a]) =>
             eventLink(i) + standings(rows(db, a).filter((p) => p.id === id)),
