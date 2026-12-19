@@ -7008,12 +7008,72 @@
       "y": 1
     },
     {
+      "id": "th-820",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "mido",
+      "b": "gau",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": "th-821",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "gau",
+      "b": "son",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": "th-822",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "mido",
+      "b": "bomit",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "id": "th-823",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "son",
+      "b": "mido",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "id": "th-824",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "bomit",
+      "b": "son",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "th-825",
+      "date": "2026",
+      "event": "union-cup-2026",
+      "round": "Vòng bảng Bảng A",
+      "a": "gau",
+      "b": "bomit",
+      "x": 3,
+      "y": 2
+    },
+    {
       "id": "th-676",
       "date": "2026",
       "event": "union-cup-2026",
       "round": "Bán kết",
       "a": "gau",
-      "b": "bomit",
+      "b": "son",
       "x": 1,
       "y": 0
     },
@@ -8446,6 +8506,26 @@
       "b": "si",
       "x": 3,
       "y": 1
+    },
+    {
+      "id": "th-826",
+      "date": "2026",
+      "event": "cup-quoc-gia-2-2026",
+      "round": "Bán kết lượt đi",
+      "a": "bomit",
+      "b": "mr-dahi",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "id": "th-827",
+      "date": "2026",
+      "event": "cup-quoc-gia-2-2026",
+      "round": "Bán kết lượt về",
+      "a": "bomit",
+      "b": "mr-dahi",
+      "x": 0,
+      "y": 0
     }
   ],
   "posts": [
@@ -17955,5 +18035,295 @@
     "Tecmo World Cup 2026": "wc-2026",
     "U23 Asian Cup 2026": "u23-asian-2026",
     "Union Cup 2026": "union-cup-2026"
-  }
+  },
+  "chronicle": [
+    {
+      "title": "Giải đấu định dạng 30p/hiệp",
+      "intro": "",
+      "events": [
+        {
+          "period": "Tháng 4/24",
+          "name": "Reunion Cup",
+          "format": "4 đội đá vòng tròn, 2 đội đứng đầu vào chung kết",
+          "champion": "Mido",
+          "runner": "Minh Phan",
+          "third": null,
+          "moment": "Đây chính là giải đấu đầu tiên của nhóm Tecmo Việt. Giải đấu không có nhiều game thủ tham gia nhưng đây có lẽ là giải đấu đầu tiên tại Việt Nam kết thúc một cách trọn vẹn. Viên gạch đầu tiên xây nên cả một con đường phát triển..."
+        }
+      ]
+    },
+    {
+      "title": "Giải đấu định dạng 45p/hiệp",
+      "intro": "",
+      "events": [
+        {
+          "period": "Tháng 5-6/24",
+          "name": "League 1.24",
+          "format": "Các đội đá vòng tròn 2 lượt tuần tự",
+          "champion": "Minh Phan",
+          "runner": "Gấu",
+          "third": "Mido",
+          "moment": "Giải đấu đầy sóng gió, nhưng vẫn về đích và mang lại nhiều thay đổi bản lề có tính chất tái cấu trúc hoạt động của nhóm"
+        }
+      ]
+    },
+    {
+      "title": "Giải đấu định dạng 15/hiệp",
+      "intro": "Các game thủ Tecmo đến từ khắp mọi miền đất nước với trình độ lủng củng, chuyên môn sở trường bất định, ông thì bán muối, cha thì bán hành, con thì bán độ nên sau các giải đấu định dạng 30p rồi 45p/hiệp có những kết quả quá cách biệt, nhóm đã thống nhất đưa ra thay đổi căn bản nhằm thu hẹp cách biệt trình độ giữa các game thủ, gia tăng sự hấp dẫn, kịch tính của từng trận đấu bằng cách áp dung quy định thống nhất phương án đá 15p/hiệp. Các giải đấu hướng tới việc xả xì trét cho các game thủ, vui vẻ, bảo tồn những ký ức tuổi thơ thay vi chọn kẻ thắng người thua. Và thế là...",
+      "events": [
+        {
+          "period": "Tháng 6-7/24",
+          "name": "Euro 2024",
+          "format": "Mô phỏng 100% Euro",
+          "champion": null,
+          "runner": "Quốc",
+          "third": null,
+          "moment": "Mr Huy Nguyễn được gọi đá trận chung kết vào đêm muộn. Anh chỉ kịp lùa bát cơm nguội rồi xỏ giày ra sân. Mỹ (đội phụ) bị dẫn 0-2 nhưng trong một trận chung kết kỳ lạ, HLV Huy Nguyễn đã dẫn dắt các chàng trai Mỹ tận dụng 3/3 cơ hội duy nhất để hạ ngược Quốc 3-2"
+        },
+        {
+          "period": "Tháng 6-7/24",
+          "name": "Copa America 2024",
+          "format": "Mô phỏng 100% Copa",
+          "champion": null,
+          "runner": "Quốc",
+          "third": null,
+          "moment": "1. HLV Quốc của tuyển Pháp bay vội từ Châu Mỹ xa xôi về đá chung kết Euro với Ukraine và nhận trận thua chung kết thứ 2 trong thời gian chỉ có vài ngày. Ngay sau đó anh lên ngôi vua về nhì do tay nhà báo Mido xỏ lá bầu chọn\n2. Nhà thần học Dahino đã bấm quẻ độn giáp đoán Ukriane là team vô địch ngay khi vòng 1/8 mới bắt đầu khởi tranh. Siêu phàm."
+        },
+        {
+          "period": "Tháng 8.24",
+          "name": "League 2.2024",
+          "format": "8 đội đá vòng tròn 1 lượt theo thể thức xé túi mù, đá tập trung 1 ngày sau đó BTC lên sóng từng vòng",
+          "champion": "Huy Nguyễn",
+          "runner": "Mido",
+          "third": "Quốc",
+          "moment": "1. Giải League đầu tiên được tổ chức theo hình thức đá mù, các game thủ tham gia thi đấu tập trung trong thời gian ngắn còn BTC sẽ lên sóng dần từng vòng đấu.\n2. Bomit với phong độ bán muối nhưng mới là người quyết định ngôi vô địch ở vòng cuối cùng của giải đấu. Mang niềm vui cho Mr Huy Nguyễn và đẩy ông nhà báo gặm nhấm nỗi thất vọng tột cùng"
+        },
+        {
+          "period": "Tháng 9.24",
+          "name": "Cúp Hỏa thần 2024",
+          "format": "8 Câu lạc bộ chia cặp đá từ tứ kết",
+          "champion": "Mido",
+          "runner": "Khoa Vũ",
+          "third": "Minh Phan",
+          "moment": "1. Trận chung kết đầu tiên của Nhóm Tecmo được tổ chức offline tại thành phố Cảng nắng gió những cũng đầy chất thơ.\n2. Lần đầu tiên các CLB nổi tiếng của thế giới và có cả Thể Công của Việt Nam tham gia Tecmo"
+        },
+        {
+          "period": "Tháng 9.24",
+          "name": "Cúp Thổ địa 2024",
+          "format": "4 CLB thua tứ kết cúp Hỏa sang tranh cúp Thủy",
+          "champion": "Quốc",
+          "runner": "Son",
+          "third": "Bomit",
+          "moment": "Giải đấu theo thể thức các game thủ trượt chân môn cứu hỏa sẽ cùng ra sân  tranh tài ở môn bơi lội"
+        },
+        {
+          "period": "Tháng 3-4/25",
+          "name": "League 1.2025",
+          "format": "8 đội đá vòng tròn 2 lượt",
+          "champion": "Huy Nguyễn",
+          "runner": "Mido",
+          "third": "Quốc",
+          "moment": "Mr Huy Nguyễn tiếp tục thể hiện sức mạnh vượt trội khi bỏ xa tay đua thứ nhì là Mido tới 5 điểm."
+        },
+        {
+          "period": "Tháng 4/25",
+          "name": "Tecmo Cup 2025",
+          "format": "8 Câu lạc bộ chia cặp đá từ tứ kết",
+          "champion": "Gấu",
+          "runner": "Dahino",
+          "third": null,
+          "moment": "Điểm nhấn của giải đấu là 2 trận chung kết căng thẳng giữa Gấu và Mr Dahi. Giải đấu kết thúc bằng một pha kéo bóng câu giờ đầy xảo thuật của Gấu khi lượt về kết thúc"
+        },
+        {
+          "period": "Tháng 4/25",
+          "name": "Tecma Cup 2025",
+          "format": "4 CLB thua tứ kết cúp Tecmo sang tranh cúp Tecma",
+          "champion": "Bomit",
+          "runner": "Mido",
+          "third": null,
+          "moment": "Bomit lên ngôi vô địch sau một trận chung kết vượt qua Mido. Đây là mộ trong các trận chung kết hấp dẫn, drame nhất trong lịch sử Tecmo"
+        },
+        {
+          "period": "Tháng 5/25",
+          "name": "League 2.2025",
+          "format": "8 đội đá vòng tròn 1 lượt. Game thủ nhóm rừng cầm đội chỉ số thấp hơn khi đá nhóm đồng bằng",
+          "champion": "Thanh",
+          "runner": "Quốc",
+          "third": "Dahino",
+          "moment": "Thanh đăng quang sau trận cầu cân não thắng Si 4-2, vừa đủ để vượt qua Quốc vì hơn số bàn thắng"
+        },
+        {
+          "period": "Tháng 5/25",
+          "name": "May Cup 2025",
+          "format": "Giải đấu có số game thủ tham gia đông nhất. 10 game thủ đá cúp nên có tới 2 trận sơ loại. Sau đó 8 đội chia cặp đá tứ kết. 4 đội thắng tranh Cúp May. 4 đội thua + 2 đội bị loại sơ loại chia bảng chọn tiếp 4 đội tranh Cúp May.o",
+          "champion": "Mido",
+          "runner": "Quốc",
+          "third": null,
+          "moment": "Các CLB của game thủ núi rừng chọn những đội lạ lẫm ra sân, toàn Scot, Colom, Nhật Bản được ra sân thường xuyên hơn bao giờ hết"
+        },
+        {
+          "period": "Tháng 5/25",
+          "name": "May.o Cup 2025",
+          "format": "Giải đấu có số game thủ tham gia đông nhất. 10 game thủ đá cúp nên có tới 2 trận sơ loại. Sau đó 8 đội chia cặp đá tứ kết. 4 đội thắng tranh Cúp May. 4 đội thua + 2 đội bị loại sơ loại chia bảng chọn tiếp 4 đội tranh Cúp May.o",
+          "champion": "Son",
+          "runner": "Palun",
+          "third": null,
+          "moment": "Các game thủ nhánh May.o trải nghiệm cảm giác thi đấu ngược thời gian, mỗi trận đấu với Palun kéo dài tới hàng thế kỷ, mỗi trận đấu là một hẳn một pha quay chậm kéo dài cả trận. Giải đấu ấn tượng tới mức BTC quyết định giải sau sẽ tặng cho Lun hẳn 6 sợi dây Lan và góp quỹ để anh nâng cấp đường truyền Anh tẹc lét"
+        },
+        {
+          "period": "Tháng 5/25",
+          "name": "Copa America Open 2025",
+          "format": "Giải đấu quy tụ toàn bộ các game thủ đồng bằng",
+          "champion": null,
+          "runner": "Si",
+          "third": "Son",
+          "moment": "Tay đua Bomit nổi lên là một hiện tượng của giải đấu khi đóng vai trò kép phụ nhưng thi đấu nổi trội, gây thù chuốc oán với tất cả các game thủ có đội chính tham gia giải"
+        },
+        {
+          "period": "Tháng 8-10/25",
+          "name": "League 3.2025 (Núi rừng)",
+          "format": "9 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm. Nhóm game thủ núi rừng và đồng bằng. Vẫn duy trì thể thức game thủ núi rừng chọn đội chỉ số thấp hơn khi gặp team đồng bằng",
+          "champion": "Dahi",
+          "runner": "Mido",
+          "third": "Quốc",
+          "moment": "Mr Dahi đã lên ngôi theo cách không thể ấn tượng hơn khi huy kết hợp kỹ năng phù thủ và kiến thức Tam Quốc vào trong thi đấu"
+        },
+        {
+          "period": "Tháng 8-10/25",
+          "name": "League 3.2025 (Đồng bằng)",
+          "format": "9 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm. Nhóm game thủ núi rừng và đồng bằng. Vẫn duy trì thể thức game thủ núi rừng chọn đội chỉ số thấp hơn khi gặp team đồng bằng",
+          "champion": "Bomit",
+          "runner": "Palun",
+          "third": "Thanh",
+          "moment": "Bomit đã chứng minh trong cuộc đời này chẳng có gì gọi là không thể. Anh đã lên ngôi ngay cả khi tưởng chừng cánh cửa đến thiên đường dường như đã khép lại"
+        },
+        {
+          "period": "Tháng 10/25",
+          "name": "Cúp Âu Mỹ 2025",
+          "format": "9 game thủ + 3 khách mời chia 3 bảng, chọn 8 đội vào tứ kết",
+          "champion": "Mido",
+          "runner": null,
+          "third": "Son",
+          "moment": "Xuân Son đã lần đầu tiên làm được điều mà có lẽ chẳng giải đấu Tecmo nào có được, đó là có tới 2 bàn thắng vào đúng thời điểm 00.00 trong một trận đấu"
+        },
+        {
+          "period": "Tháng 1/2026",
+          "name": "League 1.2026 (Núi rừng)",
+          "format": "9 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm đồng bằng miền núi",
+          "champion": "Quốc",
+          "runner": "Mido",
+          "third": "Huy Nguyễn",
+          "moment": "Quốc lên ngôi lần đầu sau một hành trình quá te tua. Anh đã vượt qua lời nguyền vua về nhì. Thanh có một trận hòa thế kỷ để quyết định cục diện của giải đấu vào còn nhiều điều khác nữa"
+        },
+        {
+          "period": "Tháng 1/2026",
+          "name": "League 1.2026 (Đồng bằng)",
+          "format": "9 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm đồng bằng miền núi",
+          "champion": "Gấu",
+          "runner": "Bomit",
+          "third": "Thanh",
+          "moment": "Việc xếp Gấu vào nhóm đồng bằng là một sai lầm lịch sử của BTC và điều đó không bao giờ lặp lại nữa"
+        },
+        {
+          "period": "Tháng 1/2026",
+          "name": "U23 Asian",
+          "format": "Mô phỏng 100% U23 Châu Á",
+          "champion": "Huy Nguyễn",
+          "runner": "Bomit",
+          "third": "Gấu",
+          "moment": "Mr Huy Nguyễn có một trận chung kết lấn lướt và hạ Bomit tới 5 bàn không gỡ"
+        },
+        {
+          "period": "Tháng 2/2026",
+          "name": "Cúp mùa xuân 2026",
+          "format": "8 game thủ chia 2 bảng đá trong 1 tối",
+          "champion": "Mido",
+          "runner": "Huy Nguyen",
+          "third": null,
+          "moment": "Lần đầu tiên một giải đấu được tổ chức gói gọn trong 1 buổi tối"
+        },
+        {
+          "period": "Tháng 2/2026",
+          "name": "Mini League 2026 núi",
+          "format": "6 game thủ đã League miền núi và đồng bằng với 10 vòng đấu",
+          "champion": "Gau",
+          "runner": "Palun",
+          "third": null,
+          "moment": "Giải đấu với quá nhiều trận hòa và ngôi vô địch chỉ đến ở vòng cuối cùng"
+        },
+        {
+          "period": "Tháng 2/2026",
+          "name": "Mini League 2026 đồng",
+          "format": "6 game thủ đã League miền núi và đồng bằng với 10 vòng đấu",
+          "champion": "Son",
+          "runner": "Thanh",
+          "third": null,
+          "moment": "Giải đấu với quá nhiều trận hòa và ngôi vô địch chỉ đến ở vòng cuối cùng"
+        },
+        {
+          "period": "Tháng 3-4/2026",
+          "name": "Knock out Champion Leauge 2026",
+          "format": "Mô phỏng toàn bộ Champion Leauge từ vòng 32 đội",
+          "champion": "Mr Dahi",
+          "runner": "Mr Huy Nguyễn",
+          "third": null,
+          "moment": "2 đại cao thử lớn tuổi nhất của làng Tecmo tranh tài trong một trận chung kết mà Mr Dahi 7 lần ra Kỳ Sơn nhưng dành thắng lợi bằng 2 pha bóng truyền thống. Giải đấu cũng ghi nhận giải thưởng tích lũy kỷ lục của game thủ vô địch"
+        },
+        {
+          "period": "Tháng 4-5/2026",
+          "name": "World Cup 2026",
+          "format": "Mô phỏng toàn bộ World Cup 2026",
+          "champion": "Gấu",
+          "runner": null,
+          "third": "Dahi",
+          "moment": "Một giải đấu ròng rã 2 tháng trời với quy mô và hấp dẫn hàng đầu trong lịch sử Tecmo"
+        },
+        {
+          "period": "Tháng 7/2026",
+          "name": "Union Cup 2026",
+          "format": "Giải đấu offline của 3 game thủ Hà Nội đón Bomit về quê",
+          "champion": "Gau",
+          "runner": "Mido",
+          "third": null,
+          "moment": "Bomit được đón tiếp nhiệt tình đến mức cả 2 đội chính đều bị loại ngay từ vòng bảng"
+        },
+        {
+          "period": "Tháng 8/2026",
+          "name": "Intercontinental One night Cup",
+          "format": "Giải đấu 1 đếm trong đó 6 game thủ chia nhau đá 9 đội chính và 3 đội phụ theo mô hình Copa America. 12 đội chia 3 bảng, mỗi bảng 4 đội để lấy 8 đội vào tứ kết",
+          "champion": "Mido",
+          "runner": "Son",
+          "third": null,
+          "moment": "Mido lên ngôi bằng một bàn thắng không thể đỡ ở turn bàn thắng vàng"
+        },
+        {
+          "period": "Tháng 8/2026",
+          "name": "Offline Daton Cup 2026",
+          "format": "Giải Offline đá vòng tròn 5 đội trong đó 4 game thủ Hà Nội đón tiếp đại sư Huy Nguyễn",
+          "champion": "Gau",
+          "runner": "Mido",
+          "third": null,
+          "moment": "Đại sư Huy Nguyễn sau một ngày bị team Hà Nội dẫn dắt đi khắp kinh thành đã không còn năng lượng chiến đấu và kết thúc giải ở vị trí thứ 4"
+        },
+        {
+          "period": "Tháng 9-12/2026",
+          "name": "League 2.2026 (Miền núi)",
+          "format": "8 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm đồng bằng miền núi",
+          "champion": "Quốc",
+          "runner": "Dahi",
+          "third": null,
+          "moment": "Quốc bảo vệ thành công ngôi vô địch sau các trận đấu bù nghẹt thở trên Sân Amoring. Mr Dahi bắn kính Viên Môn bất thành"
+        },
+        {
+          "period": "Tháng 9-12/2026",
+          "name": "League 2.2026 (Đồng bằng)",
+          "format": "8 game thủ đá 1 giải League nhưng tính điểm theo 2 nhóm đồng bằng miền núi",
+          "champion": "Son",
+          "runner": "Si",
+          "third": null,
+          "moment": "Son và Si có hành trình đuổi bắt nhau căng thẳng tới tận vòng cuối cùng. Son chỉ lên ngôi khi hơn Si đúng 1 điểm quý giá trước Quốc"
+        }
+      ]
+    }
+  ]
 }

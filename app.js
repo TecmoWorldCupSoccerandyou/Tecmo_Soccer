@@ -850,17 +850,18 @@ function content() {
       section("Video", videos(filtered(V)))
     );
   if (page === "lich-su")
-    return (
-      section(
-        "Biên niên sử Tecmo",
-        db.history
-          .map(
-            (o) =>
-              `<article class="timeline"><b>${date(o.date)}</b><h3>${esc(o.title)}</h3>${img(o)}${esc(o.body)} ${eventLink(o.event)} ${(o.players || []).map(link).join(", ")} ${o.match ? score(find(M, o.match)) : ""}</article>`,
-          )
-          .join("") || empty("cột mốc"),
-      ) + section("Nhà vô địch qua các mùa", champions([...E].sort(byDateSafe)))
-    );
+    return "<h1>Biên niên sử các nhà vô địch</h1>" + db.chronicle.map(group =>
+      section(group.title, (group.intro ? `<p>${esc(group.intro)}</p>` : "") +
+        group.events.map(e => {
+          const podium = [["Vô địch", e.champion], ["Á quân", e.runner], ["Hạng ba", e.third]]
+            .map(([rank, player]) => `<li>${rank}: ${player ? esc(player) : "Chưa ghi nhận"}</li>`).join("");
+          return `<article class="timeline"><b>${esc(e.period)}</b><h3>${esc(e.name)}</h3>
+            <p><strong>Thể thức</strong> · ${esc(e.format)}</p><ul>${podium}</ul>
+            ${e.moment ? "<h4>Khoảnh khắc đáng nhớ</h4>" + e.moment.split(/\n+/).map(line => `<p>${esc(line)}</p>`).join("") : ""}</article>`;
+        }).join(""))
+    ).join("") + (db.history.length ? section("Các cột mốc", db.history.map(o =>
+      `<article class="timeline"><b>${date(o.date)}</b><h3>${esc(o.title)}</h3>${img(o)}${esc(o.body)} ${eventLink(o.event)} ${(o.players || []).map(link).join(", ")} ${o.match ? score(find(M, o.match)) : ""}</article>`
+    ).join("")) : "");
   return section(
     "Tecmo World Cup Soccer & You",
     `<p>Tecmo Vietnam lưu giữ những trận đấu, câu chuyện và phân tích chiến thuật của cộng đồng người chơi Tecmo World Cup Soccer. Bạn có thể tìm lại một mùa giải, xem hành trình của từng game thủ hoặc so sánh hai đối thủ.</p><h3>Giao lưu và liên hệ</h3><p>Để thảo luận, gửi tư liệu hoặc đề nghị sửa hay gỡ thông tin, hãy liên hệ quản trị viên trong nhóm Facebook.</p>${ext(db.facebook, "Tham gia nhóm Facebook ↗", "btn")} ${ext(db.youtube, "Kênh YouTube")}<h3>Chính sách dữ liệu</h3><p>Thống kê chỉ bao gồm kết quả đã nhập. Tác giả giữ quyền đối với bài viết và hình ảnh. Vui lòng xin phép trước khi đăng lại. Bài gốc có thể yêu cầu tư cách thành viên. Video nhúng từ YouTube chịu chính sách của nền tảng này.</p>`,
