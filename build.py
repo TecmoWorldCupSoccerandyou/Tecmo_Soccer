@@ -171,6 +171,7 @@ def build(d=None, out=Path("docs")):
         honours = honours_table(d) if path == "giai-dau/" else ""
         if honours:
             script = "app.js?v=bang-vang-2"
+        stylesheet = "style.css?v=bang-vang-columns-1" if path == "giai-dau/" else "style.css"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
@@ -187,7 +188,7 @@ def build(d=None, out=Path("docs")):
 <meta name="description" content="{desc}"><link rel="canonical" href="{url}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{esc(image if image.startswith('https:') else root+(image or 'assets/san-co.png'))}">
-<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="{stylesheet}"></head>
 <body><header></header><main>{honours}<h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
         )
 
