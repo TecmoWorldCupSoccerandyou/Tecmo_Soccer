@@ -626,7 +626,7 @@ function league() {
         )
       : "") +
     section("Kỷ lục", records(results)) +
-    section("Bài viết", cards(A.filter((a) => a.eventArticle && a.event === id))) +
+    section("Bài viết", cards(A.filter((a) => articleGroups(a).some(label => db.articleEvents[label] === id)))) +
     section("Video", videos(V.filter((a) => tournament(a) === id)))
   );
 }
@@ -636,6 +636,12 @@ const news = page === "tin-tuc" || Object.hasOwn(channels, page),
   h2h = page === "doi-dau",
   vid = page === "video";
 const list = (a, key) => [...new Set(a.map(key).filter(Boolean))].sort();
+const articleGroups = p => p.articleGroups || [];
+const groupNames = posts => [...new Set(posts.flatMap(articleGroups))];
+const groupLinks = p => articleGroups(p).map(label => {
+  const target = db.articleEvents[label];
+  return target ? `<a href="giai-dau/${target}/">${esc(label)}</a>` : esc(label);
+}).join(" · ");
 const archive = news && channels[page] ? A.filter(p => p[channels[page]]) : A;
 function topics(){
  return '<p>Chọn chuyên mục để lọc bài. Một số bài gốc yêu cầu tham gia nhóm Facebook.</p><div class="topics">'+
@@ -648,7 +654,7 @@ function filters() {
  ${selector(
    "event",
    "Giải đấu",
-   E.map((e) => [e.id, event(e.id)]),
+   news ? groupNames(archive).sort((a,b) => a.localeCompare(b,"vi")) : E.map((e) => [e.id, event(e.id)]),
  )}
  ${selector("year", "Năm", list(source, (o) => o.date.slice(0, 4)).reverse())}
  ${
@@ -721,7 +727,7 @@ function render() {
         norm([o.title, o.summary, o.body, o.tags, o.author]).includes(
           norm(f.text),
         )) &&
-      (!f.event || i === f.event) &&
+      (!f.event || (news ? articleGroups(o).includes(f.event) : i === f.event)) &&
       (!f.player || (stats ? has(o, f.player) : related(o, f.player))) &&
       (!h2h || (has(o, f.a) && has(o, f.b))) &&
       (!f.year || o.date.startsWith(f.year)) &&
@@ -755,7 +761,7 @@ function content() {
     return (
       section(
         esc(p.title),
-        `${img(p)}<p>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</p><p class="body">${esc(p.body || p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")} ${ext(p.youtube, "Xem video")}<p>${(p.players || []).map(link).join(", ")} ${eventLink(tournament(p))} ${p.match ? score(find(M, p.match)) : ""}</p>`,
+        `${img(p)}<p>${date(p.date)} · ${esc(p.author)} · ${esc(p.category)}</p><p class="body">${esc(p.body || p.summary)}</p>${ext(p.facebook, "Đọc bài viết gốc trên Facebook ↗", "btn")} ${ext(p.youtube, "Xem video")}<p>${(p.players || []).map(link).join(", ")} ${groupLinks(p)} ${p.match ? score(find(M, p.match)) : ""}</p>`,
       ) +
       section(
         "Bài liên quan",
@@ -804,9 +810,9 @@ function content() {
     return id
       ? league()
       : events +
-          section("Bài viết theo giải đấu", E.filter(e => A.some(p => p.eventArticle && p.event === e.id)).map(e => {
-            const posts = A.filter(p => p.eventArticle && p.event === e.id);
-            return `<details class="event-posts"><summary>${esc(e.name)} · ${posts.length} bài viết</summary>${cards(posts)}</details>`;
+          section("Bài viết theo giải đấu", groupNames(A).map(label => {
+            const posts = A.filter(p => articleGroups(p).includes(label));
+            return `<details class="event-posts"><summary>${esc(label)} · ${posts.length} bài viết</summary>${cards(posts)}</details>`;
           }).join("")) +
           section("Kết quả", matches([...done].reverse())) +
           section("Lịch thi đấu", matches(upcoming));
