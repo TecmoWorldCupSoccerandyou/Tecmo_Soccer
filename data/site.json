@@ -2156,7 +2156,9 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ETyzaxBSEAE",
+      "youtubeTitle": "Tecmo Cup 2025 Huy Thanh Inter Miami Pol Vs Huy Nguyen Tottemham Hospur Jap Tứ kết lượt đi"
     },
     {
       "id": "th-191",
@@ -2166,7 +2168,9 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=2MCBXRt6TIg",
+      "youtubeTitle": "Tecmo Cup 2025 Huy Thanh Inter Miami Pol Vs Huy Nguyen Tottemham Hospur Jap Tứ kết lượt về"
     },
     {
       "id": "th-192",
@@ -2176,7 +2180,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=DIOWg4NjHss",
+      "youtubeTitle": "Tecmo Cup 2025 Fra Huynh Quoc Lazio vs Sco Gau Barca Tứ kết lượt đi"
     },
     {
       "id": "th-193",
@@ -2186,7 +2192,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=JXov_n0_jlg",
+      "youtubeTitle": "Tecmo Cup 2025 Fra Huynh Quoc Lazio vs Sco Gau Barca Tứ kết lượt về"
     },
     {
       "id": "th-194",
@@ -2196,7 +2204,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=w8ItglrE9jA",
+      "youtubeTitle": "Tecmo Cup 2025 Ger Dahino AC Milan vs Sov Bomit Thecong Tứ kết lượt đi"
     },
     {
       "id": "th-195",
@@ -2206,7 +2216,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=rFxPohwP2HA",
+      "youtubeTitle": "Tecmo Cup 2025 Hol Dahino AC Milan vs Eng Bomit Thecong Tứ kết lượt về"
     },
     {
       "id": "th-196",
@@ -2216,7 +2228,9 @@
       "a": "mido",
       "b": "son",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3AHif9225LQ",
+      "youtubeTitle": "Tecmo Cup 2025 Ita Mido Chelsea Vs Hol Son Liverpool Tứ kết lượt đi"
     },
     {
       "id": "th-197",
@@ -2226,7 +2240,21 @@
       "a": "mido",
       "b": "son",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=2BwMwEOJ0dU",
+      "youtubeTitle": "Tecmo Cup 2025 Ita Mido Chelsea Vs Hol Son Liverpool Tứ kết lượt về",
+      "extraVideos": [
+        {
+          "title": "Tecmo Cup 2025 Ita Mido Chelsea Vs Hol Son Liverpool Tứ kết Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=kC110z1KWXo",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Tecmo Cup 2025 Ita Mido Chelsea Vs Hol Son Liverpool Tứ kết Bàn thắng vàng",
+          "youtube": "https://www.youtube.com/watch?v=BisCSFZLB6o",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-198",
@@ -2236,7 +2264,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=yZcubh1OiB0",
+      "youtubeTitle": "Tecmo Cup 2025 Gau Barca Sco Vs Huy Nguyen Tottemham Hospur Jap Bán kết lượt đi"
     },
     {
       "id": "th-199",
@@ -2246,7 +2276,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=FJBk1ZMHzfk",
+      "youtubeTitle": "Tecmo Cup 2025 Gau Barca Sco Vs Huy Nguyen Tottemham Hospur Jap Bán kết lượt về"
     },
     {
       "id": "th-200",
@@ -2256,7 +2288,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=YhVBs8uWrjM",
+      "youtubeTitle": "Tecmo Cup 2025 Hol Dahino AC Milan vs Eng Son Liverpool Bán kết lượt đi"
     },
     {
       "id": "th-201",
@@ -2266,7 +2300,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=JoeV27i51nQ",
+      "youtubeTitle": "Tecmo Cup 2025 Ger Dahino AC Milan vs Hol Son Liverpool Bán kết lượt về"
     },
     {
       "id": "th-202",
@@ -2276,7 +2312,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=np-fKGFgIhs",
+      "youtubeTitle": "Tecmo Cup 2025 Hol Dahino AC Milan vs Sco Gau Barca Chung kết lượt đi"
     },
     {
       "id": "th-203",
@@ -2286,7 +2324,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=vQrJcxqa9zs",
+      "youtubeTitle": "Tecmo Cup 2025 Hol Dahino AC Milan vs Sco Gau Barca Chung kết lượt về"
     },
     {
       "id": "th-204",
@@ -2296,7 +2336,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ptCY4aJwBr4",
+      "youtubeTitle": "Tecma Cup 2025 Ita Mido Chelsea vs Fra Huynh Quoc Lazio Bán kết lượt đi"
     },
     {
       "id": "th-205",
@@ -2306,7 +2348,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8tY2Yl6A4-Q",
+      "youtubeTitle": "Tecma Cup 2025 Ita Mido Chelsea vs Fra Huynh Quoc Lazio Bán kết lượt về"
     },
     {
       "id": "th-206",
@@ -2316,7 +2360,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=2VeOzt5Ni2I",
+      "youtubeTitle": "Tecma Cup 2025 Pol Huy Thanh Inter Miami vs Sov Bomit Thecong Bán kết lượt đi"
     },
     {
       "id": "th-207",
@@ -2326,7 +2372,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=krjkBVmpFnY",
+      "youtubeTitle": "Tecma Cup 2025 Pol Huy Thanh Inter Miami vs Sov Bomit Thecong Bán kết lượt về"
     },
     {
       "id": "th-208",
@@ -2336,7 +2384,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Y9REtk8Nou8",
+      "youtubeTitle": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết lượt đi"
     },
     {
       "id": "th-209",
@@ -2346,7 +2396,26 @@
       "a": "mido",
       "b": "bomit",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=8Mf5sfRdMa8",
+      "youtubeTitle": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết lượt về",
+      "extraVideos": [
+        {
+          "title": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=Ox5zlFpiNCQ",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết bàn thắng vàng 1",
+          "youtube": "https://www.youtube.com/watch?v=f_4Q9AvSWWI",
+          "label": "Bàn thắng vàng 1"
+        },
+        {
+          "title": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết bàn thắng vàng 2",
+          "youtube": "https://www.youtube.com/watch?v=0yjQKepyg8I",
+          "label": "Bàn thắng vàng 2"
+        }
+      ]
     },
     {
       "id": "th-210",
@@ -2356,7 +2425,9 @@
       "a": "mido",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=jVCp-FR6tjs",
+      "youtubeTitle": "Tecmo League 2 2025 Round 1 Gau col vs Mi jap"
     },
     {
       "id": "th-211",
@@ -2366,7 +2437,9 @@
       "a": "mr-dahi",
       "b": "si",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=H5kG_bXtg-k",
+      "youtubeTitle": "Tecmo League 2 2025 Round 1 Sisa arg vs Dahi pol"
     },
     {
       "id": "th-212",
@@ -2376,7 +2449,9 @@
       "a": "quoc",
       "b": "son",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=g2q1jm84REo",
+      "youtubeTitle": "Tecmo League 2 2025 Round 1 Hq spa vs Son hol"
     },
     {
       "id": "th-213",
@@ -2386,7 +2461,9 @@
       "a": "thanh",
       "b": "bomit",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=LjoKq7W0bKI",
+      "youtubeTitle": "Tecmo League 2 2025 Round 1 Bomit sov vs Thanh arg"
     },
     {
       "id": "th-214",
@@ -2396,7 +2473,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=uz4pwtJOckA",
+      "youtubeTitle": "Tecmo League 2 2025 Round 2 Dahi pol vs Hq usa"
     },
     {
       "id": "th-215",
@@ -2406,7 +2485,9 @@
       "a": "bomit",
       "b": "son",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=BlEQ9WHryxE",
+      "youtubeTitle": "Tecmo League 2 2025 Round 2 Bomit sov vs Son ger"
     },
     {
       "id": "th-216",
@@ -2416,7 +2497,9 @@
       "a": "si",
       "b": "gau",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=JQ0h9a9jEVM",
+      "youtubeTitle": "Tecmo League 2 2025 Round 2 Sisa arg vs Gau col"
     },
     {
       "id": "th-217",
@@ -2426,7 +2509,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=9pp0XpPgGy4",
+      "youtubeTitle": "Tecmo League 2 2025 Round 2 Thanh ita vs Mi jap"
     },
     {
       "id": "th-218",
@@ -2436,7 +2521,9 @@
       "a": "son",
       "b": "si",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=i4Jf1xDCo4k",
+      "youtubeTitle": "Tecmo League 2 2025 Round 4 Sisa sov vs Son spa"
     },
     {
       "id": "th-219",
@@ -2446,7 +2533,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=tf5MmljYobU",
+      "youtubeTitle": "Tecmo League 2 2025 Round 4 Thanh arg vs Gau col"
     },
     {
       "id": "th-220",
@@ -2456,7 +2545,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=-fWgDSCDAso",
+      "youtubeTitle": "Tecmo League 2 2025 Round 4 Bomit sov vs Hq pol"
     },
     {
       "id": "th-221",
@@ -2466,7 +2557,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=iVp9Axow6Qw",
+      "youtubeTitle": "Tecmo League 2 2025 Round 4 Mido jap vs Dahi kor"
     },
     {
       "id": "th-222",
@@ -2476,7 +2569,9 @@
       "a": "son",
       "b": "mido",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=5vWXSafdkwA",
+      "youtubeTitle": "Tecmo League 2 2025 Round 3 Mi col vs Son ger"
     },
     {
       "id": "th-223",
@@ -2486,7 +2581,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=gk_IWA0k7os",
+      "youtubeTitle": "Tecmo League 2 2025 Round 3 Bomit sov vs Gau sco"
     },
     {
       "id": "th-224",
@@ -2496,7 +2593,9 @@
       "a": "thanh",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=SZ_P3QW5Tqk",
+      "youtubeTitle": "Tecmo League 2 2025 Round 3 Thanh hol vs Dahi sco"
     },
     {
       "id": "th-225",
@@ -2506,7 +2605,9 @@
       "a": "si",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=o51oW6LHSQE",
+      "youtubeTitle": "Tecmo League 2 2025 Round 3 Hq usa vs Sisa arg"
     },
     {
       "id": "th-226",
@@ -2516,7 +2617,9 @@
       "a": "bomit",
       "b": "mr-dahi",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=42xcuMzrHZQ",
+      "youtubeTitle": "Tecmo League 2 2025 Round 5 Bomit sov vs Dahi col"
     },
     {
       "id": "th-227",
@@ -2526,7 +2629,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=LlrqEFIfD-k",
+      "youtubeTitle": "Tecmo League 2 2025 Round 5 Thanh sov vs Hq usa"
     },
     {
       "id": "th-228",
@@ -2536,7 +2641,9 @@
       "a": "mido",
       "b": "si",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=XcPWTg2nezw",
+      "youtubeTitle": "Tecmo League 2 2025 Round 5 Sisa sov vs Mi jap"
     },
     {
       "id": "th-229",
@@ -2546,7 +2653,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=4yh8mm7_8bc",
+      "youtubeTitle": "Tecmo League 2 2025 Round 5 Gau sco vs Son eng"
     },
     {
       "id": "th-230",
@@ -2556,7 +2665,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=VfeKRak-aFo",
+      "youtubeTitle": "Tecmo League 2 2025 Round 6 Gau col vs Dahi sco"
     },
     {
       "id": "th-231",
@@ -2566,7 +2677,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=xGZ-fK6WT50",
+      "youtubeTitle": "Tecmo League 2 2025 Round 6 Hq usa vs Mi col"
     },
     {
       "id": "th-232",
@@ -2576,7 +2689,9 @@
       "a": "thanh",
       "b": "son",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=-y3nQACASqo",
+      "youtubeTitle": "Tecmo League 2 2025 Round 6 Thanh hol vs Son eng"
     },
     {
       "id": "th-233",
@@ -2586,7 +2701,9 @@
       "a": "si",
       "b": "bomit",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=rcZETIGPqZA",
+      "youtubeTitle": "Tecmo League 2 2025 Round 6 Bomit sov vs Sisa uru"
     },
     {
       "id": "th-234",
@@ -2596,7 +2713,9 @@
       "a": "si",
       "b": "thanh",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=NuEnFaf65-E",
+      "youtubeTitle": "Tecmo League 2 2025 Round 7 Thanh eng vs Si hol"
     },
     {
       "id": "th-235",
@@ -2606,7 +2725,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=33lCfTNsTvo",
+      "youtubeTitle": "Tecmo League 2 2025 Round 7 Dahi pol vs Son hol"
     },
     {
       "id": "th-236",
@@ -2616,7 +2737,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=1xB-4BW2pgo",
+      "youtubeTitle": "Tecmo League 2 2025 Round 7 Bomit sov vs Mi col"
     },
     {
       "id": "th-237",
@@ -2626,7 +2749,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=oEvkBbR18DQ",
+      "youtubeTitle": "Tecmo League 2 2025 Round 7 Gau sco vs Hq usa"
     },
     {
       "id": "th-238",
@@ -2636,7 +2761,9 @@
       "a": "huy-nguyen",
       "b": "si",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=-5bhRiPIQIg",
+      "youtubeTitle": "May Cup 2025 Round 1 8 Si Man City arg vs Huy Nguyen Real jap Luot di"
     },
     {
       "id": "th-239",
@@ -2646,7 +2773,21 @@
       "a": "huy-nguyen",
       "b": "si",
       "x": 3,
-      "y": 5
+      "y": 5,
+      "youtube": "https://www.youtube.com/watch?v=afpp9JYekwE",
+      "youtubeTitle": "May Cup 2025 Round 1 8 Si Man City arg vs Huy Nguyen Real jap Luot ve",
+      "extraVideos": [
+        {
+          "title": "May Cup 2025 Round 1 8 Si Man City arg vs Huy Nguyen Real jap Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=AYLnkh93XCo",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "May Cup 2025 Round 1 8 Si Man City arg vs Huy Nguyen Real jap Golden ball",
+          "youtube": "https://www.youtube.com/watch?v=9zADQS8nKhI",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-240",
@@ -2656,7 +2797,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ef-XkMbpdQM",
+      "youtubeTitle": "May Cup 2025 Round 1 8 Bomit Thecong sov vs Palun Liverpool pol Lượt di"
     },
     {
       "id": "th-241",
@@ -2666,7 +2809,9 @@
       "a": "palun",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ZwCvfmFoAho",
+      "youtubeTitle": "May Cup 2025 Round 1 8 Bomit Thecong sov vs Palun Liverpool pol Lượt về"
     },
     {
       "id": "th-242",
@@ -2676,7 +2821,9 @@
       "a": "si",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=TH7ut45kpPQ",
+      "youtubeTitle": "May Cup 2025 Tứ kết Mido PSG sco vs Si ManCity arg lượt đi"
     },
     {
       "id": "th-243",
@@ -2686,7 +2833,9 @@
       "a": "si",
       "b": "mido",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=SqvVaGVuWl0",
+      "youtubeTitle": "May Cup 2025 Tứ kết Mido PSG sco vs Si ManCity arg lượt về"
     },
     {
       "id": "th-244",
@@ -2696,7 +2845,9 @@
       "a": "mr-dahi",
       "b": "thanh",
       "x": 5,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=NwuZhtWDmLs",
+      "youtubeTitle": "May Cup 2025 Tứ kết Thanh Brighton ita vs Dahi AC Milan spa lượt đi"
     },
     {
       "id": "th-245",
@@ -2706,7 +2857,9 @@
       "a": "mr-dahi",
       "b": "thanh",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=TxyBtRDxl-Q",
+      "youtubeTitle": "May Cup 2025 Tứ kết Thanh Brighton ita vs Dahi AC Milan spa lượt về"
     },
     {
       "id": "th-246",
@@ -2716,7 +2869,9 @@
       "a": "palun",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=onRf1ksHvPQ",
+      "youtubeTitle": "May Cup 2025 Tứ kết Quoc Lazio sco vs Palun Liverpool sov lượt đi"
     },
     {
       "id": "th-247",
@@ -2726,7 +2881,16 @@
       "a": "palun",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Clw0BaKULXE",
+      "youtubeTitle": "May Cup 2025 Tứ kết Quoc Lazio sco vs Palun Liverpool sov lượt về Hiệp 1",
+      "extraVideos": [
+        {
+          "title": "May Cup 2025 Tứ kết Quoc Lazio sco vs Palun Liverpool sov lượt về Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=x2JgdI0kUio",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-248",
@@ -2736,7 +2900,9 @@
       "a": "son",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=r2dk9EXbCL0",
+      "youtubeTitle": "May Cup 2025 Tứ kết Gau Barca col vs Son Hotspur eng lượt đi"
     },
     {
       "id": "th-249",
@@ -2746,7 +2912,9 @@
       "a": "son",
       "b": "gau",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=tAs5J3Z0zME",
+      "youtubeTitle": "May Cup 2025 Tứ kết Gau Barca col vs Son Hotspur eng lượt về"
     },
     {
       "id": "th-250",
@@ -2756,7 +2924,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=9JNGWrSKxME",
+      "youtubeTitle": "May Cup 2025 Bán kết Mido PSG sco vs Dahi AC Milan spa lượt đi"
     },
     {
       "id": "th-251",
@@ -2766,7 +2936,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=wgUDpePFV_k",
+      "youtubeTitle": "May Cup 2025 Bán kết Mido PSG sco vs Dahi AC Milan spa lượt về"
     },
     {
       "id": "th-252",
@@ -2776,7 +2948,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=4u-9OHZbfnI",
+      "youtubeTitle": "May Cup 2025 Bán kết Quoc Lazio col vs Gau Barca sco lượt đi"
     },
     {
       "id": "th-253",
@@ -2786,7 +2960,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=FbuV-76fJ_Q",
+      "youtubeTitle": "May Cup 2025 Bán kết Quoc Lazio sco vs Gau Barca col lượt về"
     },
     {
       "id": "th-254",
@@ -2796,7 +2972,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=2V5AaCSd8jU",
+      "youtubeTitle": "May Cup 2025 Chung kết Mido PSG sco vs Quoc Lazio col lượt đi"
     },
     {
       "id": "th-255",
@@ -2806,7 +2984,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=35n6amM1agw",
+      "youtubeTitle": "May Cup 2025 Chung kết Mido PSG jap vs Quoc Lazio sco lượt về"
     },
     {
       "id": "th-256",
@@ -2816,7 +2996,9 @@
       "a": "palun",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=bug81OpqgMI",
+      "youtubeTitle": "May o Cup 2025 Group A Palun Liverpool sov vs Son Inter eng lượt đi"
     },
     {
       "id": "th-257",
@@ -2826,7 +3008,9 @@
       "a": "palun",
       "b": "son",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=eGruLd7lB1M",
+      "youtubeTitle": "May o Cup 2025 Group A Palun Liverpool sov vs Son Inter eng lượt về"
     },
     {
       "id": "th-258",
@@ -2836,7 +3020,9 @@
       "a": "bomit",
       "b": "si",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=n9b0jRLr9q8",
+      "youtubeTitle": "May o Cup 2025 Group B Bomit Thecong sov vs Sisa Man City arg lượt đi"
     },
     {
       "id": "th-259",
@@ -2846,7 +3032,9 @@
       "a": "bomit",
       "b": "si",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=on7U_l8zulQ",
+      "youtubeTitle": "May o Cup 2025 Group B Bomit Thecong sov vs Sisa Man City arg lượt về"
     },
     {
       "id": "th-260",
@@ -2856,7 +3044,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=18EVbWOEY2U",
+      "youtubeTitle": "May o Cup 2025 Group B Bomit Thecong sov vs Thanh Brighton ita lượt đi"
     },
     {
       "id": "th-261",
@@ -2866,7 +3056,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 4,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=2OjxOrlDAJo",
+      "youtubeTitle": "May o Cup 2025 Group B Bomit Thecong sov vs Thanh Brighton ita lượt về"
     },
     {
       "id": "th-262",
@@ -2876,7 +3068,9 @@
       "a": "si",
       "b": "thanh",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=gzwkO3blh84",
+      "youtubeTitle": "May o Cup 2025 Group B Thanh Brighton ita vs Sisa Man City arg lượt đi"
     },
     {
       "id": "th-263",
@@ -2886,7 +3080,9 @@
       "a": "si",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=c2miwwsW5J8",
+      "youtubeTitle": "May o Cup 2025 Group B Thanh Brighton ita vs Sisa Man City arg lượt về"
     },
     {
       "id": "th-264",
@@ -2896,7 +3092,9 @@
       "a": "son",
       "b": "bomit",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=5bEaN31G7rg",
+      "youtubeTitle": "May o Cup 2025 Bán kết Son Inter eng vs Bomit Thecong sov lượt đi"
     },
     {
       "id": "th-265",
@@ -2906,7 +3104,9 @@
       "a": "son",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=blTOkj5UVIo",
+      "youtubeTitle": "May o Cup 2025 Bán kết Son Inter eng vs Bomit Thecong sov lượt về"
     },
     {
       "id": "th-266",
@@ -2916,7 +3116,9 @@
       "a": "si",
       "b": "palun",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=1yak54KxXek",
+      "youtubeTitle": "May o Cup 2025 Bán kết Palun Liverpool sov vs Si Man City arg lượt đi"
     },
     {
       "id": "th-267",
@@ -2926,7 +3128,9 @@
       "a": "si",
       "b": "palun",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yd7isj9Vp34",
+      "youtubeTitle": "May o Cup 2025 Bán kết Palun Liverpool sov vs Si Man City arg lượt về"
     },
     {
       "id": "th-268",
@@ -2936,7 +3140,9 @@
       "a": "son",
       "b": "palun",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=rK34bIm3fh0",
+      "youtubeTitle": "May o Cup 2025 Chung kết Son Inter eng vs Palun Liverpoon sov lượt đi"
     },
     {
       "id": "th-269",
@@ -2946,7 +3152,9 @@
       "a": "son",
       "b": "palun",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=tj5-EcnzfYE",
+      "youtubeTitle": "May o Cup 2025 Chung kết Son Inter eng vs Palun Liverpoon sov lượt về"
     },
     {
       "id": "th-270",
