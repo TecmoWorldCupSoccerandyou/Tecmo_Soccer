@@ -653,3 +653,10 @@ section {
 .topics button{background:white;border-radius:20px;padding:8px 14px;font-size:14px;border:1px solid var(--line)}
 .topics b{margin-left:4px}
 .topics button[aria-pressed=true]{background:#114faa;color:white}
+@media (min-width: 1051px) {
+  nav .wrap { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-evenly; text-align: center; }
+  nav a { white-space: nowrap; padding: 11px 14px; }
+}
+.event-posts { border-bottom: 1px solid #dae3ef; }
+.event-posts summary { padding: 14px 0; cursor: pointer; color: #092755; font-weight: 700; }
+.event-posts summary:hover { text-decoration: underline; }

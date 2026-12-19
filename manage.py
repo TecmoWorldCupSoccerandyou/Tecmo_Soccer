@@ -36,7 +36,7 @@ fields = dict(
     teams="name",
     events="name season type end format players teams champion cup points order image",
     matches="a b x y event teamA teamB round youtube",
-    posts="author title summary body facebook youtube category tags players event match image featured research",
+    posts="author title summary body facebook youtube category tags players event match image featured research science humor eventArticle",
     videos="title youtube players event match round post",
     history="title body image event match players",
     references="type source x y",
@@ -113,7 +113,7 @@ def convert(db, k, values):
                 s = [resolve(i, key) for i in s]
             if key == "points":
                 s = list(map(int, s))
-        if key in ["research", "featured", "cup"]:
+        if key in ["research", "featured", "science", "humor", "eventArticle", "cup"]:
             if norm(s) not in ["true", "false", "1", "0", "co", "khong"]:
                 raise ValueError(key)
             s = norm(s) in ["true", "1", "co"]

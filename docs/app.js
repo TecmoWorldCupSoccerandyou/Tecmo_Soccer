@@ -63,7 +63,9 @@ const nav = {
   "game-thu": "Game thủ",
   "doi-dau": "Đối đầu",
   "thong-ke": "Thống kê",
-  "nghien-cuu": "Bình luận & Nghiên cứu",
+  "khoanh-khac-an-tuong": "Khoảnh khắc ấn tượng",
+  "tecmo-va-khoa-hoc": "Tecmo và khoa học",
+  "goc-hai-huoc-va-an-tuong": "Góc hài hước và ấn tượng",
   video: "Video",
   "lich-su": "Biên niên sử",
   "gioi-thieu": "Giới thiệu",
@@ -252,7 +254,7 @@ const champions = (es) =>
 function home() {
   const live = [...E].reverse().find((e) => e.type==="Tecmo League" && !e.champion && done.some((m) => m.event === e.id));
   return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
- <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "tin-tuc/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.filter((p) => p.featured).slice(0, 2).length ? A.filter((p) => p.featured).slice(0, 2) : A.slice(0, 1)), "khoanh-khac-an-tuong/")}${section("Bài viết mới nhất", cards(A.slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
  <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${section("Bảng xếp hạng Elo", eloTable(elo.slice(0, 10)), "thong-ke/")}${
    live
      ? section(
@@ -668,22 +670,23 @@ function league() {
         )
       : "") +
     section("Kỷ lục", records(results)) +
-    section("Bài viết", cards(A.filter((a) => tournament(a) === id))) +
+    section("Bài viết", cards(A.filter((a) => a.eventArticle && a.event === id))) +
     section("Video", videos(V.filter((a) => tournament(a) === id)))
   );
 }
-const news = ["tin-tuc", "nghien-cuu"].includes(page),
+const channels = {"khoanh-khac-an-tuong": "featured", "tecmo-va-khoa-hoc": "science", "goc-hai-huoc-va-an-tuong": "humor"};
+const news = page === "tin-tuc" || Object.hasOwn(channels, page),
   stats = page === "thong-ke",
   h2h = page === "doi-dau",
   vid = page === "video";
 const list = (a, key) => [...new Set(a.map(key).filter(Boolean))].sort();
-const archive = page==="nghien-cuu" ? A.filter(p=>p.research) : A;
+const archive = news && channels[page] ? A.filter(p => p[channels[page]]) : A;
 function topics(){
- return '<p>Chọn chuyên mục để lọc bài. Tiêu đề được biên tập từ danh mục Facebook. Bạn có thể cần tham gia nhóm để đọc bài gốc.</p><div class="topics">'+
+ return '<p>Chọn chuyên mục để lọc bài. Một số bài gốc yêu cầu tham gia nhóm Facebook.</p><div class="topics">'+
  ["",...list(archive,p=>p.category)].map(c=>`<button type="button" data-topic="${esc(c)}">${esc(c||"Tất cả")} <b>${archive.filter(p=>!c||p.category===c).length}</b></button>`).join("")+"</div>"
 }
 function filters() {
-  const source = news ? A : vid ? V : M;
+  const source = news ? archive : vid ? V : M;
   return `<form id="filters">${h2h ? versus() : stats ? "" : '<label>Từ khóa<input type="search" name="text" placeholder="Nhập để tìm…"></label>'}
  ${!h2h ? selector("player", "Game thủ", choices) : ""}
  ${selector(
@@ -697,12 +700,12 @@ function filters() {
      ? selector(
          "month",
          "Tháng",
-         list(A, (o) => o.date.slice(5, 7)),
+         list(archive, (o) => o.date.slice(5, 7)),
        ) +
        selector(
          "author",
          "Tác giả",
-         list(A, (o) => o.author),
+         list(archive, (o) => o.author),
        ) +
        selector(
          "category",
@@ -755,7 +758,7 @@ function render() {
     f = Object.fromEntries(data);
   document.querySelectorAll("[data-topic]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.topic===f.category)));
   f.compare = data.getAll("compare");
-  let source = (news ? A : vid ? V : done).filter((o) => {
+  let source = (news ? archive : vid ? V : done).filter((o) => {
     const i = tournament(o),
       e = find(E, i);
     return (
@@ -774,8 +777,7 @@ function render() {
       (!f.season || String(e.season) === f.season) &&
       (!f.author || o.author === f.author) &&
       (!f.category || o.category === f.category) &&
-      (!f.round || String(o.round || find(M, o.match).round) === f.round) &&
-      (page !== "nghien-cuu" || o.research)
+      (!f.round || String(o.round || find(M, o.match).round) === f.round)
     );
   });
   if (f.sort === "old") source.reverse();
@@ -847,6 +849,10 @@ function content() {
     return id
       ? league()
       : events +
+          section("Bài viết theo giải đấu", E.filter(e => A.some(p => p.eventArticle && p.event === e.id)).map(e => {
+            const posts = A.filter(p => p.eventArticle && p.event === e.id);
+            return `<details class="event-posts"><summary>${esc(e.name)} · ${posts.length} bài viết</summary>${cards(posts)}</details>`;
+          }).join("")) +
           section("Kết quả", matches([...done].reverse())) +
           section("Lịch thi đấu", matches(upcoming));
   if (page === "tim-kiem")
