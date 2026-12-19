@@ -64,7 +64,7 @@ const nav = {
   "thong-ke": "Thống kê",
   "khoanh-khac-an-tuong": "Khoảnh khắc ấn tượng",
   "tecmo-va-khoa-hoc": "Tecmo và khoa học",
-  "goc-hai-huoc-va-an-tuong": "Góc Hài hước hước",
+  "goc-hai-huoc-va-an-tuong": "Góc Hài hước",
   video: "Video",
   "lich-su": "Biên niên sử",
   "gioi-thieu": "Giới thiệu",

@@ -193,7 +193,7 @@ def build(d=None, out=Path("docs")):
             "Thống kê",
             "Khoảnh khắc ấn tượng",
             "Tecmo và khoa học",
-            "Góc Hài hước hước",
+            "Góc Hài hước",
             "Video",
             "Biên niên sử",
             "Giới thiệu",
