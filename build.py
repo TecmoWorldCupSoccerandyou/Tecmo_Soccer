@@ -175,6 +175,8 @@ def build(d=None, out=Path("docs")):
         if not path:
             script = "app.js?v=ket-noi-youtube-2"
         stylesheet = "style.css?v=bang-vang-columns-1" if path == "giai-dau/" else "style.css"
+        if path.startswith("game-thu/") and path != "game-thu/":
+            script = "app.js?v=profile-seasons-2"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
