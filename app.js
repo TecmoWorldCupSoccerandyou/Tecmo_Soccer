@@ -233,6 +233,15 @@ const videos = (vs) => vs.map(video).join("") || empty("video");
 const related = (o, i) =>
   o.players?.includes(i) || (o.match && has(find(M, o.match), i));
 const tournament = (o) => o.event || find(M, o.match).event;
+function latestChronicleEvents(events) {
+  const periods = new Map();
+  for (const event of events) {
+    if (!periods.has(event.period)) periods.set(event.period, []);
+    periods.get(event.period).push(event);
+  }
+  return [...periods.values()].reverse().flat();
+}
+
 const champions = (es) =>
   es
     .filter((e) => e.champion)
@@ -850,9 +859,9 @@ function content() {
       section("Video", videos(filtered(V)))
     );
   if (page === "lich-su")
-    return "<h1>Biên niên sử các nhà vô địch</h1>" + db.chronicle.map(group =>
+    return "<h1>Biên niên sử các nhà vô địch</h1>" + [...db.chronicle].reverse().map(group =>
       section(group.title, (group.intro ? `<p>${esc(group.intro)}</p>` : "") +
-        group.events.map(e => {
+        latestChronicleEvents(group.events).map(e => {
           const podium = [["Vô địch", e.champion], ["Á quân", e.runner], ["Hạng ba", e.third]]
             .map(([rank, player]) => `<li>${rank}: ${player ? esc(player) : "Chưa ghi nhận"}</li>`).join("");
           return `<article class="timeline"><b>${esc(e.period)}</b><h3>${esc(e.name)}</h3>
