@@ -1516,7 +1516,7 @@
       "a": "huy-nguyen",
       "b": "khoa-vu",
       "x": 1,
-      "y": 1
+      "y": 1, "videoUnavailable": true
     },
     {
       "id": "th-97",
@@ -1526,7 +1526,7 @@
       "a": "huy-nguyen",
       "b": "khoa-vu",
       "x": 0,
-      "y": 1
+      "y": 1, "videoUnavailable": true
     },
     {
       "id": "th-98",

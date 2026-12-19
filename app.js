@@ -208,7 +208,7 @@ const matches = (ms) =>
             .filter(Boolean)
             .map((t) => esc(find(db.teams, t).name))
             .join(" – "),
-          ext(m.youtube || V.find((v) => v.match === m.id)?.youtube, "▶ Xem"),
+          ext(m.youtube || V.find((v) => v.match === m.id)?.youtube, "▶ Xem") || (m.videoUnavailable ? "Không có clip" : ""),
         ], ...(m.extraVideos || []).map((v) => [
           date(m.date), eventLink(m.event), esc(m.round), esc(v.label),
           esc(v.title), ext(v.youtube, "▶ Xem"),
