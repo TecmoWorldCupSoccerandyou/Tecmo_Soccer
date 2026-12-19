@@ -139,7 +139,7 @@ function table(head, data) {
     : empty();
 }
 document.addEventListener("click", (e) => {
-  const th = e.target.closest("th");
+  const th = e.target.closest("table:not(.player-results) th");
   if (th) {
     const body = th.closest("table").tBodies[0],
       value = (r) => r.cells[th.cellIndex].textContent;
@@ -380,6 +380,17 @@ const summary = (ms) =>
     [sum(ms, goals), "Bàn"],
     [rate(sum(ms, goals), ms.length), "Bàn / trận"],
   ]);
+const outcomeLabels = ["Thắng", "Hòa", "Thua", "Bất bại"];
+const outcomeCounts = p => [p.w, p.d, p.l, p.w + p.d];
+function playerResults(p) {
+  const counts = outcomeCounts(p);
+  return `<h3>Kết quả của ${name(p.id)}</h3>
+    <div class="scroll"><table class="player-results">
+    <thead><tr><th>Kết quả</th><th>Trận</th><th>Tỷ lệ</th></tr></thead>
+    <tbody>${outcomeLabels.map((label, i) =>
+      `<tr><td>${label}</td><td>${counts[i]}</td><td>${pct(counts[i], p.n)}</td></tr>`
+    ).join("")}</tbody></table></div>`;
+}
 function breakdown(ms, player) {
   if (!ms.length) return empty("kết quả");
   const n = (f) => ms.filter(f).length;
@@ -400,17 +411,13 @@ function breakdown(ms, player) {
   ).sort((a, b) => b[1].length - a[1].length);
   return (
     summary(ms) +
+    (player ? playerResults(player) : "") +
     table(
-      ["Kết quả", "Trận", "Tỷ lệ"],
-      [
-        ...(player ? [
-          ["Thắng", player.w],
-          ["Hòa", player.d],
-          ["Thua", player.l],
-          ["Bất bại", player.w + player.d],
-        ] : []),
-        ...ratios.map(([label, test]) => [label, n(test)]),
-      ].map(([label, count]) => [label, count, pct(count, ms.length)]),
+      [player ? "Chi tiết tỷ số" : "Kết quả", "Trận", "Tỷ lệ"],
+      ratios.map(([label, test]) => {
+        const count = n(test);
+        return [label, count, pct(count, ms.length)];
+      }),
     ) +
     "<h3>Phân bố bàn thắng</h3>" +
     bars(group(ms, goals).map(([k, v]) => [k + " bàn", v.length])) +
@@ -479,15 +486,15 @@ function statistics(ms, f) {
       periods
         .map(([t, key]) =>
           table(
-            [t, "Trận", "Bàn", "Bàn/trận", f.player ? "Thắng" : "Hòa"],
+            [t, "Trận", "Bàn", "Bàn/trận", ...(f.player ? outcomeLabels : ["Hòa"])],
             group(ms, key).map(([k, a]) => [
               esc(k || "Khác"),
               a.length,
               sum(a, goals),
               rate(sum(a, goals), a.length),
-              f.player
-                ? rows(db, a).find((p) => p.id === f.player).w
-                : a.filter((m) => !margin(m)).length,
+              ...(f.player
+                ? outcomeCounts(find(rows(db, a), f.player))
+                : [a.filter((m) => !margin(m)).length]),
             ]),
           ),
         )
@@ -590,8 +597,8 @@ function profile() {
           [E.filter((e) => [e.champion,e.otherChampion].includes(id)).length, "Vô địch"],
         ]) +
         (p.n
-          ? standings([p]) +
-            `<p>Thắng ${p.percent}% · ${p.avg} bàn/trận · Chuỗi thắng ${p.best} · Bất bại ${p.unbeaten}</p>`
+          ? playerResults(p) + standings([p]) +
+            `<p>Thắng ${p.percent}% · ${p.avg} bàn/trận · Chuỗi thắng ${p.best} · Chuỗi bất bại dài nhất ${p.unbeaten} trận</p>`
           : "") +
         `<a class="btn" href="doi-dau/?a=${id}&b=${P.find((a) => a.id !== id)?.id}">Tra cứu đối đầu</a>`,
     ) +

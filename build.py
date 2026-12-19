@@ -148,6 +148,7 @@ def build(d=None, out=Path("docs")):
     urls = []
 
     def page(path, title, desc="", image=""):
+        script = "app.js?v=player-results-1" if path.startswith(("thong-ke/", "game-thu/")) else "app.js"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
@@ -165,7 +166,7 @@ def build(d=None, out=Path("docs")):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{esc(image if image.startswith('https:') else root+(image or 'assets/san-co.png'))}">
 <link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
-<body><header></header><main><h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="app.js"></script></body></html>""", encoding="utf8"
+<body><header></header><main><h1>{title}</h1><p>{desc}</p></main><footer></footer><script type="module" src="{script}"></script></body></html>""", encoding="utf8"
         )
 
     for p, t in zip(
