@@ -796,7 +796,9 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=knTkc1G5wyk",
+      "youtubeTitle": "Copa America Group A Round 1 Argentina  mp arg Vs England hq eng"
     },
     {
       "id": "th-55",
@@ -806,7 +808,9 @@
       "a": "minh-phan",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=uaNTKbbP4XM",
+      "youtubeTitle": "Copa America Group A Round 1 Peru mp sov Vs Chile mi eng"
     },
     {
       "id": "th-56",
@@ -816,7 +820,16 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ls-9ir_S9i0",
+      "youtubeTitle": "Copa America Group B Round 1 Ecuador hn col Vs Venezuela hq kor Part 1",
+      "extraVideos": [
+        {
+          "title": "Copa America Group B Round 1 Ecuador hn col Vs Venezuela hq kor Part 2",
+          "youtube": "https://www.youtube.com/watch?v=FwX2XD8Jgkk",
+          "label": "Phần 2"
+        }
+      ]
     },
     {
       "id": "th-57",
@@ -826,7 +839,9 @@
       "a": "mido",
       "b": "gau",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=CBLE-ymDo6A",
+      "youtubeTitle": "Copa America Group B Round 1 Mexico mi ger Vs Jamaica mh col"
     },
     {
       "id": "th-58",
@@ -836,7 +851,9 @@
       "a": "huy-nguyen",
       "b": "minh-phan",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=DhHMH_T2yik",
+      "youtubeTitle": "Copa America Group C Round 1 United States hn usa Vs Bolivia mp jap"
     },
     {
       "id": "th-59",
@@ -846,7 +863,9 @@
       "a": "huy-nguyen",
       "b": "minh-phan",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=lLXVpRqsTg0",
+      "youtubeTitle": "Copa America Group C Round 1 Uruguay hn uru Vs Panama mp kor"
     },
     {
       "id": "th-60",
@@ -856,7 +875,9 @@
       "a": "minh-phan",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fKlPDZwlMaQ",
+      "youtubeTitle": "Copa America Group D Round 1 Colombia mp col Vs Paraguay hn spa"
     },
     {
       "id": "th-61",
@@ -866,7 +887,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=sAMPZdjLaLs",
+      "youtubeTitle": "Copa America Group D Round 1 Brazil hq bra Vs Costa Rica mh sov"
     },
     {
       "id": "th-62",
@@ -876,7 +899,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=DTkyR88RyxU",
+      "youtubeTitle": "Copa America Group A Round 2  Peru mh sov Vs England hq eng"
     },
     {
       "id": "th-63",
@@ -886,7 +911,9 @@
       "a": "mido",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=9FqTYYSoqPI",
+      "youtubeTitle": "Copa America Group A Round 2  Chile mi sov Vs Argentina mh arg"
     },
     {
       "id": "th-64",
@@ -896,7 +923,9 @@
       "a": "minh-phan",
       "b": "gau",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=SRcSmbzBi7M",
+      "youtubeTitle": "Copa America Group B Round 2  Ecuador mp col Vs Jamaica mh sco"
     },
     {
       "id": "th-65",
@@ -906,7 +935,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=-r1mP9FM6M0",
+      "youtubeTitle": "Copa America Group B Round 2  Venezuela hn kor Vs Mexico mi ger"
     },
     {
       "id": "th-66",
@@ -916,7 +947,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=77J2dPTA9ig",
+      "youtubeTitle": "Copa America Group C Round 2  Panama mi kor  Vs United States mp usa"
     },
     {
       "id": "th-67",
@@ -926,7 +959,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=II_8Qc6Baos",
+      "youtubeTitle": "Copa America Group C Round 2  Uruguay hn uru Vs Bolivia hq jap"
     },
     {
       "id": "th-68",
@@ -936,7 +971,9 @@
       "a": "minh-phan",
       "b": "gau",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Y-Otu9cMIHA",
+      "youtubeTitle": "Copa America Group D Round 2  Colombia mp col Vs Costa Rica mh sov"
     },
     {
       "id": "th-69",
@@ -946,7 +983,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=YUBypBvo-Gw",
+      "youtubeTitle": "Copa America Group D Round 2  Paraguay mi spa Vs Brazil hq bra"
     },
     {
       "id": "th-70",
@@ -956,7 +995,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=cSBJtC_nkys",
+      "youtubeTitle": "Copa America Group A Round 3  Argentina  hn arg Vs Peru mi sov"
     },
     {
       "id": "th-71",
@@ -966,7 +1007,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=0oTE7ozBFeQ",
+      "youtubeTitle": "Copa America Group A Round 3  England hq eng Vs Chile mi sov"
     },
     {
       "id": "th-72",
@@ -976,7 +1019,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=49ldkkYz8gU",
+      "youtubeTitle": "Copa America Group B Round 3  Jamaica mh col Vs Venezuela hn kor"
     },
     {
       "id": "th-73",
@@ -986,7 +1031,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Bky6LJRDueE",
+      "youtubeTitle": "Copa America Group B Round 3  Mexico mi ger Vs Ecuador hq col"
     },
     {
       "id": "th-74",
@@ -996,7 +1043,9 @@
       "a": "minh-phan",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=liMx74S9jQw",
+      "youtubeTitle": "Copa America Group C Round 3  Bolivia mp kor Vs Panama mh jap"
     },
     {
       "id": "th-75",
@@ -1006,7 +1055,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=YaP9B3UeOtU",
+      "youtubeTitle": "Copa America Group C Round 3  United States mh usa Vs Uruguay hn uru"
     },
     {
       "id": "th-76",
@@ -1016,7 +1067,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ZcPoOmRafQs",
+      "youtubeTitle": "Copa America Group D Round 3  Costa Rica mh sov Vs Paraguay hn spa"
     },
     {
       "id": "th-77",
@@ -1026,7 +1079,9 @@
       "a": "quoc",
       "b": "minh-phan",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=eKoEtL8Rzl4",
+      "youtubeTitle": "Copa America Group D Round 3  Brazil hq ita Vs Colombia mp col"
     },
     {
       "id": "th-78",
@@ -1036,7 +1091,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=vWhxkorWhPg",
+      "youtubeTitle": "Copa America 2024  QF 1 England hq eng Vs Venezuela mh kor"
     },
     {
       "id": "th-79",
@@ -1046,7 +1103,21 @@
       "a": "mido",
       "b": "gau",
       "x": 5,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=tmADFp2BnJw",
+      "youtubeTitle": "Copa America 2024  QF 2 Mexico mi ger  Vs  Chile mh sov Full match",
+      "extraVideos": [
+        {
+          "title": "Copa America 2024  QF 2 Mexico mi ger  Vs  Chile mh sov Extra time",
+          "youtube": "https://www.youtube.com/watch?v=Tu1uhIWMzAw",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Copa America 2024  QF 2 Mexico mi ger  Vs  Chile mh sov Golden ball",
+          "youtube": "https://www.youtube.com/watch?v=VNIYFWZ0O_k",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-80",
@@ -1056,7 +1127,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=aJhOwTlkKhQ",
+      "youtubeTitle": "Copa America 2024  QF 3 United States hn usa Vs  Paraguay mi sco"
     },
     {
       "id": "th-81",
@@ -1066,7 +1139,16 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=jwuxG0gYMCo",
+      "youtubeTitle": "Copa America 2024  QF 4 Colombia mp col  Vs  Bolivia hq jap 90 Mins",
+      "extraVideos": [
+        {
+          "title": "Copa America 2024  QF 4 Colombia mp col  Vs  Bolivia hq jap Extra time",
+          "youtube": "https://www.youtube.com/watch?v=GeT-afKVUTc",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-82",
@@ -1076,7 +1158,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=BqPfittGrdU",
+      "youtubeTitle": "Copa America 2024  Semi Final England hq eng Vs  Mexico mi ger"
     },
     {
       "id": "th-83",
@@ -1086,7 +1170,16 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=3_y4BZhefP8",
+      "youtubeTitle": "Copa America 2024  Semi Final United States mi usa Vs  Colombia mp col 90 Min",
+      "extraVideos": [
+        {
+          "title": "Copa America 2024  Semi Final United States mi usa Vs  Colombia mp col Extra time",
+          "youtube": "https://www.youtube.com/watch?v=EE8l3Zrgg2Q",
+          "label": "Hiệp phụ"
+        }
+      ]
     },
     {
       "id": "th-84",
@@ -1096,7 +1189,9 @@
       "a": "minh-phan",
       "b": "mido",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=KS_Gfhk0Vt4",
+      "youtubeTitle": "Copa America 2024  3rd Colombia mp col  Vs  Mexico mi ger"
     },
     {
       "id": "th-85",
@@ -1106,7 +1201,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=qOcqcRAPzq8",
+      "youtubeTitle": "Copa America 2024  Final United States hn usa Vs  England hq eng"
     },
     {
       "id": "th-86",
@@ -1116,7 +1213,9 @@
       "a": "mido",
       "b": "gau",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ylGEbzejzRo",
+      "youtubeTitle": "TK1 luot di Man United Mh sov vs AC Milan Mi eng"
     },
     {
       "id": "th-87",
@@ -1126,7 +1225,9 @@
       "a": "mido",
       "b": "gau",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=0ytV_DQQQEo",
+      "youtubeTitle": "TK1 luot ve AC Milan Mi hol vs Man United Mh sco"
     },
     {
       "id": "th-88",
@@ -1136,7 +1237,9 @@
       "a": "minh-phan",
       "b": "son",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=JRJ0oYlfRsM",
+      "youtubeTitle": "TK2 luot di Liverpool Ms hol vs As Roma Mp eng"
     },
     {
       "id": "th-89",
@@ -1146,7 +1249,9 @@
       "a": "minh-phan",
       "b": "son",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=Y5RT4AMTC-w",
+      "youtubeTitle": "TK2 luot ve Liverpool Ms hol vs As Roma Mp eng"
     },
     {
       "id": "th-90",
@@ -1156,7 +1261,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=03l1ylvTTUQ",
+      "youtubeTitle": "TK3 luot di Thecong Bm sov vs Barcelana Hn sco"
     },
     {
       "id": "th-91",
@@ -1166,7 +1273,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=H64_CiBoErU",
+      "youtubeTitle": "TK3 luot ve Barcelana Hn sco vs Thecong Bm sov"
     },
     {
       "id": "th-92",
@@ -1176,7 +1285,9 @@
       "a": "quoc",
       "b": "khoa-vu",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=S2_90_okrzY",
+      "youtubeTitle": "TK4 luot di Lazio Hq fra vs B Dortmund Kv bra"
     },
     {
       "id": "th-93",
@@ -1186,7 +1297,9 @@
       "a": "quoc",
       "b": "khoa-vu",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=gtmEdZueA8o",
+      "youtubeTitle": "TK4 luot ve B Dortmund Kv bra vs Lazio Hq fra"
     },
     {
       "id": "th-94",
@@ -1196,7 +1309,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=n4pqoBOJH_g",
+      "youtubeTitle": "BK1 nhanh 1 luot di AC Milan Mi Hol vs AS Roma Mp eng"
     },
     {
       "id": "th-95",
@@ -1206,7 +1321,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=SFQc-nr-mcU",
+      "youtubeTitle": "BK1 nhanh 1 luot ve AC Milan Mi Hol vs AS Roma Mp eng"
     },
     {
       "id": "th-96",
@@ -1236,7 +1353,9 @@
       "a": "minh-phan",
       "b": "huy-nguyen",
       "x": 3,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=13N_dSI2U1g",
+      "youtubeTitle": "Hang 3 nhanh 1 AS Roma Mp eng vs Barcelona Hn sco"
     },
     {
       "id": "th-99",
@@ -1246,7 +1365,9 @@
       "a": "mido",
       "b": "khoa-vu",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=lpiIPeGUJrQ",
+      "youtubeTitle": "CK nhanh 1 Dortmund Kv bra vs AC Milan Mi hol"
     },
     {
       "id": "th-100",
@@ -1256,7 +1377,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=nzkLhfaLGvw",
+      "youtubeTitle": "BK1 nhanh 2 luot di Man United Mh ita vs Liverpool Ms hol"
     },
     {
       "id": "th-101",
@@ -1266,7 +1389,21 @@
       "a": "gau",
       "b": "son",
       "x": 3,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=vwf-7Osgv6w",
+      "youtubeTitle": "BK1 nhanh 2 luot ve Man United Mh Sov vs Liverpool Ms eng",
+      "extraVideos": [
+        {
+          "title": "BK1 nhanh 2 luot ve hiep phu Man United Mh Sov vs Liverpool Ms eng",
+          "youtube": "https://www.youtube.com/watch?v=wyUR7J0Nwt0",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "BK1 nhanh 2 luot ve golden ball Man United Mh Sov vs Liverpool Ms eng",
+          "youtube": "https://www.youtube.com/watch?v=wiJi0xEBk1k",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-102",
@@ -1276,7 +1413,9 @@
       "a": "bomit",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=tvRgwoXhqnc",
+      "youtubeTitle": "BK2 nhanh 2 luot di Thecong Bm sv vs Lazio Hq fra"
     },
     {
       "id": "th-103",
@@ -1286,7 +1425,21 @@
       "a": "bomit",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=gLjoB5kE1XA",
+      "youtubeTitle": "BK2 nhanh 2 luot ve vs Lazio Hq fra vs Thecong Bm sov",
+      "extraVideos": [
+        {
+          "title": "BK2 nhanh 2 luot ve vs Lazio Hq fra vs Thecong Bm sov hiep phu",
+          "youtube": "https://www.youtube.com/watch?v=n9siK1n6hZI",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "BK2 nhanh 2 luot ve vs Lazio Hq fra vs Thecong Bm sov golden ball",
+          "youtube": "https://www.youtube.com/watch?v=L9sMSivWLaQ",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-104",
@@ -1296,7 +1449,21 @@
       "a": "bomit",
       "b": "gau",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=reqHbDLbFpQ",
+      "youtubeTitle": "Hang 3 nhanh 2 Thecong Bm sov vs Man United Mh sco 90 phut",
+      "extraVideos": [
+        {
+          "title": "Hang 3 nhanh 2 Thecong Bm sov vs Man United Mh sco hiep phu",
+          "youtube": "https://www.youtube.com/watch?v=k0LtF3JeA5g",
+          "label": "Hiệp phụ"
+        },
+        {
+          "title": "Hang 3 nhanh 2 Thecong Bm sov vs Man United Mh sco golden ball",
+          "youtube": "https://www.youtube.com/watch?v=iCWYVxDZkBA",
+          "label": "Bàn thắng vàng"
+        }
+      ]
     },
     {
       "id": "th-105",
@@ -1306,7 +1473,9 @@
       "a": "quoc",
       "b": "son",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ucDWcF3phmA",
+      "youtubeTitle": "CK nhanh 2 Lazio Hq fra vs Liverpool Ms hol"
     },
     {
       "id": "th-106",
@@ -1316,7 +1485,9 @@
       "a": "mido",
       "b": "gau",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=O7706OFuq5U",
+      "youtubeTitle": "Argentina vs Holland Mh Mi 2024 2nd Tecmo League Round 2"
     },
     {
       "id": "th-107",
@@ -1326,7 +1497,9 @@
       "a": "minh-phan",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=5hSkiXxGh0c",
+      "youtubeTitle": "Italy vs Holland Mp Hn 2024 2nd Tecmo League Round 2"
     },
     {
       "id": "th-108",
@@ -1336,7 +1509,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=sjtFMh6F_2A",
+      "youtubeTitle": "Argentina vs Holland Hq Da 2024 2nd Tecmo League Round 2"
     },
     {
       "id": "th-109",
@@ -1346,7 +1521,9 @@
       "a": "bomit",
       "b": "son",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=Mv3egVxDxh8",
+      "youtubeTitle": "Brazil vs Argentina Ms Bm 2024 2nd Tecmo League Round 2"
     },
     {
       "id": "th-110",
@@ -1356,7 +1533,9 @@
       "a": "minh-phan",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wstYo0W3zOc",
+      "youtubeTitle": "Holand vs Italy Mp Hq 2024 2nd Tecmo League Round 7"
     },
     {
       "id": "th-111",
@@ -1366,7 +1545,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=g8yzGFqHCvE",
+      "youtubeTitle": "Argentina vs England Da Ms 2024 2nd Tecmo League Round 7"
     },
     {
       "id": "th-112",
@@ -1376,7 +1557,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=FRNt-x__eE0",
+      "youtubeTitle": "Scotland vs Holland Mh Hn 2024 2nd Tecmo League Round 7"
     },
     {
       "id": "th-113",
@@ -1386,7 +1569,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=s8MyhT3zcZM",
+      "youtubeTitle": "Argentina vs Germany Bm Mi 2024 2nd Tecmo League Round 7"
     },
     {
       "id": "th-114",
@@ -1396,7 +1581,9 @@
       "a": "mr-dahi",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wemFbG5rkbE",
+      "youtubeTitle": "Brazil vs Holland Da Hn 2024 2nd Tecmo League Round 6"
     },
     {
       "id": "th-115",
@@ -1406,7 +1593,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=ycKYWmxjQLc",
+      "youtubeTitle": "Argentina vs Italy Bm Mh 2024 2nd Tecmo League Round 6"
     },
     {
       "id": "th-116",
@@ -1416,7 +1605,9 @@
       "a": "quoc",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=fNvKOKuYBS0",
+      "youtubeTitle": "England vs Italy Ms Hq 2024 2nd Tecmo League Round 6"
     },
     {
       "id": "th-117",
@@ -1426,7 +1617,9 @@
       "a": "mido",
       "b": "minh-phan",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=-N1imKKXIOM",
+      "youtubeTitle": "Brazil vs Italy Mi Mp 2024 2nd Tecmo League Round 6"
     },
     {
       "id": "th-118",
@@ -1436,7 +1629,9 @@
       "a": "mr-dahi",
       "b": "mido",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=T_iOxmvqOeo",
+      "youtubeTitle": "Argentina vs Italy Da Mi 2024 2nd Tecmo League Round 5"
     },
     {
       "id": "th-119",
@@ -1446,7 +1641,9 @@
       "a": "gau",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=V01h8wT4j_g",
+      "youtubeTitle": "Colombia vs Soviet Mh Ms 2024 2nd Tecmo League Round 5"
     },
     {
       "id": "th-120",
@@ -1456,7 +1653,9 @@
       "a": "bomit",
       "b": "minh-phan",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=RCg8SuXKaTo",
+      "youtubeTitle": "Argentina vs Holland Bm Mp 2024 2nd Tecmo League Round 5"
     },
     {
       "id": "th-121",
@@ -1466,7 +1665,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=-2vGMZy1s1M",
+      "youtubeTitle": "England vs Holland Hq Hn 2024 2nd Tecmo League Round 5"
     },
     {
       "id": "th-122",
@@ -1476,7 +1677,9 @@
       "a": "son",
       "b": "minh-phan",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=s6DtrNSyd18",
+      "youtubeTitle": "Soviet vs England Mp Ms 2024 2nd Tecmo League Round 4"
     },
     {
       "id": "th-123",
@@ -1486,7 +1689,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=H6IsfduSYS4",
+      "youtubeTitle": "Brazil vs England Bm Hq  2024 2nd Tecmo League Round 4"
     },
     {
       "id": "th-124",
@@ -1496,7 +1701,9 @@
       "a": "mido",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=AvAqAAsDa1A",
+      "youtubeTitle": "Brazil vs Holland Mi Hn 2024 2nd Tecmo League Round 4"
     },
     {
       "id": "th-125",
@@ -1506,7 +1713,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8GfEh74rWcA",
+      "youtubeTitle": "Uruguay vs Soviet Mh Da 2024 2nd Tecmo League Round 4"
     },
     {
       "id": "th-126",
@@ -1516,7 +1725,9 @@
       "a": "minh-phan",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=T107gWWIeJU",
+      "youtubeTitle": "France vs Soviet Mh Mp 2024 2nd Tecmo League Round 3"
     },
     {
       "id": "th-127",
@@ -1526,7 +1737,21 @@
       "a": "quoc",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=RevVGzebspM",
+      "youtubeTitle": "Brazil vs France Mi Hq 2024 2nd Tecmo League Round 3 Hiệp 1 1",
+      "extraVideos": [
+        {
+          "title": "Brazil vs France Mi Hq 2024 2nd Tecmo League Round 3 Hiệp 1 2",
+          "youtube": "https://www.youtube.com/watch?v=l0t-H9xtPQM",
+          "label": "Hiệp 1 · Phần 2"
+        },
+        {
+          "title": "Brazil vs France Mi Hq 2024 2nd Tecmo League Round 3 Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=44eaBQ8Gw90",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-128",
@@ -1536,7 +1761,9 @@
       "a": "bomit",
       "b": "mr-dahi",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=5yskhi6mAOc",
+      "youtubeTitle": "Argentina vs Holland Bm Da 2024 2nd Tecmo League Round 3"
     },
     {
       "id": "th-129",
@@ -1546,7 +1773,9 @@
       "a": "huy-nguyen",
       "b": "son",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=2HZktAk2S48",
+      "youtubeTitle": "Germany vs Holland Ms Hn 2024 2nd Tecmo League Round 3"
     },
     {
       "id": "th-130",
@@ -1556,7 +1785,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=6O8PvsVmQFA",
+      "youtubeTitle": "Argentina vs Holland Bm Hn 2024 2nd Tecmo League Round 1"
     },
     {
       "id": "th-131",
@@ -1566,7 +1797,9 @@
       "a": "mr-dahi",
       "b": "minh-phan",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=XlDnKN4nKuo",
+      "youtubeTitle": "Holland vs Argentina Mp Da 2024 2nd Tecmo League Round 1"
     },
     {
       "id": "th-132",
@@ -1576,7 +1809,9 @@
       "a": "son",
       "b": "mido",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=qDO5cP0Dp2g",
+      "youtubeTitle": "Uruguay vs Scotland Mi Ms 2024 2nd Tecmo League Round 1"
     },
     {
       "id": "th-133",
@@ -1586,7 +1821,16 @@
       "a": "gau",
       "b": "quoc",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=gw7AM40k4D8",
+      "youtubeTitle": "Holland vs England Mh Hq 2024 2nd Tecmo League Round 1 Hiệp 1",
+      "extraVideos": [
+        {
+          "title": "Holland vs England Mh Hq 2024 2nd Tecmo League Round 1 Hiệp 2",
+          "youtube": "https://www.youtube.com/watch?v=_M-Rej0n2FI",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-134",
@@ -1596,7 +1840,9 @@
       "a": "mido",
       "b": "gau",
       "x": 3,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=OBDjlwc7ytM",
+      "youtubeTitle": "Ita Gau vs Bra Mido Tecmo League 2025 Round 1"
     },
     {
       "id": "th-135",
@@ -1606,7 +1852,9 @@
       "a": "thanh",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=vlz-qUerXO4",
+      "youtubeTitle": "Eng Huy Thanh vs Hol Huy Nguyen Tecmo League 2025 Round 1"
     },
     {
       "id": "th-136",
@@ -1616,7 +1864,9 @@
       "a": "quoc",
       "b": "mr-dahi",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=kYgzoGVSwVY",
+      "youtubeTitle": "Arg Dahino vs Hol Huynh Quoc Tecmo League 2025 Round 1"
     },
     {
       "id": "th-137",
@@ -1626,7 +1876,9 @@
       "a": "bomit",
       "b": "son",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=3P0xdqvwBMU",
+      "youtubeTitle": "Arg Bomit vs Eng Minh Son Tecmo League 2025 Round 1"
     },
     {
       "id": "th-138",
@@ -1636,7 +1888,9 @@
       "a": "thanh",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=FG4dpv8gypA",
+      "youtubeTitle": "Arg Huy Thanh vs Ita Huynh Quoc Tecmo League 2025 Round 5"
     },
     {
       "id": "th-139",
@@ -1646,7 +1900,9 @@
       "a": "son",
       "b": "mr-dahi",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=bqv31lD3pQc",
+      "youtubeTitle": "Sov Dahino vs Eng Minh Son Tecmo League 2025 Round 5"
     },
     {
       "id": "th-140",
@@ -1656,7 +1912,9 @@
       "a": "huy-nguyen",
       "b": "gau",
       "x": 4,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=WT2VwGAxt04",
+      "youtubeTitle": "Hol Huy Nguyen vs Ita GauTecmo League 2025 Round 5"
     },
     {
       "id": "th-141",
@@ -1666,7 +1924,9 @@
       "a": "bomit",
       "b": "mido",
       "x": 1,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=TKTLaFa29dU",
+      "youtubeTitle": "Ita Mido vs Arg Bomit Tecmo League 2025 Round 5"
     },
     {
       "id": "th-142",
@@ -1676,7 +1936,9 @@
       "a": "mr-dahi",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=HTgbjhSpdB4",
+      "youtubeTitle": "Hol Dahino vs Eng Huy Nguyen Tecmo League 2025 Round 7"
     },
     {
       "id": "th-143",
@@ -1686,7 +1948,9 @@
       "a": "gau",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=yy8uuBE8RVw",
+      "youtubeTitle": "Arg Bomit vs Sco Gau Tecmo League 2025 Round 7"
     },
     {
       "id": "th-144",
@@ -1696,7 +1960,9 @@
       "a": "quoc",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=v1-b1LcJd8o",
+      "youtubeTitle": "Fra Huynh Quoc vs Bra Minh Son Tecmo League 2025 Round 7"
     },
     {
       "id": "th-145",
@@ -1706,7 +1972,9 @@
       "a": "mido",
       "b": "thanh",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=euTnom3hmK8",
+      "youtubeTitle": "Arg Huy Thanh vs Mido Bra Tecmo League 2025 Round 7"
     },
     {
       "id": "th-146",
@@ -1716,7 +1984,9 @@
       "a": "mr-dahi",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=e8LqfEJMc-w",
+      "youtubeTitle": "Arg Mido vs Ger Dahi Tecmo League 2025 Round 2"
     },
     {
       "id": "th-147",
@@ -1726,7 +1996,9 @@
       "a": "gau",
       "b": "son",
       "x": 3,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=nF2aD5HXhMI",
+      "youtubeTitle": "Col Gau vs Eng Minh Son Tecmo League 2025 Round 2"
     },
     {
       "id": "th-148",
@@ -1736,7 +2008,9 @@
       "a": "bomit",
       "b": "thanh",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=CqRH3CjNKNY",
+      "youtubeTitle": "Eng Huy Thanh vs Ger Bomit Tecmo League 2025 Round 2"
     },
     {
       "id": "th-149",
@@ -1746,7 +2020,9 @@
       "a": "huy-nguyen",
       "b": "quoc",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=fNQLWGJS0xo",
+      "youtubeTitle": "Bra Huy Nguyen vs Hol Huynh Quoc Tecmo League 2025 Round 2"
     },
     {
       "id": "th-150",
@@ -1756,7 +2032,9 @@
       "a": "son",
       "b": "thanh",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ZkG3y3Lxjvc",
+      "youtubeTitle": "Hol Huy Thanh vs Eng Minh Son Tecmo League 2025 Round 6"
     },
     {
       "id": "th-151",
@@ -1766,7 +2044,9 @@
       "a": "quoc",
       "b": "bomit",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=bpYUx_tMPl8",
+      "youtubeTitle": "Bra Bomit vs Eng Huynh Quoc Tecmo League 2025 Round 6"
     },
     {
       "id": "th-152",
@@ -1776,7 +2056,9 @@
       "a": "mido",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=VAzPLl30LAU",
+      "youtubeTitle": "Bra Mido vs Ger Huy Nguyen Tecmo League 2025 Round 6"
     },
     {
       "id": "th-153",
@@ -1786,7 +2068,9 @@
       "a": "gau",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=illy3Ncu0O0",
+      "youtubeTitle": "Col Gau vs Dahino Hol Tecmo League 2025 Round 6"
     },
     {
       "id": "th-154",
@@ -1796,7 +2080,9 @@
       "a": "thanh",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=ZwAYGxrMreM",
+      "youtubeTitle": "Sco Gau vs Huy Thanh Sov Tecmo League 2025 Round 4"
     },
     {
       "id": "th-155",
@@ -1806,7 +2092,9 @@
       "a": "quoc",
       "b": "mido",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=rqTnpXcpNYc",
+      "youtubeTitle": "Arg Mido vs Ita Huynh Quoc Tecmo League 2025 Round 4"
     },
     {
       "id": "th-156",
@@ -1816,7 +2104,9 @@
       "a": "bomit",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wTcVOcADNfk",
+      "youtubeTitle": "Bra Bomit vs Hol Dahino Tecmo League 2025 Round 4"
     },
     {
       "id": "th-157",
@@ -1826,7 +2116,9 @@
       "a": "huy-nguyen",
       "b": "son",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=7U6_7k4Xdkg",
+      "youtubeTitle": "Hol Huy Nguyen vs Eng Minh Son Tecmo League 2025 Round 4"
     },
     {
       "id": "th-158",
@@ -1836,7 +2128,9 @@
       "a": "huy-nguyen",
       "b": "bomit",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=mX8f5za0tEY",
+      "youtubeTitle": "Eng Huy Nguyen vs Ger Bomit Tecmo League 2025 Round 3"
     },
     {
       "id": "th-159",
@@ -1846,7 +2140,9 @@
       "a": "mr-dahi",
       "b": "thanh",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=IT_yhtTsm-0",
+      "youtubeTitle": "Hol Huy Thanh vs Dahino Bra Tecmo League 2025 Round 3"
     },
     {
       "id": "th-160",
@@ -1856,7 +2152,9 @@
       "a": "son",
       "b": "mido",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=PmKsrp8ui6E",
+      "youtubeTitle": "Sov Mido vs Ger Minh Son Tecmo League 2025 Round 3"
     },
     {
       "id": "th-161",
@@ -1866,7 +2164,9 @@
       "a": "gau",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=-kaOrKznhPM",
+      "youtubeTitle": "Col Gau vs Hol Huynh Quoc Tecmo League 2025 Round 3"
     },
     {
       "id": "th-162",
@@ -1876,7 +2176,9 @@
       "a": "gau",
       "b": "mido",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=EU-hB3ga4-s",
+      "youtubeTitle": "Sov Mido vs Col Gau Tecmo League 2025 Round 10"
     },
     {
       "id": "th-163",
@@ -1886,7 +2188,9 @@
       "a": "huy-nguyen",
       "b": "thanh",
       "x": 5,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=DliHayPf6h4",
+      "youtubeTitle": "Arg Huy Thanh vs Eng Huy Nguyen Tecmo League 2025 Round 10"
     },
     {
       "id": "th-164",
@@ -1896,7 +2200,9 @@
       "a": "mr-dahi",
       "b": "quoc",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=mpfma4YsTgU",
+      "youtubeTitle": "Bra Dahino vs Eng Huynh Quoc Tecmo League 2025 Round 10"
     },
     {
       "id": "th-165",
@@ -1906,7 +2212,9 @@
       "a": "son",
       "b": "bomit",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=hrvg0gwMTxA",
+      "youtubeTitle": "Ger Bomit vs Bra Minh Son Tecmo League 2025 Round 10"
     },
     {
       "id": "th-166",
@@ -1916,7 +2224,9 @@
       "a": "quoc",
       "b": "thanh",
       "x": 3,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=hPQuDagwMRc",
+      "youtubeTitle": "Arg Huy Thanh vs Fra Huynh Quoc Tecmo League 2025 Round 9"
     },
     {
       "id": "th-167",
@@ -1926,7 +2236,9 @@
       "a": "mr-dahi",
       "b": "son",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=ImRX8OA-pOE",
+      "youtubeTitle": "Hol Dahino vs Ger Minh Son Tecmo League 2025 Round 9"
     },
     {
       "id": "th-168",
@@ -1936,7 +2248,9 @@
       "a": "gau",
       "b": "huy-nguyen",
       "x": 0,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=D2fHU0kNSt4",
+      "youtubeTitle": "Eng Huy Nguyen vs Sco GauTecmo League 2025 Round 9"
     },
     {
       "id": "th-169",
@@ -1946,7 +2260,9 @@
       "a": "mido",
       "b": "bomit",
       "x": 2,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=BYS59vFsz7Q",
+      "youtubeTitle": "Hol Mido vs Arg Bomit Tecmo League 2025 Round 9"
     },
     {
       "id": "th-170",
@@ -1956,7 +2272,9 @@
       "a": "huy-nguyen",
       "b": "mr-dahi",
       "x": 2,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=iB8a6s95ha8",
+      "youtubeTitle": "Hol Dahino vs Ita Huy Nguyen Tecmo League 2025 Round 14"
     },
     {
       "id": "th-171",
@@ -1966,7 +2284,9 @@
       "a": "bomit",
       "b": "gau",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=sW2-bQUWrss",
+      "youtubeTitle": "Ger Bomit vs Col Gau Tecmo League 2025 Round 14"
     },
     {
       "id": "th-172",
@@ -1976,7 +2296,9 @@
       "a": "son",
       "b": "quoc",
       "x": 2,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=l_B7FsT230Q",
+      "youtubeTitle": "Eng Huynh Quoc vs Ger Minh Son Tecmo League 2025 Round 14"
     },
     {
       "id": "th-173",
@@ -1986,7 +2308,9 @@
       "a": "thanh",
       "b": "mido",
       "x": 0,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=uoHEZceHOoM",
+      "youtubeTitle": "Ger Huy Thanh vs Mido Ita Tecmo League 2025 Round 14"
     },
     {
       "id": "th-174",
@@ -1996,7 +2320,9 @@
       "a": "mido",
       "b": "mr-dahi",
       "x": 0,
-      "y": 3
+      "y": 3,
+      "youtube": "https://www.youtube.com/watch?v=85HovuTZKHo",
+      "youtubeTitle": "Bra Dahi vs Hol Mido Tecmo League 2025 Round 12"
     },
     {
       "id": "th-175",
@@ -2006,7 +2332,9 @@
       "a": "son",
       "b": "gau",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=ObLfGRFwqgo",
+      "youtubeTitle": "Sco Gau vs Ger Minh Son Tecmo League 2025 Round 12"
     },
     {
       "id": "th-176",
@@ -2016,7 +2344,9 @@
       "a": "thanh",
       "b": "bomit",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=A8np7njUw74",
+      "youtubeTitle": "Eng Huy Thanh vs Bra Bomit Tecmo League 2025 Round 12"
     },
     {
       "id": "th-177",
@@ -2026,7 +2356,9 @@
       "a": "quoc",
       "b": "huy-nguyen",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=B03CVfJOY3A",
+      "youtubeTitle": "Ita Huy Nguyen vs Eng Huynh Quoc Tecmo League 2025 Round 12"
     },
     {
       "id": "th-178",
@@ -2036,7 +2368,9 @@
       "a": "thanh",
       "b": "son",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=aswVEZ2LWEc",
+      "youtubeTitle": "Hol Huy Thanh vs Ger Minh Son Tecmo League 2025 Round 13"
     },
     {
       "id": "th-179",
@@ -2046,7 +2380,16 @@
       "a": "bomit",
       "b": "quoc",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=pvYqFggPrk0",
+      "youtubeTitle": "Sov Bomit vs Arg Huynh Quoc Tecmo League 2025 Round 13 1st Half",
+      "extraVideos": [
+        {
+          "title": "Sov Bomit vs Arg Huynh Quoc Tecmo League 2025 Round 13 2nd Half",
+          "youtube": "https://www.youtube.com/watch?v=Q91_--j5F3A",
+          "label": "Hiệp 2"
+        }
+      ]
     },
     {
       "id": "th-180",
@@ -2056,7 +2399,9 @@
       "a": "huy-nguyen",
       "b": "mido",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=YPNjmUU4K1w",
+      "youtubeTitle": "Arg Mido vs Hol Huy Nguyen Tecmo League 2025 Round 13"
     },
     {
       "id": "th-181",
@@ -2066,7 +2411,9 @@
       "a": "mr-dahi",
       "b": "gau",
       "x": 1,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=va9qxy6NsW8",
+      "youtubeTitle": "Sco Gau vs Dahino Sov Tecmo League 2025 Round 13"
     },
     {
       "id": "th-182",
@@ -2076,7 +2423,9 @@
       "a": "gau",
       "b": "thanh",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=HBeybjMNJAU",
+      "youtubeTitle": "Sco Gau vs Sov Huy Thanh Tecmo League 2025 Round 11"
     },
     {
       "id": "th-183",
@@ -2086,7 +2435,9 @@
       "a": "mido",
       "b": "quoc",
       "x": 0,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=8KnJE44roXA",
+      "youtubeTitle": "Bra Mido vs Eng Huynh Quoc Tecmo League 2025 Round 11"
     },
     {
       "id": "th-184",
@@ -2096,7 +2447,9 @@
       "a": "mr-dahi",
       "b": "bomit",
       "x": 1,
-      "y": 1
+      "y": 1,
+      "youtube": "https://www.youtube.com/watch?v=a6LMlXSh894",
+      "youtubeTitle": "Ger Bomit vs Ita Dahino Tecmo League 2025 Round 11"
     },
     {
       "id": "th-185",
@@ -2106,7 +2459,9 @@
       "a": "son",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=vXARTvrM7Nk",
+      "youtubeTitle": "Uru Huy Nguyen vs Ger Minh Son Tecmo League 2025 Round 11"
     },
     {
       "id": "th-186",
@@ -2116,7 +2471,9 @@
       "a": "bomit",
       "b": "huy-nguyen",
       "x": 1,
-      "y": 4
+      "y": 4,
+      "youtube": "https://www.youtube.com/watch?v=LaIOsYxoKX4",
+      "youtubeTitle": "Ita Huy Nguyen vs Arg Bomit Tecmo League 2025 Round 8"
     },
     {
       "id": "th-187",
@@ -2126,7 +2483,9 @@
       "a": "thanh",
       "b": "mr-dahi",
       "x": 1,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=AoUNTVvOjFc",
+      "youtubeTitle": "Hol Dahi vs Huy Thanh Ita Tecmo League 2025 Round 8"
     },
     {
       "id": "th-188",
@@ -2136,7 +2495,9 @@
       "a": "mido",
       "b": "son",
       "x": 4,
-      "y": 0
+      "y": 0,
+      "youtube": "https://www.youtube.com/watch?v=qaEVx4POrSA",
+      "youtubeTitle": "Uru Mido vs Ita Minh Son Tecmo League 2025 Round 8"
     },
     {
       "id": "th-189",
@@ -2146,7 +2507,9 @@
       "a": "quoc",
       "b": "gau",
       "x": 2,
-      "y": 2
+      "y": 2,
+      "youtube": "https://www.youtube.com/watch?v=wUUoTMiueVc",
+      "youtubeTitle": "Sco Gau vs Fra Huynh Quoc Tecmo League 2025 Round 8"
     },
     {
       "id": "th-190",
