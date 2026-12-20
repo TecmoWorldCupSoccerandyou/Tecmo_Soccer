@@ -183,6 +183,8 @@ def build(d=None, out=Path("docs")):
         if path.startswith("giai-dau/") and path != "giai-dau/":
             stylesheet = "style.css?v=cup-mobile-2"
             script = "app.js?v=cup-mobile-2"
+        if path.startswith("giai-dau/") or (path.startswith("game-thu/") and path != "game-thu/"):
+            script = "app.js?v=player-honours-6"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
