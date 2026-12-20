@@ -174,7 +174,7 @@ def build(d=None, out=Path("docs")):
         social = '<div id="ket-noi" class="wrap" style="display:grid;justify-content:end;gap:5px;padding-block:8px"><a class="fb" href="https://www.facebook.com/groups/1146202939688745/" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">f</b>Nhóm Facebook</a><a class="fb" href="https://www.youtube.com/@Tecmo_WorldCup_Soccer_NES" target="_blank" rel="noopener noreferrer"><b style="background:#c00;font:15px/27px Arial" aria-hidden="true">▶</b>Kênh YouTube</a></div>' if not path else ""
         if not path:
             script = "app.js?v=ket-noi-youtube-2"
-        stylesheet = "style.css?v=bang-vang-columns-1" if path == "giai-dau/" else "style.css"
+        stylesheet = "style.css?v=bang-vang-links-2" if path == "giai-dau/" else "style.css"
         if path.startswith("game-thu/") and path != "game-thu/":
             stylesheet = "style.css?v=profile-wrap-5"
             script = "app.js?v=profile-wrap-5"
