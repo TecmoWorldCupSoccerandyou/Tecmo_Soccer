@@ -764,7 +764,7 @@ function league() {
             group(ms.filter(m=>!/^((vòng )?bảng)/i.test(m.round)), (m) => m.round).sort((a,b)=>ms.indexOf(a[1][0])-ms.indexOf(b[1][0]))
               .map(
                 ([r, a]) =>
-                  `<div><h3>${esc(r)}</h3>${a.map((m) => "<p>" + score(m) + "</p>").join("")}</div>`,
+                  `<div><h3>${esc(r)}</h3>${a.map(m => `<p><span>${score(m)}</span> ${ext(m.youtube || V.find(v => v.match === m.id)?.youtube, "▶ Xem", "match-clip")}</p>`).join("")}</div>`,
               )
               .join("") +
             "</div>",
