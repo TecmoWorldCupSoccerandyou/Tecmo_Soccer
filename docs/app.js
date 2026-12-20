@@ -279,10 +279,11 @@ function chronicleEventId(e) {
   return aliases[season] || E.find(event => norm(event.name) === norm(season))?.id;
 }
 
-function chronicleLink(e) {
+function chronicleLink(e, playerId = "") {
   const id = chronicleEventId(e);
   const href = id ? "giai-dau/" + id + "/" : "giai-dau/?archive=" + encodeURIComponent(e.name);
-  return `<a href="${esc(href)}">${esc(e.name)}</a>`;
+  const filter = playerId ? (id ? "?" : "&") + "player=" + encodeURIComponent(playerId) : "";
+  return `<a href="${esc(href + filter)}"${playerId ? ' style="color:var(--blue);text-decoration:underline"' : ""}>${esc(e.name)}</a>`;
 }
 
 function chronicleArticle(e, linked = true) {
@@ -672,10 +673,10 @@ function profileHonours(player) {
   }));
 }
 
-function honoursList(groups) {
+function honoursList(groups, playerId) {
   return groups.map(({label, events}, index) => {
     const number = index + 1;
-    const items = events.map((e, i) => `<li>${number}.${i + 1} ${esc(e.name)}</li>`).join("");
+    const items = events.map((e, i) => `<li>${number}.${i + 1} ${chronicleLink(e, playerId)}</li>`).join("");
     return `<h3>${number}. ${label}</h3>${items ? `<ol style="list-style:none;padding-left:1em">${items}</ol>` : "<p>Chưa ghi nhận.</p>"}`;
   }).join("");
 }
@@ -715,7 +716,7 @@ function profile() {
           [ms.length, "Trận"],
           [honours[0].events.length, "Vô địch"],
         ]) +
-        honoursList(honours) +
+        honoursList(honours, o.id) +
         (p.n
           ? playerResults(p) + standings([p]) +
             `<p>Thắng ${p.percent}% · ${p.avg} bàn/trận · Chuỗi thắng ${p.best} · Chuỗi bất bại dài nhất ${p.unbeaten} trận</p>`
@@ -738,6 +739,12 @@ function profile() {
   );
 }
 function league() {
+  const player = P.find(p => p.id === q.get("player"));
+  if (player) {
+    const playerMatches = M.filter(m => m.event === id && has(m, player.id));
+    return section(esc(event(id)), `<p><a href="giai-dau/${esc(id)}/">Xem toàn bộ giải</a></p>`) +
+      section("Các trận của " + esc(player.name), matches(playerMatches));
+  }
   const o = find(E, id),
     ms = M.filter((m) => m.event === id),
     results = ms.filter((m) => m.x != null);
@@ -957,7 +964,9 @@ function content() {
     if (entry) {
       const target = chronicleEventId(entry);
       if (target) location.replace(new URL("giai-dau/" + target + "/", document.baseURI));
-      return chronicleArticle(entry, false);
+      const player = P.find(p => p.id === q.get("player"));
+      return chronicleArticle(entry, false) + (player
+        ? section("Các trận của " + esc(player.name), "<p>Chưa có dữ liệu trận đấu của giải này.</p>") : "");
     }
   }
   if (page === "giai-dau")
