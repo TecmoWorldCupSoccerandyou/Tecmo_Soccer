@@ -196,11 +196,17 @@ const standings = (ps) =>
   );
 const score = (m) =>
   `${link(m.a)} <b>${m.x == null ? "–" : m.x + " : " + m.y}</b> ${link(m.b)}`;
+function inMiniLeagueRoundOrder(matches) {
+  const isMiniRound = m => m.event === "mini-league-2026" && /^[AC]\d+$/.test(m.round);
+  const rounds = matches.filter(isMiniRound).sort((a, b) => Number(a.round.slice(1)) - Number(b.round.slice(1)));
+  let index = 0;
+  return matches.map(m => isMiniRound(m) ? rounds[index++] : m);
+}
 const matches = (ms) =>
   ms.length
     ? table(
         ["Ngày / năm", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
-        ms.flatMap((m) => [[
+        inMiniLeagueRoundOrder(ms).flatMap((m) => [[
           date(m.date),
           eventLink(m.event),
           esc(m.round),
@@ -651,7 +657,7 @@ function honoursList(groups) {
 
 function profileVideos(ms) {
   const clipRows = [];
-  for (const m of [...ms].reverse()) {
+  for (const m of inMiniLeagueRoundOrder([...ms].reverse())) {
     if (m.youtube) clipRows.push([eventLink(m.event), score(m), esc(m.youtubeTitle || m.round), ext(m.youtube, "▶ Xem clip")]);
     for (const v of m.extraVideos || []) {
       clipRows.push([eventLink(m.event), score(m), esc(v.title || v.label), ext(v.youtube, "▶ Xem clip")]);
