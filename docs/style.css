@@ -678,3 +678,19 @@ section {
   #bang-vang th, #bang-vang td { padding: 6px 3px; }
   #bang-vang table { font-size: 12px; }
 }
+
+.profile-video-table {
+  table-layout: fixed;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.profile-video-table th button { white-space: normal; max-width: 100%; }
+.profile-video-table th:last-child { width: 5.5em; }
+.profile-video-table th:nth-last-child(2) { width: 30%; }
+.profile-video-table td { vertical-align: top; }
+@media (max-width: 640px) {
+  .profile-video-table { font-size: 12px; }
+  .profile-video-table :is(td, th) { padding: 7px 3px; }
+  .profile-video-table th:last-child { width: 4em; }
+  .profile-video-table th:nth-last-child(2) { width: 23%; }
+}
