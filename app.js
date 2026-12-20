@@ -196,17 +196,28 @@ const standings = (ps) =>
   );
 const score = (m) =>
   `${link(m.a)} <b>${m.x == null ? "–" : m.x + " : " + m.y}</b> ${link(m.b)}`;
-function inMiniLeagueRoundOrder(matches) {
-  const isMiniRound = m => m.event === "mini-league-2026" && /^[AC]\d+$/.test(m.round);
-  const rounds = matches.filter(isMiniRound).sort((a, b) => Number(a.round.slice(1)) - Number(b.round.slice(1)));
-  let index = 0;
-  return matches.map(m => isMiniRound(m) ? rounds[index++] : m);
+function inLeagueRoundOrder(matches) {
+  const ordered = [...matches];
+  for (const event of ["mini-league-2026", "league-2-2024"]) {
+    const slots = [];
+    const rounds = [];
+    matches.forEach((match, index) => {
+      if (match.event === event && /^(?:[AC]|Round )\d+$/.test(match.round)) {
+        slots.push(index);
+        rounds.push(match);
+      }
+    });
+    const number = match => Number(match.round.match(/\d+$/)[0]);
+    rounds.sort((a, b) => number(a) - number(b));
+    slots.forEach((slot, i) => { ordered[slot] = rounds[i]; });
+  }
+  return ordered;
 }
 const matches = (ms) =>
   ms.length
     ? table(
         ["Ngày / năm", "Giải", "Vòng", "Trận đấu", "Đội bóng", "Video"],
-        inMiniLeagueRoundOrder(ms).flatMap((m) => [[
+        inLeagueRoundOrder(ms).flatMap((m) => [[
           date(m.date),
           eventLink(m.event),
           esc(m.round),
@@ -683,7 +694,7 @@ function honoursList(groups, playerId) {
 
 function profileVideos(ms) {
   const clipRows = [];
-  for (const m of inMiniLeagueRoundOrder([...ms].reverse())) {
+  for (const m of inLeagueRoundOrder([...ms].reverse())) {
     if (m.youtube) clipRows.push([eventLink(m.event), score(m), esc(m.youtubeTitle || m.round), ext(m.youtube, "▶ Xem clip")]);
     for (const v of m.extraVideos || []) {
       clipRows.push([eventLink(m.event), score(m), esc(v.title || v.label), ext(v.youtube, "▶ Xem clip")]);
