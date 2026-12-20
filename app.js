@@ -268,6 +268,31 @@ const chronicleGroups = [...db.chronicle].reverse().map(group => ({
   events: latestChronicleEvents(group.events),
 }));
 
+function chronicleEventId(e) {
+  const season = chronicleSeason(e.name);
+  const aliases = {
+    "U23 Asian": "u23-asian-2026",
+    "Knock out Champion Leauge 2026": "cpl-ko-2026",
+    "World Cup 2026": "wc-2026",
+    "Intercontinental One night Cup": "intercontinental-one-night-cup-2026",
+  };
+  return aliases[season] || E.find(event => norm(event.name) === norm(season))?.id;
+}
+
+function chronicleLink(e) {
+  const id = chronicleEventId(e);
+  const href = id ? "giai-dau/" + id + "/" : "giai-dau/?archive=" + encodeURIComponent(e.name);
+  return `<a href="${esc(href)}">${esc(e.name)}</a>`;
+}
+
+function chronicleArticle(e, linked = true) {
+  const podium = [["Vô địch", e.champion], ["Á quân", e.runner], ["Hạng ba", e.third]]
+            .map(([rank, player]) => `<li>${rank}: ${player ? esc(player) : "Chưa ghi nhận"}</li>`).join("");
+          return `<article class="timeline"><b>${esc(e.period)}</b><h3>${linked ? chronicleLink(e) : esc(e.name)}</h3>
+            <p><strong>Thể thức</strong> · ${esc(e.format)}</p><ul>${podium}</ul>
+            ${e.moment ? "<h4>Khoảnh khắc đáng nhớ</h4>" + e.moment.split(/\n+/).map(line => `<p>${esc(line)}</p>`).join("") : ""}</article>`;
+}
+
 function tournamentHonours() {
   const rank = value => {
     if (!value) return "—";
@@ -277,7 +302,7 @@ function tournamentHonours() {
   };
   const tables = chronicleGroups.map(group =>
     `<h3>${esc(group.title)}</h3><div class="scroll"><table><thead><tr><th>Thời gian</th><th>Giải đấu</th><th>Thể thức giải đấu</th><th>Hạng 1</th><th>Hạng 2</th><th>Hạng 3</th></tr></thead><tbody>${group.events.map(e =>
-      `<tr><td>${esc(e.period)}</td><th scope="row">${esc(e.name)}</th><td>${esc(e.format || "—")}</td><td>${rank(e.champion)}</td><td>${rank(e.runner)}</td><td>${rank(e.third)}</td></tr>`
+      `<tr><td>${esc(e.period)}</td><th scope="row">${chronicleLink(e)}</th><td>${esc(e.format || "—")}</td><td>${rank(e.champion)}</td><td>${rank(e.runner)}</td><td>${rank(e.third)}</td></tr>`
     ).join("")}</tbody></table></div>`
   ).join("");
   return `<section id="bang-vang"><div class="heading"><h2>Bảng vàng xếp hạng các game thủ</h2></div>${tables}<p>— Chưa ghi nhận thứ hạng trong Biên niên sử.</p></section>`;
@@ -927,6 +952,14 @@ function content() {
     return id
       ? profile()
       : people;
+  if (page === "giai-dau" && !id && q.has("archive")) {
+    const entry = chronicleGroups.flatMap(g => g.events).find(e => e.name === q.get("archive"));
+    if (entry) {
+      const target = chronicleEventId(entry);
+      if (target) location.replace(new URL("giai-dau/" + target + "/", document.baseURI));
+      return chronicleArticle(entry, false);
+    }
+  }
   if (page === "giai-dau")
     return id
       ? league()
@@ -948,13 +981,7 @@ function content() {
   if (page === "lich-su")
     return "<h1>Biên niên sử các nhà vô địch</h1>" + chronicleGroups.map(group =>
       section(group.title, (group.intro ? `<p>${esc(group.intro)}</p>` : "") +
-        group.events.map(e => {
-          const podium = [["Vô địch", e.champion], ["Á quân", e.runner], ["Hạng ba", e.third]]
-            .map(([rank, player]) => `<li>${rank}: ${player ? esc(player) : "Chưa ghi nhận"}</li>`).join("");
-          return `<article class="timeline"><b>${esc(e.period)}</b><h3>${esc(e.name)}</h3>
-            <p><strong>Thể thức</strong> · ${esc(e.format)}</p><ul>${podium}</ul>
-            ${e.moment ? "<h4>Khoảnh khắc đáng nhớ</h4>" + e.moment.split(/\n+/).map(line => `<p>${esc(line)}</p>`).join("") : ""}</article>`;
-        }).join(""))
+        group.events.map(e => chronicleArticle(e)).join(""))
     ).join("") + (db.history.length ? section("Các cột mốc", db.history.map(o =>
       `<article class="timeline"><b>${date(o.date)}</b><h3>${esc(o.title)}</h3>${img(o)}${esc(o.body)} ${eventLink(o.event)} ${(o.players || []).map(link).join(", ")} ${o.match ? score(find(M, o.match)) : ""}</article>`
     ).join("")) : "");

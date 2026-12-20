@@ -1,6 +1,6 @@
 import json, html, shutil, re
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 from datetime import date
 
 root = "https://tecmoworldcupsoccerandyou.github.io/Tecmo_Soccer/"
@@ -145,7 +145,7 @@ def honours_table(data):
             if not seasons or seasons[-1][0] != key:
                 seasons.append((key, []))
             cells = "".join("<td>" + esc(event.get(k) or "—") + "</td>" for k in ("format", "champion", "runner", "third"))
-            seasons[-1][1].append(f'<tr><td>{esc(event["period"])}</td><th scope="row">{esc(event["name"])}</th>{cells}</tr>')
+            seasons[-1][1].append(f'<tr><td>{esc(event["period"])}</td><th scope="row"><a href="giai-dau/?archive={quote(event["name"])}">{esc(event["name"])}</a></th>{cells}</tr>')
         title = re.sub(r"(15|30|45)p?/hiệp", r"\1 phút/hiệp", group["title"])
         rows = "".join(row for _, season in reversed(seasons) for row in season)
         columns = "".join(f'<th scope="col">{name}</th>' for name in ("Thời gian", "Giải đấu", "Thể thức giải đấu", "Hạng 1", "Hạng 2", "Hạng 3"))
@@ -178,6 +178,8 @@ def build(d=None, out=Path("docs")):
         if path.startswith("game-thu/") and path != "game-thu/":
             stylesheet = "style.css?v=profile-wrap-5"
             script = "app.js?v=profile-wrap-5"
+        if path in ("lich-su/", "giai-dau/"):
+            script = "app.js?v=tournament-links-1"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
