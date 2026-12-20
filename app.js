@@ -139,8 +139,9 @@ const roster = (ps) =>
     ? `<div class="grid">${ps.map((p) => `<a class="player" href="game-thu/${p.id}/">${avatar(p.id)}${esc(p.name)}</a>`).join("")}</div>`
     : empty("game thủ");
 function table(head, data) {
+  const videoClass = page === "game-thu" && head.at(-1) === "Video" ? ' class="profile-video-table"' : "";
   return data.length
-    ? `<div class="scroll"><table><thead><tr>${head.map((h) => `<th><button>${h} ↕</button></th>`).join("")}</tr></thead><tbody>${data.map((row) => `<tr>${row.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
+    ? `<div class="scroll"><table${videoClass}><thead><tr>${head.map((h) => `<th><button>${h} ↕</button></th>`).join("")}</tr></thead><tbody>${data.map((row) => `<tr>${row.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
     : empty();
 }
 document.addEventListener("click", (e) => {
