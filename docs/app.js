@@ -1,5 +1,5 @@
 import { rows, goals, margin, has, sum, rate, pct } from "./stats.js";
-const db = await fetch("data.json").then((r) => r.json());
+const db = await fetch("data.json?v=league-rounds-2024-2", { cache: "no-cache" }).then((r) => r.json());
 const { players: P, events: E, posts: A, videos: V, matches: M } = db;
 const byDate = (a, b) => a.date.localeCompare(b.date);
 M.sort(byDate);
