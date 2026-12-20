@@ -700,3 +700,14 @@ section {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+@media (max-width: 800px) {
+  .bracket {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    white-space: normal;
+  }
+  .bracket p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+  .bracket .match-clip { margin-inline-start: auto; }
+}
