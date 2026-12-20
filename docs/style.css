@@ -694,3 +694,9 @@ section {
   .profile-video-table th:last-child { width: 4em; }
   .profile-video-table th:nth-last-child(2) { width: 23%; }
 }
+
+#bang-vang th[scope="row"] a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
