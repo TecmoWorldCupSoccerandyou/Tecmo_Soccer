@@ -180,6 +180,9 @@ def build(d=None, out=Path("docs")):
             script = "app.js?v=profile-wrap-5"
         if path in ("lich-su/", "giai-dau/"):
             script = "app.js?v=tournament-links-1"
+        if path.startswith("giai-dau/") and path != "giai-dau/":
+            stylesheet = "style.css?v=cup-mobile-2"
+            script = "app.js?v=cup-mobile-2"
         folder = out / path
         folder.mkdir(parents=True, exist_ok=True)
         url = root + path
