@@ -62,7 +62,7 @@ const nav = {
   "game-thu": "Game thủ",
   "doi-dau": "Đối đầu",
   "thong-ke": "Thống kê",
-  "khoanh-khac-an-tuong": "Khoảnh khắc ấn tượng",
+  "khoanh-khac-an-tuong": "Những trận cầu lịch sử, khoảng khắc ấn tượng",
   "tecmo-va-khoa-hoc": "Tecmo và khoa học",
   "goc-hai-huoc-va-an-tuong": "Góc Hài hước",
   video: "Video",
@@ -793,6 +793,20 @@ function league() {
     section("Video", videos(V.filter((a) => tournament(a) === id)))
   );
 }
+const historicRows = page === "khoanh-khac-an-tuong" ? (await import("./historic-matches.js")).default : [];
+function historicMatches() {
+  const labels = ["Thời gian", "Giải đấu", "Vòng đấu", "Khoảng khắc ấn tượng", "Game thủ + Tỷ số", "Tên clip YouTube", "Xem"];
+  const body = historicRows.map(([year, event, round, moment, first, score, second, title, url]) => {
+    const cells = [year, event, round, moment, [first, score || "–", second].join(" "), title];
+    return "<tr>" + cells.map((value, i) => `<td data-label="${labels[i]}">${esc(value)}</td>`).join("") +
+      `<td data-label="Video">${ext(url, "▶ Xem", "btn")}</td></tr>`;
+  }).join("");
+  return section("1. Những trận cầu lịch sử", `<style>
+    .historic-table{width:100%;min-width:0;white-space:normal}
+    .historic-table td{white-space:normal;overflow-wrap:anywhere;vertical-align:top}
+    @media(max-width:720px){.historic-table,.historic-table tbody,.historic-table tr{display:block}.historic-table thead{display:none}.historic-table tr{margin-bottom:1rem}.historic-table td{display:grid;grid-template-columns:7rem 1fr;gap:.5rem}.historic-table td:before{content:attr(data-label);font-weight:bold}.historic-table td:empty{display:none}}
+  </style><table class="historic-table"><thead><tr>${labels.map(v=>"<th>"+v+"</th>").join("")}</tr></thead><tbody>${body}</tbody></table>`);
+}
 const channels = {"khoanh-khac-an-tuong": "featured", "tecmo-va-khoa-hoc": "science", "goc-hai-huoc-va-an-tuong": "humor"};
 const news = page === "tin-tuc" || Object.hasOwn(channels, page),
   stats = page === "thong-ke",
@@ -942,7 +956,7 @@ function content() {
     );
   }
   if (news || vid || stats || h2h)
-    return `<h1>${nav[page]}</h1>${news && !hideTopics ? topics() : ""}${filters()}<div id="result"></div>`;
+    return `<h1>${nav[page]}</h1>${page === "khoanh-khac-an-tuong" ? historicMatches() + "<h2>2. Những khoảng khắc ấn tượng</h2>" : ""}${news && !hideTopics ? topics() : ""}${filters()}<div id="result"></div>`;
   const term = norm(q.get("q") || "");
   const filtered = (a) =>
     a.filter((o) =>

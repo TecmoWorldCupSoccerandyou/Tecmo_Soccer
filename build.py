@@ -161,7 +161,7 @@ def build(d=None, out=Path("docs")):
     out.mkdir(parents=True)
     (out / ".nojekyll").touch()
     shutil.copytree("assets", out / "assets")
-    for f in ["app.js", "stats.js", "style.css"]:
+    for f in ["app.js", "stats.js", "style.css", "historic-matches.js"]:
         shutil.copy(f, out)
     (out / "data.json").write_text(json.dumps(d, ensure_ascii=False, allow_nan=False), encoding="utf8")
     urls = []
@@ -197,6 +197,8 @@ def build(d=None, out=Path("docs")):
             desc
             or "Tin tức, hồ sơ game thủ, kết quả, thống kê và lịch sử cộng đồng Tecmo Việt Nam."
         )
+        if path == "khoanh-khac-an-tuong/":
+            script = "app.js?v=historic-matches-1"
         (folder / "index.html").write_text(
             f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="/Tecmo_Soccer/">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
@@ -230,7 +232,7 @@ def build(d=None, out=Path("docs")):
             "Game thủ",
             "Đối đầu",
             "Thống kê",
-            "Khoảnh khắc ấn tượng",
+            "Những trận cầu lịch sử, khoảng khắc ấn tượng",
             "Tecmo và khoa học",
             "Góc Hài hước",
             "Video",
