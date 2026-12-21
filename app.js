@@ -793,7 +793,7 @@ function league() {
     section("Video", videos(V.filter((a) => tournament(a) === id)))
   );
 }
-const historicRows = page === "khoanh-khac-an-tuong" ? (await import("./historic-matches.js?v=2")).default : [];
+const historicRows = page === "khoanh-khac-an-tuong" ? (await import("./historic-matches.js?v=3")).default : [];
 function historicMatches() {
   const items = historicRows.map((match, index) => {
     const {year, event, round, first, score, second, moment, clips} = match;
@@ -803,7 +803,7 @@ function historicMatches() {
     const roundTitle = {CK: "Chung kết", BK2: "Bán kết 2", "Round 7": "Vòng 7", "vòng Tứ kết": "Tứ kết"}[round] || round[0].toUpperCase() + round.slice(1);
     return `<article class="historic-match"><h3>Trận ${index + 1}. ${esc(roundTitle)} ${esc(event)} · ${esc(first)} ${esc(score)} ${esc(second)}</h3>
       <p>Năm ${esc(year)}</p><h4>Khoảnh khắc đáng nhớ</h4><p>${esc(moment)}</p>
-      <ul aria-label="Clip YouTube">${videos}</ul></article>`;
+      <p>${ext(match.facebook, match.facebookLabel || "Đọc bài trên Facebook", "btn")}</p><ul aria-label="Clip YouTube">${videos}</ul></article>`;
   }).join("");
   return section("1. Những trận cầu lịch sử", `<style>
     .historic-match{overflow-wrap:anywhere;padding-block:1rem}

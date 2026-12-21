@@ -12,7 +12,8 @@ export default [
         "title": "League 2 2026 Final Gau ita vs Quoc hol",
         "url": "https://www.youtube.com/watch?v=ZFoVl6jbRn8"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1941142163528148/"
   },
   {
     "year": "2026",
@@ -27,7 +28,8 @@ export default [
         "title": "Offline Daton Cup 2026 Final 1st leg Gau arg vs Mido hol",
         "url": "https://www.youtube.com/watch?v=aUUFZduSEuY"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1839758913666474/"
   },
   {
     "year": "2026",
@@ -42,7 +44,8 @@ export default [
         "title": "Offline Daton Cup 2026 Final 2nd leg Gau eng vs Mido bra",
         "url": "https://www.youtube.com/watch?v=xb4vQGVUDyU"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1839758913666474/"
   },
   {
     "year": "2026",
@@ -69,7 +72,8 @@ export default [
         "title": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap bàn thắng vàng 2",
         "url": "https://www.youtube.com/watch?v=URSSg7aATm4"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1CwXScrCyE/"
   },
   {
     "year": "2026",
@@ -84,7 +88,8 @@ export default [
         "title": "Union Cup 2026 Final Hà Nội T&T Mido Pol vs Nam Định Gau Jap",
         "url": "https://www.youtube.com/watch?v=7Bp0lpsHMaw"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1809681096674256/"
   },
   {
     "year": "2026",
@@ -99,7 +104,8 @@ export default [
         "title": "WC 2026 R 16 3 Bồ Đào Nha Mido uru vs Spain Dahi hol",
         "url": "https://www.youtube.com/watch?v=m31NFZogLxc"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1733997987575901/"
   },
   {
     "year": "2026",
@@ -126,7 +132,8 @@ export default [
         "title": "WC 2026 QF3 Scotland Quoc sco  Ghana Gau col Bàn thắng vàng 2",
         "url": "https://www.youtube.com/watch?v=qOQmkST7Df8"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1735704284071938/"
   },
   {
     "year": "2026",
@@ -141,7 +148,8 @@ export default [
         "title": "WC 2026 Final Nhật Bản Dahi đội phụ ita vs Ghana Gau đội chính bra",
         "url": "https://www.youtube.com/watch?v=br8manVbDo4"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1753258392316527/"
   },
   {
     "year": "2026",
@@ -156,7 +164,8 @@ export default [
         "title": "C1 2026 Chung kết Mr Huy B Leverkusen bra vs Mr Dahi Galatasaray hol",
         "url": "https://www.youtube.com/watch?v=pnBgo1CTYoY"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1710115306630836/"
   },
   {
     "year": "2026",
@@ -171,7 +180,8 @@ export default [
         "title": "Cúp chào xuân Ất tỵ Chung kết Mido col vs Mr Huy spa",
         "url": "https://www.youtube.com/watch?v=CzNG_3PyK6A"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1671286117180422/"
   },
   {
     "year": "2026",
@@ -186,7 +196,8 @@ export default [
         "title": "U23 Asian 2026 SF2 Vietnam Bomit sov vs Iran Gau eng",
         "url": "https://www.youtube.com/watch?v=k3GpuzIrnq0"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1661829314792769/"
   },
   {
     "year": "2026",
@@ -201,7 +212,8 @@ export default [
         "title": "U23 Asian 2026 Final Mr Huy Qatar kor vs Bomit Việt Nam sov",
         "url": "https://www.youtube.com/watch?v=MFaKYEyP9NA"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1662999121342455/"
   },
   {
     "year": "2026",
@@ -216,7 +228,8 @@ export default [
         "title": "Mido arg vs Huy hol Tecmo League 2026 a5",
         "url": "https://www.youtube.com/watch?v=OukLDbBSTc4"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1KY5L7HZDt/"
   },
   {
     "year": "2026",
@@ -235,7 +248,8 @@ export default [
         "title": "Thanh sov vs Huy col Tecmo League 2026 c18 H1",
         "url": "https://www.youtube.com/watch?v=7wjkpskpvvk"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/groups/1146202939688745/posts/1665157494459951/"
   },
   {
     "year": "2025",
@@ -250,7 +264,8 @@ export default [
         "title": "Super Cup 2025 Uru mido vs Holland khách mời dahi Chung kết",
         "url": "https://www.youtube.com/watch?v=oQ5se7eNaFA"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17bCpRc8W9/"
   },
   {
     "year": "2025",
@@ -265,7 +280,8 @@ export default [
         "title": "Mido jap vs Thanh uru Tecmo League 3 2025",
         "url": "https://www.youtube.com/watch?v=UjihM1tdL7M"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1ErCB5Vtkw/"
   },
   {
     "year": "2025",
@@ -280,7 +296,8 @@ export default [
         "title": "Thanh eng vs Si sov Tecmo League 3 2025",
         "url": "https://www.youtube.com/watch?v=-Y3E4vFF5Fg"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1ESDYaeChE/"
   },
   {
     "year": "2025",
@@ -303,7 +320,8 @@ export default [
         "title": "Bomit ger vs Son arg Tecmo League 3 2025 lượt về có điện lại",
         "url": "https://www.youtube.com/watch?v=fAbnqC34sEA"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17bBucWmuw/"
   },
   {
     "year": "2025",
@@ -318,7 +336,8 @@ export default [
         "title": "Mi hol vs Dahi arg Tecmo League 3 2025",
         "url": "https://www.youtube.com/watch?v=jy5f6NTVe64"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1HEkN7Ex5v/"
   },
   {
     "year": "2025",
@@ -333,7 +352,8 @@ export default [
         "title": "Copa America Open Final lượt đi Brazil đội phụ Bomit vs Estonia Si ita",
         "url": "https://www.youtube.com/watch?v=JSXpEb1SO3Q"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1A6RYAQWbm/"
   },
   {
     "year": "2025",
@@ -360,7 +380,8 @@ export default [
         "title": "Copa America Open Final Golden ball 2 Brazil đội phụ Bomit vs Estonia Si ita",
         "url": "https://www.youtube.com/watch?v=4Lh3bsDHPv0"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17ZohZA2CM/"
   },
   {
     "year": "2025",
@@ -375,7 +396,8 @@ export default [
         "title": "May o Cup 2025 Chung kết Son Inter eng vs Palun Liverpoon sov lượt đi",
         "url": "https://www.youtube.com/watch?v=rK34bIm3fh0"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1D5Yqyz3uB/"
   },
   {
     "year": "2025",
@@ -390,7 +412,8 @@ export default [
         "title": "May o Cup 2025 Chung kết Son Inter eng vs Palun Liverpoon sov lượt về",
         "url": "https://www.youtube.com/watch?v=tj5-EcnzfYE"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1CFW9PU7jw/"
   },
   {
     "year": "2025",
@@ -405,7 +428,8 @@ export default [
         "title": "May Cup 2025 Chung kết Mido PSG sco vs Quoc Lazio col lượt đi",
         "url": "https://www.youtube.com/watch?v=2V5AaCSd8jU"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1BS9wgXYmS/"
   },
   {
     "year": "2025",
@@ -420,7 +444,8 @@ export default [
         "title": "May Cup 2025 Chung kết Mido PSG jap vs Quoc Lazio sco lượt về",
         "url": "https://www.youtube.com/watch?v=35n6amM1agw"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1G32bKWFpM/"
   },
   {
     "year": "2025",
@@ -435,7 +460,8 @@ export default [
         "title": "Tecmo League 2 2025 Round 7 Thanh eng vs Si hol",
         "url": "https://www.youtube.com/watch?v=NuEnFaf65-E"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1ENy8Egotf/"
   },
   {
     "year": "2025",
@@ -450,7 +476,8 @@ export default [
         "title": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết lượt đi",
         "url": "https://www.youtube.com/watch?v=Y9REtk8Nou8"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17EewjjoYT/"
   },
   {
     "year": "2025",
@@ -477,7 +504,8 @@ export default [
         "title": "Tecma Cup 2025 Ita Mido Chelsea vs Sov Bomit The cong Chung kết bàn thắng vàng 2",
         "url": "https://www.youtube.com/watch?v=0yjQKepyg8I"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1E1U38ERbu/"
   },
   {
     "year": "2025",
@@ -492,7 +520,8 @@ export default [
         "title": "Tecmo Cup 2025 Hol Dahino AC Milan vs Sco Gau Barca Chung kết lượt đi",
         "url": "https://www.youtube.com/watch?v=np-fKGFgIhs"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1GDWgoZna6/"
   },
   {
     "year": "2025",
@@ -507,7 +536,8 @@ export default [
         "title": "Tecmo Cup 2025 Hol Dahino AC Milan vs Sco Gau Barca Chung kết lượt về",
         "url": "https://www.youtube.com/watch?v=vQrJcxqa9zs"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17JwusjNNQ/"
   },
   {
     "year": "2024",
@@ -522,7 +552,9 @@ export default [
         "title": "Scotland vs Holland Mh Hn 2024 2nd Tecmo League Round 7",
         "url": "https://www.youtube.com/watch?v=FRNt-x__eE0"
       }
-    ]
+    ],
+    "facebookLabel": "Đọc bài về vòng 7 trên Facebook",
+    "facebook": "https://www.facebook.com/share/p/1DUsxuU6tn/"
   },
   {
     "year": "2024",
@@ -537,7 +569,8 @@ export default [
         "title": "Argentina vs Germany Bm Mi 2024 2nd Tecmo League Round 7",
         "url": "https://www.youtube.com/watch?v=s8MyhT3zcZM"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1Nyx7D4rYH/"
   },
   {
     "year": "2024",
@@ -552,7 +585,8 @@ export default [
         "title": "CK nhanh 1 Dortmund Kv bra vs AC Milan Mi hol",
         "url": "https://www.youtube.com/watch?v=lpiIPeGUJrQ"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/19pCEig4QR/"
   },
   {
     "year": "2024",
@@ -567,7 +601,8 @@ export default [
         "title": "Copa America 2024  Final United States hn usa Vs  England hq eng",
         "url": "https://www.youtube.com/watch?v=qOcqcRAPzq8"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/1A2FPRHieM/"
   },
   {
     "year": "2024",
@@ -590,6 +625,7 @@ export default [
         "title": "Euro 2024 Final hq fra France vs Ukraine mi col Golden ball",
         "url": "https://www.youtube.com/watch?v=7ZEhh_d2o24"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/share/p/17SS5dUsJU/"
   }
 ];
