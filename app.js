@@ -800,8 +800,9 @@ function historicMatches() {
     const videos = clips.map(({title, url}) =>
       `<li><span>${esc(title)}</span> ${ext(url, "▶ Xem", "btn")}</li>`
     ).join("");
-    return `<article class="historic-match"><h3>Trận ${index + 1}. ${esc(round)} · ${esc(first)} ${esc(score)} ${esc(second)}</h3>
-      <p>${esc(event)} · ${esc(year)}</p><h4>Khoảnh khắc đáng nhớ</h4><p>${esc(moment)}</p>
+    const roundTitle = {CK: "Chung kết", BK2: "Bán kết 2", "Round 7": "Vòng 7", "vòng Tứ kết": "Tứ kết"}[round] || round[0].toUpperCase() + round.slice(1);
+    return `<article class="historic-match"><h3>Trận ${index + 1}. ${esc(roundTitle)} ${esc(event)} · ${esc(first)} ${esc(score)} ${esc(second)}</h3>
+      <p>Năm ${esc(year)}</p><h4>Khoảnh khắc đáng nhớ</h4><p>${esc(moment)}</p>
       <ul aria-label="Clip YouTube">${videos}</ul></article>`;
   }).join("");
   return section("1. Những trận cầu lịch sử", `<style>
