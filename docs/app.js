@@ -793,19 +793,24 @@ function league() {
     section("Video", videos(V.filter((a) => tournament(a) === id)))
   );
 }
-const historicRows = page === "khoanh-khac-an-tuong" ? (await import("./historic-matches.js")).default : [];
+const historicRows = page === "khoanh-khac-an-tuong" ? (await import("./historic-matches.js?v=2")).default : [];
 function historicMatches() {
-  const labels = ["Thời gian", "Giải đấu", "Vòng đấu", "Khoảng khắc ấn tượng", "Game thủ + Tỷ số", "Tên clip YouTube", "Xem"];
-  const body = historicRows.map(([year, event, round, moment, first, score, second, title, url]) => {
-    const cells = [year, event, round, moment, [first, score || "–", second].join(" "), title];
-    return "<tr>" + cells.map((value, i) => `<td data-label="${labels[i]}">${esc(value)}</td>`).join("") +
-      `<td data-label="Video">${ext(url, "▶ Xem", "btn")}</td></tr>`;
+  const items = historicRows.map((match, index) => {
+    const {year, event, round, first, score, second, moment, clips} = match;
+    const videos = clips.map(({title, url}) =>
+      `<li><span>${esc(title)}</span> ${ext(url, "▶ Xem", "btn")}</li>`
+    ).join("");
+    return `<article class="historic-match"><h3>Trận ${index + 1}. ${esc(round)} · ${esc(first)} ${esc(score)} ${esc(second)}</h3>
+      <p>${esc(event)} · ${esc(year)}</p><h4>Khoảnh khắc đáng nhớ</h4><p>${esc(moment)}</p>
+      <ul aria-label="Clip YouTube">${videos}</ul></article>`;
   }).join("");
   return section("1. Những trận cầu lịch sử", `<style>
-    .historic-table{width:100%;min-width:0;white-space:normal}
-    .historic-table td{white-space:normal;overflow-wrap:anywhere;vertical-align:top}
-    @media(max-width:720px){.historic-table,.historic-table tbody,.historic-table tr{display:block}.historic-table thead{display:none}.historic-table tr{margin-bottom:1rem}.historic-table td{display:grid;grid-template-columns:7rem 1fr;gap:.5rem}.historic-table td:before{content:attr(data-label);font-weight:bold}.historic-table td:empty{display:none}}
-  </style><table class="historic-table"><thead><tr>${labels.map(v=>"<th>"+v+"</th>").join("")}</tr></thead><tbody>${body}</tbody></table>`);
+    .historic-match{overflow-wrap:anywhere;padding-block:1rem}
+    .historic-match + .historic-match{border-top:3px solid #448cba}
+    .historic-match ul{list-style:none;padding:0}
+    .historic-match li{display:flex;align-items:center;gap:1rem;justify-content:space-between;margin:.5rem 0}
+    .historic-match li .btn{flex:none}
+  </style>${items}`);
 }
 const channels = {"khoanh-khac-an-tuong": "featured", "tecmo-va-khoa-hoc": "science", "goc-hai-huoc-va-an-tuong": "humor"};
 const news = page === "tin-tuc" || Object.hasOwn(channels, page),

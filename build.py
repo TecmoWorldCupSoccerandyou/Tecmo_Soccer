@@ -198,7 +198,7 @@ def build(d=None, out=Path("docs")):
             or "Tin tức, hồ sơ game thủ, kết quả, thống kê và lịch sử cộng đồng Tecmo Việt Nam."
         )
         if path == "khoanh-khac-an-tuong/":
-            script = "app.js?v=historic-matches-1"
+            script = "app.js?v=historic-matches-2"
         (folder / "index.html").write_text(
             f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="/Tecmo_Soccer/">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
