@@ -642,6 +642,24 @@ function duel(ms, f) {
   const ps = rows(db, ms, {}, [f.a, f.b]),
     [a, b] = [f.a, f.b].map((i) => find(ps, i));
   const n = ms.length;
+  const outcomes = {w: "thắng", d: "hòa", l: "thua"};
+  const result = q.get("outcome");
+  const player = q.get("perspective");
+  if (Object.hasOwn(outcomes, result) && [f.a, f.b].includes(player)) {
+    const opponent = player === f.a ? f.b : f.a;
+    const selected = ms.filter(m => {
+      const diff = m.a === player ? m.x - m.y : m.y - m.x;
+      return Math.sign(diff) === {w: 1, d: 0, l: -1}[result];
+    });
+    return section(name(player) + " " + outcomes[result] + " " + name(opponent) + " · " + selected.length + " trận", matches([...selected].reverse()));
+  }
+  function resultCell(p, key) {
+    if (!Object.hasOwn(outcomes, key)) return p[key];
+    const params = new URLSearchParams(Object.entries(f).filter(([, value]) => value));
+    params.set("perspective", p.id);
+    params.set("outcome", key);
+    return `<a href="doi-dau/?${esc(params.toString())}" target="_blank" rel="noopener" style="text-decoration:underline">${p[key]} · ${pct(p[key], n)}</a>`;
+  }
   return (
     section(
       name(f.a) + " vs " + name(f.b),
@@ -665,7 +683,7 @@ function duel(ms, f) {
               }).map(([k, t]) => [
                 t,
                 ...[a, b].map(
-                  (p) => p[k] + ("wdl".includes(k) ? " · " + pct(p[k], n) : ""),
+                  (p) => resultCell(p, k),
                 ),
               ]),
             ) +
@@ -1038,6 +1056,10 @@ function content() {
 $("main").innerHTML = content();
 if ($("#filters")) {
   const form = $("#filters");
+  if (h2h && q.has("outcome")) {
+    for (const field of form.elements) if (field.name && q.has(field.name)) field.value = q.get(field.name);
+    form.style.display = "none";
+  }
   form.oninput = () => {
     limit = 12;
     render();

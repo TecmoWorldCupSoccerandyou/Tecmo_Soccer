@@ -201,6 +201,8 @@ def build(d=None, out=Path("docs")):
             script = "app.js?v=historic-matches-5"
         if not path:
             script = "app.js?v=tin-noi-bat-fb-2212"
+        if path == "doi-dau/":
+            script = "app.js?v=doi-dau-ket-qua-1"
         (folder / "index.html").write_text(
             f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="/Tecmo_Soccer/">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
