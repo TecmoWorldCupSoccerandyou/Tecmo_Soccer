@@ -198,7 +198,7 @@ def build(d=None, out=Path("docs")):
             or "Tin tức, hồ sơ game thủ, kết quả, thống kê và lịch sử cộng đồng Tecmo Việt Nam."
         )
         if path == "khoanh-khac-an-tuong/":
-            script = "app.js?v=historic-matches-4"
+            script = "app.js?v=historic-matches-5"
         if not path:
             script = "app.js?v=tin-noi-bat-2112"
         (folder / "index.html").write_text(
@@ -234,7 +234,7 @@ def build(d=None, out=Path("docs")):
             "Game thủ",
             "Đối đầu",
             "Thống kê",
-            "Những trận cầu lịch sử, khoảng khắc ấn tượng",
+            "Trận đấu và Khoảnh khắc",
             "Tecmo và khoa học",
             "Góc Hài hước",
             "Video",

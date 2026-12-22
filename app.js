@@ -62,7 +62,7 @@ const nav = {
   "game-thu": "Game thủ",
   "doi-dau": "Đối đầu",
   "thong-ke": "Thống kê",
-  "khoanh-khac-an-tuong": "Những trận cầu lịch sử, khoảng khắc ấn tượng",
+  "khoanh-khac-an-tuong": "Trận đấu và Khoảnh khắc",
   "tecmo-va-khoa-hoc": "Tecmo và khoa học",
   "goc-hai-huoc-va-an-tuong": "Góc Hài hước",
   video: "Video",
