@@ -256,7 +256,9 @@
       "name": "League 2.2026",
       "type": "Tecmo League",
       "season": "2026",
-      "cup": false, "champion": "quoc", "otherChampion": "son"
+      "cup": false,
+      "champion": "quoc",
+      "otherChampion": "son"
     },
     {
       "id": "cup-quoc-gia-2-2026",
@@ -1508,7 +1510,8 @@
       "a": "huy-nguyen",
       "b": "khoa-vu",
       "x": 1,
-      "y": 1, "videoUnavailable": true
+      "y": 1,
+      "videoUnavailable": true
     },
     {
       "id": "th-97",
@@ -1518,7 +1521,8 @@
       "a": "huy-nguyen",
       "b": "khoa-vu",
       "x": 0,
-      "y": 1, "videoUnavailable": true
+      "y": 1,
+      "videoUnavailable": true
     },
     {
       "id": "th-98",
@@ -9227,7 +9231,14 @@
       "x": 2,
       "y": 3,
       "youtube": "https://www.youtube.com/watch?v=4RHEJiwiH-0",
-      "youtubeTitle": "Cup Liên lục địa Tứ kết Thanh Argentina vs Quốc Ý sco 90 phút", "extraVideos": [{"label":"Hiệp phụ","title":"Cup Liên lục địa Tứ kết Thanh Argentina vs Quốc Ý sco Hiệp phụ","youtube":"https://www.youtube.com/watch?v=pyXmE0h_Kyc"}]
+      "youtubeTitle": "Cup Liên lục địa Tứ kết Thanh Argentina vs Quốc Ý sco 90 phút",
+      "extraVideos": [
+        {
+          "label": "Hiệp phụ",
+          "title": "Cup Liên lục địa Tứ kết Thanh Argentina vs Quốc Ý sco Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=pyXmE0h_Kyc"
+        }
+      ]
     },
     {
       "id": "th-700",
@@ -9251,7 +9262,14 @@
       "x": 3,
       "y": 2,
       "youtube": "https://www.youtube.com/watch?v=WSYBFDuk2rc",
-      "youtubeTitle": "Cup Liên lục địa Bán kết Son Hà Lan vs Thanh Brazil 90 phút", "extraVideos": [{"label":"Hiệp phụ","title":"Cup Liên lục địa Bán kết Son Hà Lan vs Thanh Brazil Hiệp phụ","youtube":"https://www.youtube.com/watch?v=lFRB0crRLok"}]
+      "youtubeTitle": "Cup Liên lục địa Bán kết Son Hà Lan vs Thanh Brazil 90 phút",
+      "extraVideos": [
+        {
+          "label": "Hiệp phụ",
+          "title": "Cup Liên lục địa Bán kết Son Hà Lan vs Thanh Brazil Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=lFRB0crRLok"
+        }
+      ]
     },
     {
       "id": "th-702",
@@ -9275,7 +9293,24 @@
       "x": 2,
       "y": 3,
       "youtube": "https://www.youtube.com/watch?v=mwPLeWIkf2I",
-      "youtubeTitle": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap 90 phút", "extraVideos": [{"label":"Hiệp phụ","title":"Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap Hiệp phụ","youtube":"https://www.youtube.com/watch?v=AZ5HN4zsV18"},{"label":"Bàn thắng vàng 1","title":"Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap bàn thắng vàng 1","youtube":"https://www.youtube.com/watch?v=p1B12JAXezE"},{"label":"Bàn thắng vàng 2","title":"Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap bàn thắng vàng 2","youtube":"https://www.youtube.com/watch?v=URSSg7aATm4"}]
+      "youtubeTitle": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap 90 phút",
+      "extraVideos": [
+        {
+          "label": "Hiệp phụ",
+          "title": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap Hiệp phụ",
+          "youtube": "https://www.youtube.com/watch?v=AZ5HN4zsV18"
+        },
+        {
+          "label": "Bàn thắng vàng 1",
+          "title": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap bàn thắng vàng 1",
+          "youtube": "https://www.youtube.com/watch?v=p1B12JAXezE"
+        },
+        {
+          "label": "Bàn thắng vàng 2",
+          "title": "Cup Liên lục địa Chung kết Son Hà Lan vs Mido Nigeria jap bàn thắng vàng 2",
+          "youtube": "https://www.youtube.com/watch?v=URSSg7aATm4"
+        }
+      ]
     },
     {
       "id": "th-704",
@@ -20152,6 +20187,26 @@
       "players": [],
       "featured": true,
       "facebook": "https://www.facebook.com/share/p/1BGHcDrD1o/"
+    },
+    {
+      "id": "fb-1818291379146561",
+      "date": "2026-08-20",
+      "author": "Midori Kobayashi",
+      "title": "Intercontinetal Cup 2026 - Chung kết",
+      "summary": "Son (Hà Lan) 2–3 Mido (Nigeria). Bài gốc có clip 90 phút, hiệp phụ và hai phần bàn thắng vàng.",
+      "facebook": "https://www.facebook.com/groups/1146202939688745/permalink/1818291379146561/",
+      "players": [
+        "son",
+        "mido"
+      ],
+      "category": "Tường thuật theo vòng",
+      "featured": false,
+      "event": "intercontinental-one-night-cup-2026",
+      "match": "th-703",
+      "youtube": "https://www.youtube.com/watch?v=mwPLeWIkf2I",
+      "articleGroups": [
+        "Intercontinental Cup 2026"
+      ]
     }
   ],
   "videos": [],
