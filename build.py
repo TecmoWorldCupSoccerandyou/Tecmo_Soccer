@@ -200,7 +200,7 @@ def build(d=None, out=Path("docs")):
         if path == "khoanh-khac-an-tuong/":
             script = "app.js?v=historic-matches-5"
         if not path:
-            script = "app.js?v=tin-noi-bat-fb-2212"
+            script = "app.js?v=tin-noi-bat-fb-2612"
         if path == "doi-dau/":
             script = "app.js?v=doi-dau-ket-qua-1"
         (folder / "index.html").write_text(

@@ -236,12 +236,12 @@ const matches = (ms) =>
 function facebookButton(url) {
   return ext(url, "Đọc bài viết gốc trên Facebook ↗", "btn");
 }
-function cards(posts) {
+function cards(posts, linkFacebook = false) {
   return (
     posts
       .map(
         (p) =>
-          `<article>${img(p)}<small>${date(p.date)} · ${esc(p.author)}${hideTopics ? "" : " · " + esc(p.category)}</small><h3><a href="tin-tuc/${p.id}/">${esc(p.title)}</a></h3><p>${esc(p.summary)}</p>${facebookButton(p.facebook)}</article>`,
+          `<article>${img(p)}<small>${date(p.date)} · ${esc(p.author)}${hideTopics ? "" : " · " + esc(p.category)}</small><h3>${linkFacebook && p.facebook ? ext(p.facebook, esc(p.title)) : `<a href="tin-tuc/${p.id}/">${esc(p.title)}</a>`}</h3><p>${esc(p.summary)}</p>${facebookButton(p.facebook)}</article>`,
       )
       .join("") || empty("bài viết")
   );
@@ -339,11 +339,9 @@ const champions = (es) =>
     .map((e) => `<p>🏆 ${eventLink(e.id)} · ${e.otherChampion ? "Núi rừng · "+link(e.champion)+" / Đồng bằng · "+link(e.otherChampion) : link(e.champion)}</p>`)
     .join("");
 function home() {
-  const featuredUrl = "https://www.facebook.com/groups/1146202939688745/permalink/1960798728229158/";
-  const featuredPost = `<article><small>21/12/2026 · Midori Kobayashi</small><h3>${ext(featuredUrl, "Địa lý, Lịch sử và dòng chảy không bao giờ ngừng nghỉ")}</h3>${facebookButton(featuredUrl)}</article>`;
   const live = [...E].reverse().find((e) => e.type==="Tecmo League" && !e.champion && done.some((m) => m.event === e.id));
   return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
- <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", featuredPost + cards(A.slice(0, 2)), "tin-tuc/")}${section("Bài viết gần đây", cards(A.slice(2, 6)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.slice(0, 2), true), "tin-tuc/")}${section("Bài viết gần đây", cards(A.slice(2, 6)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
  <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${
    live
      ? section(
