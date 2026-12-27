@@ -341,7 +341,7 @@ const champions = (es) =>
 function home() {
   const live = [...E].reverse().find((e) => e.type==="Tecmo League" && !e.champion && done.some((m) => m.event === e.id));
   return `<div class="hero"><div class="kicker">★ &nbsp; CỘNG ĐỒNG TECMO VIỆT NAM</div><h1>TECMO WORLD CUP<br>SOCCER <em>&amp; YOU</em></h1><p>Đam mê – Chiến thuật – Lịch sử</p><div class="actions"><a class="btn gold" href="thong-ke/">${icon("chart")}Trung tâm thống kê</a><a class="btn glass" href="doi-dau/">${icon("vs")}Tra cứu đối đầu</a></div></div>${overview(done)}
- <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards(A.slice(0, 2), true), "tin-tuc/")}${section("Bài viết gần đây", cards(A.slice(2, 6)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
+ <div class="columns"><div>${section("Game thủ Tecmo", roster(P), "game-thu/", "Xem hồ sơ")}${section("Tin nổi bật", cards([...new Set([...A.filter(p => p.homeFeatured), ...A.slice(0, 2)])], true), "tin-tuc/")}${section("Bài viết gần đây", cards(A.slice(2).filter(p => !p.homeFeatured).slice(0, 4)))}${section("Kết quả gần nhất", matches(done.slice(-5).reverse()))}${upcoming.length ? section("Lịch thi đấu", matches(upcoming.slice(0, 5))) : ""}${section("Video nổi bật", videos(V.slice(0, 1)), "video/")}</div>
  <div>${section("Tra cứu đối đầu", `<form action="doi-dau/">${versus()}<button class="btn wide">So sánh ngay →</button></form>`)}${
    live
      ? section(
